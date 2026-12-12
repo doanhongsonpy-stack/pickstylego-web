@@ -1,0 +1,1067 @@
+"""Build static HTML pages (ELLE-inspired luxury fashion editorial layout for CODA), XML sitemaps, RSS 2.0 feed.xml, and data/news.json."""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import re
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from typing import Any, Dict, List
+from urllib.parse import quote_plus
+from xml.sax.saxutils import escape as xml_escape
+
+from PIL import Image
+
+from config import (
+    ARTICLES_DIR,
+    ARTICLES_JSON,
+    BASE_DIR,
+    BRAND_NAME,
+    CONTACT_EMAIL,
+    GA4_MEASUREMENT_ID,
+    GOATCOUNTER_SITE,
+    NEWS_JSON,
+    PRODUCTS_JSON,
+    SITE_URL,
+    STORE_URL,
+)
+
+BRAND_DISPLAY = (BRAND_NAME or "CODA").strip().upper()
+
+GOOGLE_FONTS_HTML = """  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;0,6..96,900;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">"""
+
+PWA_HEAD_HTML = """  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#000000">
+  <link rel="apple-touch-icon" href="/assets/images/icon-192.png">"""
+
+TOPIC_PAGES: List[Dict[str, str]] = [
+    {
+        "slug": "fashion",
+        "path": "/fashion.html",
+        "label": "Fashion",
+        "category": "fashion",
+        "title": "Fashion",
+        "subtitle": "The season's defining silhouettes, street-style dispatches, and wardrobe architecture.",
+    },
+    {
+        "slug": "beauty",
+        "path": "/beauty.html",
+        "label": "Beauty",
+        "category": "beauty",
+        "title": "Beauty",
+        "subtitle": "Backstage skin prep, modern fragrance notes, and minimalist makeup reports.",
+    },
+    {
+        "slug": "runway",
+        "path": "/runway.html",
+        "label": "Runway",
+        "category": "runway",
+        "title": "Runway",
+        "subtitle": "Front-row reviews from Paris, Milan, New York, and London collections.",
+    },
+    {
+        "slug": "culture",
+        "path": "/culture.html",
+        "label": "Culture",
+        "category": "culture",
+        "title": "Culture",
+        "subtitle": "Cinema, art exhibitions, design houses, and the voices shaping modern taste.",
+    },
+    {
+        "slug": "shopping",
+        "path": "/shopping.html",
+        "label": "Shopping",
+        "category": "shopping",
+        "title": "Shopping",
+        "subtitle": "Editor-vetted investment pieces, tailoring staples, and curated seasonal edits.",
+    },
+    {
+        "slug": "style",
+        "path": "/style.html",
+        "label": "Style",
+        "category": "style",
+        "title": "Style",
+        "subtitle": "Personal uniform studies, off-duty dressing, and timeless accessory styling.",
+    },
+]
+
+TOPIC_MAP = {t["slug"]: t for t in TOPIC_PAGES}
+
+
+def _build_minified_css() -> str:
+    """Minify assets/css/style.css -> assets/css/style.min.css and return 8-char hash."""
+    src = BASE_DIR / "assets" / "css" / "style.css"
+    dst = BASE_DIR / "assets" / "css" / "style.min.css"
+    try:
+        raw = src.read_text(encoding="utf-8")
+    except OSError:
+        return "1"
+    stripped = re.sub(r"/\*.*?\*/", "", raw, flags=re.S)
+    collapsed = re.sub(r"\s+", " ", stripped).strip()
+    minified = re.sub(r"\s*([{}:;,])\s*", r"\1", collapsed).replace(";}", "}")
+    dst.write_text(minified, encoding="utf-8")
+    return hashlib.md5(minified.encode("utf-8")).hexdigest()[:8]
+
+
+def _css_version() -> str:
+    min_path = BASE_DIR / "assets" / "css" / "style.min.css"
+    if min_path.exists():
+        try:
+            return hashlib.md5(min_path.read_bytes()).hexdigest()[:8]
+        except OSError:
+            pass
+    return _build_minified_css()
+
+
+def _css_href() -> str:
+    return f"/assets/css/style.min.css?v={_css_version()}"
+
+
+def _asset_url(rel_path: str) -> str:
+    disk_path = BASE_DIR / rel_path.lstrip("/")
+    try:
+        h = hashlib.sha256(disk_path.read_bytes()).hexdigest()[:8]
+        return f"{rel_path}?v={h}"
+    except OSError:
+        return f"{rel_path}?v=1"
+
+
+def _slugify(text: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
+    return s[:72].strip("-") or "story"
+
+
+def _stable_hash6(article: Dict[str, Any]) -> str:
+    seed = f"{article.get('id', '')}|{article.get('slug', '')}"
+    return hashlib.sha256(seed.encode("utf-8")).hexdigest()[:6]
+
+
+def _parse_dt(iso_str: str) -> datetime:
+    try:
+        dt = datetime.fromisoformat((iso_str or "").replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt
+    except Exception:
+        return datetime.now(timezone.utc)
+
+
+def _reading_time_minutes(body_html: str) -> int:
+    text = re.sub(r"<[^>]+>", " ", body_html or "")
+    words = len(text.split())
+    return max(2, round(words / 210))
+
+
+def _resolve_sub_category(art: Dict[str, Any]) -> str:
+    sub = str(art.get("sub_category") or "").strip().lower()
+    if sub in TOPIC_MAP:
+        return sub
+    cat = str(art.get("category") or "").strip().lower()
+    if cat in TOPIC_MAP:
+        return cat
+    return "fashion"
+
+
+def _topic_meta_for(sub_cat: str) -> Dict[str, str]:
+    return TOPIC_MAP.get(sub_cat, TOPIC_PAGES[0])
+
+
+def _ensure_webp_for_local_image(img_local: str) -> str:
+    if not img_local or not img_local.startswith("/"):
+        return ""
+    src_disk = BASE_DIR / img_local.lstrip("/")
+    if not src_disk.is_file():
+        return ""
+    if src_disk.suffix.lower() == ".webp":
+        return img_local
+    webp_disk = src_disk.with_suffix(".webp")
+    webp_url = "/" + str(webp_disk.relative_to(BASE_DIR)).replace("\\", "/")
+    if not webp_disk.exists():
+        try:
+            with Image.open(src_disk) as im:
+                im.convert("RGB").save(webp_disk, format="WEBP", quality=82, method=6)
+        except Exception:
+            return ""
+    return webp_url
+
+
+def _resolve_image_src(item: Dict[str, Any]) -> str:
+    img_local = str(item.get("image_local") or "").strip()
+    if img_local.startswith("/") and (BASE_DIR / img_local.lstrip("/")).is_file():
+        return img_local
+    img_url = str(item.get("image_url") or "").strip()
+    if img_url.startswith(("http://", "https://", "/")):
+        return img_url
+    return ""
+
+
+def _absolute_image_url(item: Dict[str, Any]) -> str:
+    src = _resolve_image_src(item)
+    if not src:
+        return f"{SITE_URL}/assets/images/icon-512.png"
+    if src.startswith(("http://", "https://")):
+        return src
+    return f"{SITE_URL}{src}"
+
+
+def _picture_img_html(
+    img_src: str,
+    alt_text: str,
+    eager: bool = False,
+) -> str:
+    if not img_src:
+        return ""
+    loading_attr = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    alt_esc = html.escape(alt_text)
+    if img_src.startswith("/"):
+        webp_local = _ensure_webp_for_local_image(img_src)
+        if webp_local:
+            return (
+                "<picture>"
+                f'<source srcset="{html.escape(webp_local)}" type="image/webp">'
+                f'<img src="{html.escape(img_src)}" alt="{alt_esc}" {loading_attr} decoding="async">'
+                "</picture>"
+            )
+    return f'<img src="{html.escape(img_src)}" alt="{alt_esc}" {loading_attr} decoding="async">'
+
+
+def _hero_preload_html(img_src: str) -> str:
+    if not img_src:
+        return ""
+    if img_src.startswith("/"):
+        webp_local = _ensure_webp_for_local_image(img_src)
+        if webp_local:
+            return f'  <link rel="preload" as="image" href="{html.escape(webp_local)}" type="image/webp" fetchpriority="high">\n'
+    return f'  <link rel="preload" as="image" href="{html.escape(img_src)}" fetchpriority="high">\n'
+
+
+def _analytics_meta() -> str:
+    ga4 = html.escape(GA4_MEASUREMENT_ID or "")
+    gc = html.escape(GOATCOUNTER_SITE or "")
+    return (
+        f'  <meta name="ga4-id" content="{ga4}">\n'
+        f'  <meta name="goatcounter-site" content="{gc}">\n'
+        f'  <script defer src="{_asset_url("/assets/js/analytics.js")}"></script>'
+    )
+
+
+def _header_html(active_slug: str = "") -> str:
+    nav_links = "\n        ".join(
+        f'<a href="{t["path"]}" class="{"active" if active_slug == t["slug"] else ""}">{html.escape(t["label"])}</a>'
+        for t in TOPIC_PAGES
+    )
+    mobile_links = "\n        ".join(
+        f'<a href="{t["path"]}">{html.escape(t["label"])}</a>'
+        for t in TOPIC_PAGES
+    )
+    return f"""<header class="site-header">
+  <div class="masthead-top">
+    <div class="container masthead-top-inner">
+      <div class="masthead-left">
+        <button id="coda-menu-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="coda-mobile-drawer" aria-label="Open menu">
+          <span>&#9776;</span><span>MENU</span>
+        </button>
+        <button id="coda-search-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="coda-search-drawer" aria-label="Search">
+          <span>&#9906;</span><span>SEARCH</span>
+        </button>
+        <span class="edition-tag">US EDITION</span>
+      </div>
+      <div class="masthead-center">
+        <a class="brand-wordmark" href="/">{html.escape(BRAND_DISPLAY)}</a>
+        <span class="brand-subline">FASHION &middot; BEAUTY &middot; CULTURE</span>
+      </div>
+      <div class="masthead-right">
+        <a class="nav-shop-link" href="/shopping.html">SHOP</a>
+        <a class="btn-subscribe" href="#newsletter">SUBSCRIBE</a>
+      </div>
+    </div>
+  </div>
+  <nav class="masthead-nav" aria-label="Primary sections">
+    <div class="container nav-links">
+      {nav_links}
+    </div>
+  </nav>
+  <div id="coda-search-drawer" class="header-drawer" hidden>
+    <div class="container">
+      <div class="search-drawer-form">
+        <input id="site-search-input" type="search" placeholder="Search designers, beauty, runway, style..." autocomplete="off" aria-label="Search CODA">
+        <div id="site-search-results" class="search-results" hidden></div>
+      </div>
+    </div>
+  </div>
+  <div id="coda-mobile-drawer" class="header-drawer" hidden>
+    <div class="container mobile-nav-list">
+      {mobile_links}
+      <a href="/about.html">About</a>
+    </div>
+  </div>
+</header>"""
+
+
+def _footer_html() -> str:
+    year = datetime.now(timezone.utc).year
+    section_links = "\n          ".join(
+        f'<li><a href="{t["path"]}">{html.escape(t["label"])}</a></li>'
+        for t in TOPIC_PAGES
+    )
+    return f"""<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">{html.escape(BRAND_DISPLAY)}</a>
+        <p class="footer-tagline">Independent fashion reporting, runway critique, beauty intelligence, and modern cultural style from pickstylego.com.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sections</h4>
+        <ul>
+          {section_links}
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Magazine</h4>
+        <ul>
+          <li><a href="/about.html">About {html.escape(BRAND_DISPLAY)}</a></li>
+          <li><a href="/editorial-policy.html">Editorial Standards</a></li>
+          <li><a href="/feed.xml">RSS Feed</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal &amp; Contact</h4>
+        <ul>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/dmca.html">DMCA &amp; Credits</a></li>
+          <li><a href="mailto:{html.escape(CONTACT_EMAIL)}">{html.escape(CONTACT_EMAIL)}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; {year} {html.escape(BRAND_DISPLAY)} &middot; PICKSTYLEGO.COM</span>
+      <span>ALL RIGHTS RESERVED</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {{
+  var menuBtn = document.getElementById("coda-menu-btn");
+  var menuDrawer = document.getElementById("coda-mobile-drawer");
+  var searchBtn = document.getElementById("coda-search-btn");
+  var searchDrawer = document.getElementById("coda-search-drawer");
+  var searchInput = document.getElementById("site-search-input");
+  if (menuBtn && menuDrawer) {{
+    menuBtn.addEventListener("click", function () {{
+      var open = menuDrawer.hidden;
+      menuDrawer.hidden = !open;
+      menuBtn.setAttribute("aria-expanded", String(open));
+      if (open && searchDrawer) {{
+        searchDrawer.hidden = true;
+        if (searchBtn) searchBtn.setAttribute("aria-expanded", "false");
+      }}
+    }});
+  }}
+  if (searchBtn && searchDrawer) {{
+    searchBtn.addEventListener("click", function () {{
+      var open = searchDrawer.hidden;
+      searchDrawer.hidden = !open;
+      searchBtn.setAttribute("aria-expanded", String(open));
+      if (open && menuDrawer) {{
+        menuDrawer.hidden = true;
+        if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
+      }}
+      if (open && searchInput) setTimeout(function () {{ searchInput.focus(); }}, 40);
+    }});
+  }}
+}})();
+</script>
+<script defer src="{_asset_url("/assets/js/search.js")}"></script>
+<script defer src="{_asset_url("/assets/js/article-ux.js")}"></script>
+<script defer src="{_asset_url("/assets/js/newsletter.js")}"></script>
+<script defer src="{_asset_url("/assets/js/pwa.js")}"></script>"""
+
+
+def _newsletter_band_html() -> str:
+    return f"""<section id="newsletter" class="newsletter-band">
+  <div class="container">
+    <div class="newsletter-box">
+      <span class="kicker">DAILY DISPATCH</span>
+      <h2 class="newsletter-title">The {html.escape(BRAND_DISPLAY)} Edit</h2>
+      <p class="newsletter-sub">Front-row runway notes, cult beauty launches, and the pieces our editors are wearing now.</p>
+      <form class="newsletter-form" data-newsletter-form>
+        <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address">
+        <button type="submit">SIGN UP</button>
+      </form>
+      <div class="newsletter-msg" data-newsletter-msg aria-live="polite"></div>
+    </div>
+  </div>
+</section>"""
+
+
+def _render_card_html(
+    it: Dict[str, Any],
+    ratio_cls: str = "",
+    show_excerpt: bool = True,
+) -> str:
+    tmeta = _topic_meta_for(_resolve_sub_category(it))
+    img_html = _picture_img_html(_resolve_image_src(it), it["title"], eager=False)
+    media_cls = f"ed-card-media {ratio_cls}".strip()
+    excerpt_html = (
+        f'<p class="ed-card-excerpt">{html.escape(it.get("excerpt", ""))}</p>'
+        if show_excerpt and it.get("excerpt")
+        else ""
+    )
+    author = html.escape(it.get("author") or f"{BRAND_DISPLAY} Editors")
+    return f"""<article class="ed-card">
+  <a class="{media_cls}" href="{it['rel_url']}">{img_html}</a>
+  <a class="kicker" href="{tmeta['path']}">{html.escape(tmeta['label'])}</a>
+  <h3 class="ed-card-title"><a href="{it['rel_url']}">{html.escape(it['title'])}</a></h3>
+  {excerpt_html}
+  <div class="byline-meta">BY {author}</div>
+</article>"""
+
+
+def _render_shop_band_html() -> str:
+    if not PRODUCTS_JSON.exists():
+        return ""
+    try:
+        products = json.loads(PRODUCTS_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    if not isinstance(products, list) or not products:
+        return ""
+
+    cards = []
+    for p in products[:4]:
+        brand = html.escape(str(p.get("brand") or BRAND_DISPLAY))
+        title = html.escape(str(p.get("title") or ""))
+        price = html.escape(str(p.get("price") or ""))
+        img = html.escape(str(p.get("image") or ""))
+        url = html.escape(str(p.get("url") or STORE_URL))
+        if not title or not img:
+            continue
+        cards.append(
+            f"""<article class="shop-card">
+  <a class="shop-card-media" href="{url}" target="_blank" rel="noopener sponsored">
+    <img src="{img}" alt="{title}" loading="lazy" decoding="async">
+  </a>
+  <div class="shop-brand">{brand}</div>
+  <h3 class="shop-title"><a href="{url}" target="_blank" rel="noopener sponsored">{title}</a></h3>
+  <div class="shop-price">{price}</div>
+  <a class="btn-shop-now" href="{url}" target="_blank" rel="noopener sponsored">SHOP NOW</a>
+</article>"""
+        )
+
+    if not cards:
+        return ""
+
+    return f"""<section class="shop-band">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">SHOP THE EDIT</h2>
+      <a class="sec-more" href="/shopping.html">VIEW ALL &rarr;</a>
+    </div>
+    <div class="grid-4">
+      {"".join(cards)}
+    </div>
+  </div>
+</section>"""
+
+
+def _render_homepage(published: List[Dict[str, Any]]) -> str:
+    if not published:
+        hero_html = """<section class="hero-section">
+  <div class="container">
+    <h1 class="hero-lead-title">CODA Fashion &amp; Culture Dispatch</h1>
+    <p class="hero-lead-deck">Editorial features are being prepared. Check back shortly.</p>
+  </div>
+</section>"""
+        preload = ""
+        body_sections = ""
+    else:
+        lead = published[0]
+        lead_meta = _topic_meta_for(_resolve_sub_category(lead))
+        lead_img_src = _resolve_image_src(lead)
+        preload = _hero_preload_html(lead_img_src)
+        lead_img_html = _picture_img_html(lead_img_src, lead["title"], eager=True)
+        lead_author = html.escape(lead.get("author") or f"{BRAND_DISPLAY} Editors")
+
+        latest_items = published[1:6] or published[:4]
+        latest_html_parts = []
+        for i, item in enumerate(latest_items, start=1):
+            imeta = _topic_meta_for(_resolve_sub_category(item))
+            latest_html_parts.append(
+                f"""<div class="latest-item">
+  <div class="latest-num">{i:02d}</div>
+  <div>
+    <a class="kicker" href="{imeta['path']}">{html.escape(imeta['label'])}</a>
+    <h3 class="latest-item-title"><a href="{item['rel_url']}">{html.escape(item['title'])}</a></h3>
+    <div class="byline-meta">{_reading_time_minutes(item.get('body_html', ''))} MIN READ</div>
+  </div>
+</div>"""
+            )
+
+        hero_html = f"""<section class="hero-section">
+  <div class="container hero-split">
+    <article class="hero-lead">
+      <a class="hero-lead-media" href="{lead['rel_url']}">{lead_img_html}</a>
+      <div class="hero-lead-body">
+        <a class="kicker" href="{lead_meta['path']}">{html.escape(lead_meta['label'])}</a>
+        <h1 class="hero-lead-title"><a href="{lead['rel_url']}">{html.escape(lead['title'])}</a></h1>
+        <p class="hero-lead-deck">{html.escape(lead.get('excerpt', ''))}</p>
+        <div class="byline-meta">BY {lead_author} &middot; {lead.get('date_display', '')}</div>
+      </div>
+    </article>
+    <aside class="latest-rail" aria-label="The Latest">
+      <div class="latest-rail-head">
+        <h2 class="latest-rail-title">THE LATEST</h2>
+      </div>
+      {"".join(latest_html_parts)}
+    </aside>
+  </div>
+</section>"""
+
+        def _pick_for(slugs: set[str], count: int, exclude_ids: set[str]) -> List[Dict[str, Any]]:
+            primary = [a for a in published if _resolve_sub_category(a) in slugs and a["id"] not in exclude_ids]
+            if len(primary) < count:
+                fallback = [a for a in published if a not in primary and a["id"] not in exclude_ids]
+                primary.extend(fallback[: count - len(primary)])
+            return primary[:count]
+
+        used_ids: set[str] = {lead["id"]}
+
+        fashion_items = _pick_for({"fashion", "style", "shopping"}, 4, used_ids)
+        fashion_cards = "".join(_render_card_html(it, ratio_cls="", show_excerpt=True) for it in fashion_items)
+
+        runway_items = _pick_for({"runway", "fashion"}, 4, set())
+        runway_lead = runway_items[0]
+        runway_sub = runway_items[1:4]
+        runway_lead_img = _picture_img_html(_resolve_image_src(runway_lead), runway_lead["title"], eager=False)
+        runway_sub_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in runway_sub)
+
+        beauty_items = _pick_for({"beauty"}, 3, set())
+        beauty_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=True) for it in beauty_items)
+
+        culture_items = _pick_for({"culture", "style"}, 3, set())
+        culture_cards = "".join(_render_card_html(it, ratio_cls="ratio-16x10", show_excerpt=True) for it in culture_items)
+
+        body_sections = f"""<section class="editorial-section">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">FASHION &amp; STYLE</h2>
+      <a class="sec-more" href="/fashion.html">VIEW ALL &rarr;</a>
+    </div>
+    <div class="grid-4">
+      {fashion_cards}
+    </div>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">RUNWAY &amp; COLLECTIONS</h2>
+      <a class="sec-more" href="/runway.html">ALL SHOWS &rarr;</a>
+    </div>
+    <div class="runway-hero-grid">
+      <a class="runway-hero-media" href="{runway_lead['rel_url']}">{runway_lead_img}</a>
+      <div>
+        <span class="kicker">FRONT ROW REPORT</span>
+        <h3 class="runway-hero-title"><a href="{runway_lead['rel_url']}">{html.escape(runway_lead['title'])}</a></h3>
+        <p class="runway-hero-deck">{html.escape(runway_lead.get('excerpt', ''))}</p>
+        <a class="btn-outline-light" href="{runway_lead['rel_url']}">READ THE REVIEW</a>
+      </div>
+    </div>
+    <div class="grid-3">
+      {runway_sub_cards}
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">BEAUTY</h2>
+      <a class="sec-more" href="/beauty.html">VIEW ALL &rarr;</a>
+    </div>
+    <div class="grid-3">
+      {beauty_cards}
+    </div>
+  </div>
+</section>
+
+{_render_shop_band_html()}
+
+<section class="editorial-section">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">CULTURE &amp; LIVING</h2>
+      <a class="sec-more" href="/culture.html">VIEW ALL &rarr;</a>
+    </div>
+    <div class="grid-3">
+      {culture_cards}
+    </div>
+  </div>
+</section>"""
+
+    page_title = f"{BRAND_DISPLAY} — Fashion, Beauty, Runway & Culture Magazine"
+    page_desc = (
+        f"{BRAND_DISPLAY} covers the latest runway collections, street style, beauty intelligence, "
+        "and cultural dispatches."
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(page_title)}</title>
+  <meta name="description" content="{html.escape(page_desc)}">
+  <link rel="canonical" href="{SITE_URL}/">
+  <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_DISPLAY)} RSS" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{html.escape(page_title)}">
+  <meta property="og:description" content="{html.escape(page_desc)}">
+  <meta property="og:url" content="{SITE_URL}/">
+  <meta property="og:site_name" content="{html.escape(BRAND_DISPLAY)}">
+{preload}{GOOGLE_FONTS_HTML}
+{PWA_HEAD_HTML}
+  <link rel="stylesheet" href="{_css_href()}">
+{_analytics_meta()}
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+{_header_html(active_slug="")}
+<main id="main-content">
+  {hero_html}
+  {body_sections}
+  {_newsletter_band_html()}
+</main>
+{_footer_html()}
+</body>
+</html>"""
+
+
+def _render_listing_page(
+    tmeta: Dict[str, str],
+    items: List[Dict[str, Any]],
+) -> str:
+    slug = tmeta["slug"]
+    title = tmeta["title"]
+    subtitle = tmeta["subtitle"]
+    canonical = f"{SITE_URL}{tmeta['path']}"
+
+    if not items:
+        body = '<p class="ed-card-excerpt" style="text-align:center;">No stories published in this section yet.</p>'
+    else:
+        lead = items[0]
+        lead_img = _picture_img_html(_resolve_image_src(lead), lead["title"], eager=True)
+        lead_author = html.escape(lead.get("author") or f"{BRAND_DISPLAY} Editors")
+        rest = items[1:]
+        cards_html = "".join(_render_card_html(it, ratio_cls="", show_excerpt=True) for it in rest)
+        grid_block = (
+            f'<div class="grid-3">{cards_html}</div>'
+            if cards_html
+            else ""
+        )
+        body = f"""<div class="cat-lead-wrap">
+  <div class="grid-2" style="align-items:center;">
+    <a class="hero-lead-media" href="{lead['rel_url']}">{lead_img}</a>
+    <div>
+      <span class="kicker">{html.escape(tmeta['label'])} &middot; LEAD STORY</span>
+      <h2 class="hero-lead-title" style="font-size:clamp(1.8rem,3vw,2.6rem);"><a href="{lead['rel_url']}">{html.escape(lead['title'])}</a></h2>
+      <p class="hero-lead-deck">{html.escape(lead.get('excerpt', ''))}</p>
+      <div class="byline-meta">BY {lead_author} &middot; {lead.get('date_display', '')}</div>
+    </div>
+  </div>
+</div>
+{grid_block}"""
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(title)} — {html.escape(BRAND_DISPLAY)}</title>
+  <meta name="description" content="{html.escape(subtitle)}">
+  <link rel="canonical" href="{canonical}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{html.escape(title)} — {html.escape(BRAND_DISPLAY)}">
+  <meta property="og:description" content="{html.escape(subtitle)}">
+  <meta property="og:url" content="{canonical}">
+{GOOGLE_FONTS_HTML}
+{PWA_HEAD_HTML}
+  <link rel="stylesheet" href="{_css_href()}">
+{_analytics_meta()}
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+{_header_html(active_slug=slug)}
+<main id="main-content">
+  <section class="cat-header">
+    <div class="container">
+      <span class="kicker">{html.escape(BRAND_DISPLAY)} SECTION</span>
+      <h1 class="cat-title">{html.escape(title)}</h1>
+      <p class="cat-subtitle">{html.escape(subtitle)}</p>
+    </div>
+  </section>
+  <div class="container" style="padding-bottom:48px;">
+    {body}
+  </div>
+  {_newsletter_band_html()}
+</main>
+{_footer_html()}
+</body>
+</html>"""
+
+
+def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> str:
+    tmeta = _topic_meta_for(_resolve_sub_category(item))
+    canonical = item["canonical_url"]
+    img_src = _resolve_image_src(item)
+    abs_img = _absolute_image_url(item)
+    preload = _hero_preload_html(img_src)
+    hero_img_html = _picture_img_html(img_src, item["title"], eager=True)
+    author = html.escape(item.get("author") or f"{BRAND_DISPLAY} Editors")
+    read_mins = _reading_time_minutes(item.get("body_html", ""))
+    pub_iso = item.get("published_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    related = [a for a in all_published if a["id"] != item["id"] and _resolve_sub_category(a) == tmeta["slug"]]
+    if len(related) < 3:
+        related.extend([a for a in all_published if a["id"] != item["id"] and a not in related])
+    related_cards = "".join(_render_card_html(r, ratio_cls="", show_excerpt=False) for r in related[:3])
+
+    ld_news = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": item["title"],
+        "description": item.get("excerpt", ""),
+        "image": [abs_img],
+        "datePublished": pub_iso,
+        "dateModified": pub_iso,
+        "author": {"@type": "Person", "name": item.get("author") or f"{BRAND_DISPLAY} Editors"},
+        "publisher": {
+            "@type": "Organization",
+            "name": BRAND_DISPLAY,
+            "url": SITE_URL,
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+    }
+    ld_crumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": BRAND_DISPLAY, "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": tmeta["label"], "item": f"{SITE_URL}{tmeta['path']}"},
+            {"@type": "ListItem", "position": 3, "name": item["title"], "item": canonical},
+        ],
+    }
+
+    u_enc = quote_plus(canonical)
+    t_enc = quote_plus(item["title"])
+    caption_text = html.escape(item.get("image_credit") or f"{BRAND_DISPLAY} Editorial")
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(item['title'])} — {html.escape(BRAND_DISPLAY)}</title>
+  <meta name="description" content="{html.escape(item.get('excerpt', ''))}">
+  <link rel="canonical" href="{canonical}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{html.escape(item['title'])}">
+  <meta property="og:description" content="{html.escape(item.get('excerpt', ''))}">
+  <meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="{html.escape(abs_img)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{html.escape(item['title'])}">
+  <meta name="twitter:description" content="{html.escape(item.get('excerpt', ''))}">
+  <meta name="twitter:image" content="{html.escape(abs_img)}">
+{preload}{GOOGLE_FONTS_HTML}
+{PWA_HEAD_HTML}
+  <link rel="stylesheet" href="{_css_href()}">
+{_analytics_meta()}
+  <script type="application/ld+json">{json.dumps(ld_news, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(ld_crumb, ensure_ascii=False)}</script>
+</head>
+<body>
+<div class="reading-progress-wrap" aria-hidden="true"><div id="reading-progress-bar" class="reading-progress-bar"></div></div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+{_header_html(active_slug=tmeta['slug'])}
+<main id="main-content" class="article-main">
+  <div class="container">
+    <header class="article-header">
+      <a class="kicker" href="{tmeta['path']}">{html.escape(tmeta['label'])}</a>
+      <h1 class="article-title">{html.escape(item['title'])}</h1>
+      <p class="article-deck">{html.escape(item.get('excerpt', ''))}</p>
+      <div class="article-meta-bar">
+        <span>BY {author}</span>
+        <span>&middot;</span>
+        <span>{html.escape(item.get('date_display', ''))}</span>
+        <span>&middot;</span>
+        <span>{read_mins} MIN READ</span>
+        <div class="share-row">
+          <a class="share-btn" data-share-network="x" href="https://twitter.com/intent/tweet?url={u_enc}&text={t_enc}" target="_blank" rel="noopener">X</a>
+          <a class="share-btn" data-share-network="pinterest" href="https://pinterest.com/pin/create/button/?url={u_enc}&description={t_enc}" target="_blank" rel="noopener">PIN</a>
+          <button class="share-btn share-copy-btn" type="button" data-copy-url="{html.escape(canonical)}">COPY LINK</button>
+        </div>
+      </div>
+    </header>
+
+    <figure class="article-hero-wrap">
+      <div class="article-hero-media">{hero_img_html}</div>
+      <figcaption class="article-hero-caption">{caption_text}</figcaption>
+    </figure>
+
+    <div class="article-body">
+      {item.get('body_html', '')}
+    </div>
+
+    <section class="related-section">
+      <div class="sec-head">
+        <h2 class="sec-title">MORE FROM {html.escape(BRAND_DISPLAY)}</h2>
+        <a class="sec-more" href="{tmeta['path']}">MORE {html.escape(tmeta['label'].upper())} &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {related_cards}
+      </div>
+    </section>
+  </div>
+  {_newsletter_band_html()}
+</main>
+{_footer_html()}
+</body>
+</html>"""
+
+
+def _write_sitemaps_and_rss(published: List[Dict[str, Any]]) -> None:
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    urls: List[str] = [f"{SITE_URL}/"]
+    urls.extend(f"{SITE_URL}{t['path']}" for t in TOPIC_PAGES)
+    urls.extend(f"{SITE_URL}{p}" for p in ("/about.html", "/editorial-policy.html", "/privacy.html", "/dmca.html"))
+    urls.extend(it["canonical_url"] for it in published)
+
+    url_entries = "\n".join(
+        f"  <url><loc>{xml_escape(u)}</loc><lastmod>{now_iso}</lastmod></url>" for u in urls
+    )
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{url_entries}\n"
+        "</urlset>\n"
+    )
+    (BASE_DIR / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+
+    news_entries = []
+    for it in published[:50]:
+        pub_iso = _parse_dt(it.get("published_at", "")).strftime("%Y-%m-%dT%H:%M:%SZ")
+        news_entries.append(
+            f"""  <url>
+    <loc>{xml_escape(it['canonical_url'])}</loc>
+    <news:news>
+      <news:publication><news:name>{xml_escape(BRAND_DISPLAY)}</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>{pub_iso}</news:publication_date>
+      <news:title>{xml_escape(it['title'])}</news:title>
+    </news:news>
+  </url>"""
+        )
+    news_sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(news_entries)
+        + "\n</urlset>\n"
+    )
+    (BASE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
+
+    rss_items = []
+    for it in published[:30]:
+        pub_rfc = format_datetime(_parse_dt(it.get("published_at", "")))
+        rss_items.append(
+            f"""    <item>
+      <title>{xml_escape(it['title'])}</title>
+      <link>{xml_escape(it['canonical_url'])}</link>
+      <guid isPermaLink="true">{xml_escape(it['canonical_url'])}</guid>
+      <pubDate>{pub_rfc}</pubDate>
+      <description>{xml_escape(it.get('excerpt', ''))}</description>
+    </item>"""
+        )
+    feed_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        "  <channel>\n"
+        f"    <title>{xml_escape(BRAND_DISPLAY)} — Fashion &amp; Culture</title>\n"
+        f"    <link>{xml_escape(SITE_URL + '/')}</link>\n"
+        f"    <description>{xml_escape(BRAND_DISPLAY)} fashion, runway, beauty &amp; style dispatches.</description>\n"
+        "    <language>en-us</language>\n"
+        + "\n".join(rss_items)
+        + "\n  </channel>\n</rss>\n"
+    )
+    (BASE_DIR / "feed.xml").write_text(feed_xml, encoding="utf-8")
+
+
+def _render_static_page(slug: str, title: str, subtitle: str, body_html: str) -> str:
+    canonical = f"{SITE_URL}/{slug}.html"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(title)} — {html.escape(BRAND_DISPLAY)}</title>
+  <meta name="description" content="{html.escape(subtitle)}">
+  <link rel="canonical" href="{canonical}">
+{GOOGLE_FONTS_HTML}
+{PWA_HEAD_HTML}
+  <link rel="stylesheet" href="{_css_href()}">
+{_analytics_meta()}
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+{_header_html(active_slug="")}
+<main id="main-content">
+  <section class="cat-header">
+    <div class="container">
+      <span class="kicker">{html.escape(BRAND_DISPLAY)} MAGAZINE</span>
+      <h1 class="cat-title">{html.escape(title)}</h1>
+      <p class="cat-subtitle">{html.escape(subtitle)}</p>
+    </div>
+  </section>
+  <div class="container" style="padding-bottom:64px;">
+    <div class="article-body">
+      {body_html}
+    </div>
+  </div>
+  {_newsletter_band_html()}
+</main>
+{_footer_html()}
+</body>
+</html>"""
+
+
+def _sync_static_pages() -> None:
+    pages = [
+        (
+            "about",
+            f"About {BRAND_DISPLAY}",
+            "Independent fashion journalism, runway critique, beauty intelligence, and modern style.",
+            f"<p>{html.escape(BRAND_DISPLAY)} (pickstylego.com) is an independent digital fashion, beauty, runway, and cultural publication dedicated to sharp editorial critique and timeless wardrobe architecture.</p>"
+            "<h2>Our Editorial Scope</h2>"
+            "<p>Across six dedicated desks—Fashion, Beauty, Runway, Culture, Shopping, and Style—our editors cover international fashion weeks, backstage artistry, gallery exhibitions, and vetted investment pieces.</p>"
+            f"<p>For press inquiries, partnerships, or editorial correspondence, contact <a href=\"mailto:{html.escape(CONTACT_EMAIL)}\">{html.escape(CONTACT_EMAIL)}</a>.</p>",
+        ),
+        (
+            "editorial-policy",
+            "Editorial Standards",
+            "Accuracy, attribution, and independent selection across every dispatch.",
+            f"<p>Every article published on {html.escape(BRAND_DISPLAY)} undergoes editorial review for factual grounding, clear source attribution, and original commentary.</p>"
+            "<h2>Affiliate &amp; Shopping Transparency</h2>"
+            "<p>Items featured in Shop The Edit are selected independently by market editors. Purchases made through partner links may earn a modest commission at no added cost to the reader.</p>"
+            "<h2>Beauty &amp; Wellness Note</h2>"
+            "<p>Skincare and cosmetic coverage is informational only and does not replace advice from a board-certified dermatologist.</p>",
+        ),
+        (
+            "privacy",
+            "Privacy Policy",
+            "How pickstylego.com handles analytics, cookies, and reader communications.",
+            f"<p>{html.escape(BRAND_DISPLAY)} respects reader privacy. We collect minimal aggregate analytics to understand readership interest across fashion and beauty sections.</p>"
+            "<h2>Cookies &amp; Analytics</h2>"
+            "<p>You can disable cookies in your browser settings at any time. Newsletter subscriptions are strictly opt-in and can be unsubscribed with one click.</p>"
+            f"<p>Questions regarding personal data may be sent to <a href=\"mailto:{html.escape(CONTACT_EMAIL)}\">{html.escape(CONTACT_EMAIL)}</a>.</p>",
+        ),
+        (
+            "dmca",
+            "DMCA &amp; Credits",
+            "Copyright, editorial photography attribution, and takedown procedures.",
+            f"<p>{html.escape(BRAND_DISPLAY)} respects intellectual property and credits photographers, agencies, and fashion houses accurately across all dispatches.</p>"
+            "<h2>Copyright Notices</h2>"
+            f"<p>If you believe any image or excerpt on pickstylego.com requires attribution adjustment or removal under the DMCA, please write to <a href=\"mailto:{html.escape(CONTACT_EMAIL)}\">{html.escape(CONTACT_EMAIL)}</a> with the exact URL and ownership details for prompt resolution.</p>",
+        ),
+    ]
+    for slug, title, subtitle, body in pages:
+        (BASE_DIR / f"{slug}.html").write_text(
+            _render_static_page(slug, title, subtitle, body), encoding="utf-8"
+        )
+
+
+def build_all() -> int:
+    _build_minified_css()
+
+    if not ARTICLES_JSON.exists():
+        print("[build_seo] No data/articles.json found.")
+        raw_articles: List[Dict[str, Any]] = []
+    else:
+        raw_articles = json.loads(ARTICLES_JSON.read_text(encoding="utf-8"))
+
+    published: List[Dict[str, Any]] = []
+    for art in raw_articles:
+        if art.get("status") != "published":
+            continue
+        img_src = _resolve_image_src(art)
+        if not img_src:
+            print(f"[build_seo] Skipping {art.get('id')} — missing image.")
+            continue
+
+        slug = _slugify(art.get("slug") or art.get("title") or "story")
+        hash6 = art.get("hash6") or _stable_hash6(art)
+        rel_url = f"/articles/{slug}-{hash6}.html"
+        canonical = f"{SITE_URL}{rel_url}"
+        dt = _parse_dt(art.get("published_at", ""))
+        sub_cat = _resolve_sub_category(art)
+
+        item = {
+            **art,
+            "slug": slug,
+            "hash6": hash6,
+            "sub_category": sub_cat,
+            "rel_url": rel_url,
+            "canonical_url": canonical,
+            "date_display": dt.strftime("%b %d, %Y").upper(),
+        }
+        published.append(item)
+
+    published.sort(key=lambda x: _parse_dt(x.get("published_at", "")), reverse=True)
+
+    # Clear stale generated article HTML files
+    for old_html in ARTICLES_DIR.glob("*.html"):
+        old_html.unlink()
+
+    for it in published:
+        out_path = BASE_DIR / it["rel_url"].lstrip("/")
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(_render_article_page(it, published), encoding="utf-8")
+
+    (BASE_DIR / "index.html").write_text(_render_homepage(published), encoding="utf-8")
+
+    for tmeta in TOPIC_PAGES:
+        cat_items = [a for a in published if _resolve_sub_category(a) == tmeta["slug"]]
+        out_file = BASE_DIR / tmeta["path"].lstrip("/")
+        out_file.write_text(_render_listing_page(tmeta, cat_items), encoding="utf-8")
+
+    _write_sitemaps_and_rss(published)
+    _sync_static_pages()
+
+    news_payload = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "articles": [
+            {
+                "id": it["id"],
+                "title": it["title"],
+                "excerpt": it.get("excerpt", ""),
+                "category": it.get("category", "fashion"),
+                "sub_category": it["sub_category"],
+                "url": it["canonical_url"],
+                "image_url": _absolute_image_url(it),
+                "published_at": it.get("published_at", ""),
+            }
+            for it in published[:60]
+        ],
+    }
+    NEWS_JSON.write_text(json.dumps(news_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[build_seo] Built {len(published)} articles, homepage, {len(TOPIC_PAGES)} fashion sections, sitemaps, feed.xml, and data/news.json.")
+    return len(published)
+
+
+if __name__ == "__main__":
+    build_all()

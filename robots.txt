@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /data/
+Disallow: /scripts/
+
+Sitemap: https://pickstylego.com/sitemap.xml
+Sitemap: https://pickstylego.com/news-sitemap.xml
