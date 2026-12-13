@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T07:25:13Z",
+  "updated_at": "2026-12-13T23:38:33Z",
   "articles": [
+    {
+      "id": "rss-6595391e",
+      "title": "The Art of the Slumber: When Duvet Couture Takes the Runway",
+      "excerpt": "<i>From the bedroom to the atelier, the latest campaign from Freedom redefines the boundaries of domestic luxury through the lens of high-fashion craftsmanship.</i>",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-art-of-the-slumber-when-duvet-couture-takes-the-runway-ec8223.html",
+      "image_url": "https://pickstylego.com/assets/images/ec8223.jpg",
+      "published_at": "2026-12-13T23:37:20Z"
+    },
+    {
+      "id": "rss-24bb200e",
+      "title": "The Stan Smith Pivot: Adidas Reimagines the Ballet Flat for the Modern Muse",
+      "excerpt": "<i>The iconic court shoe sheds its laces to embrace a delicate, gathered silhouette. Camille Diorio explores the evolution of the new adidas Stan Smith Ballerina.</i>",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-stan-smith-pivot-adidas-reimagines-the-ballet-flat-for-the-modern-mu-d2d699.html",
+      "image_url": "https://pickstylego.com/assets/images/d2d699.jpg",
+      "published_at": "2026-12-13T23:35:45Z"
+    },
+    {
+      "id": "rss-e3d7f84a",
+      "title": "Angelina Jolie’s Mumbai Moment: A Study in Architectural Elegance",
+      "excerpt": "<i>At the Time100 Next India Gala, Angelina Jolie eschewed the standard red-carpet silhouette in favor of a golden, fluid kaftan that redefined modern grace.</i>",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/angelina-jolie-s-mumbai-moment-a-study-in-architectural-elegance-940a3e.html",
+      "image_url": "https://pickstylego.com/assets/images/940a3e.jpg",
+      "published_at": "2026-12-13T23:34:23Z"
+    },
     {
       "id": "rss-3d2e58ba",
       "title": "Vatican Chic: Inside the Clooneys’ Rome Beauty Aesthetic",
