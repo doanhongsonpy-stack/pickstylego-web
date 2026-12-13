@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T17:17:43Z",
+  "updated_at": "2026-12-13T07:25:13Z",
   "articles": [
+    {
+      "id": "rss-3d2e58ba",
+      "title": "Vatican Chic: Inside the Clooneys’ Rome Beauty Aesthetic",
+      "excerpt": "<i>When the Clooneys met the Pope, the approach to grooming was one of quiet, deliberate refinement. Here is how Dimitris Giannetos orchestrated their Roman holiday.</i>",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/vatican-chic-inside-the-clooneys-rome-beauty-aesthetic-e29d98.html",
+      "image_url": "https://pickstylego.com/assets/images/e29d98.jpg",
+      "published_at": "2026-12-13T07:25:01Z"
+    },
+    {
+      "id": "rss-c0a0c683",
+      "title": "The London Edit: Seven Sartorial Shifts for the New Year",
+      "excerpt": "<i>As we pivot toward the new year, we look to the London vanguard to define the season’s most enduring silhouettes and sophisticated styling codes.</i>",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-london-edit-seven-sartorial-shifts-for-the-new-year-8fdcde.html",
+      "image_url": "https://pickstylego.com/assets/images/8fdcde.jpg",
+      "published_at": "2026-12-13T07:24:02Z"
+    },
+    {
+      "id": "rss-e7588948",
+      "title": "The New Vanguard: Aisling Camps and the Shifting Moral Compass of Luxury",
+      "excerpt": "<i>As Aisling Camps claims the 2026 Empowered Vision Award, the industry confronts a seismic shift in ethics and the cooling of legacy powerhouses.</i>",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-new-vanguard-aisling-camps-and-the-shifting-moral-compass-of-luxury-752cdb.html",
+      "image_url": "https://pickstylego.com/assets/images/752cdb.jpg",
+      "published_at": "2026-12-13T07:23:21Z"
+    },
     {
       "id": "rss-29755a0d",
       "title": "The Beauty Edit: Cellular Longevity and the Art of the Invisible Finish",
