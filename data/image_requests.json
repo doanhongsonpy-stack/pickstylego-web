@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-e972feb5",
+    "slug": "the-new-utility-vans-reimagines-the-half-cab-as-a-sculptural-skate-boot",
+    "hash6": "57d3b7",
+    "title": "The New Utility: Vans Reimagines the Half Cab as a Sculptural Skate Boot",
+    "category": "style",
+    "suggested_queries": [
+      "minimalist fashion editorial sage green suede boots",
+      "The New Utility: Vans Reimagines the Half Cab as a Sculptural Skate Boot"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T11:14:28Z",
+    "updated_at": "2026-12-15T11:14:28Z"
+  },
+  {
     "article_id": "rss-26ba7e36",
     "slug": "the-new-curio-why-high-fashion-is-embracing-the-playful-allure-of-bag-ch",
     "hash6": "89f810",
@@ -9,10 +24,12 @@
       "luxury handbag with colorful charms",
       "The New Curio: Why High Fashion is Embracing the Playful Allure of Bag Charms"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-14T12:54:39Z",
-    "updated_at": "2026-12-14T12:54:39Z"
+    "updated_at": "2026-12-15T11:17:01Z",
+    "image_local": "/assets/images/89f810.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/pendant-heart-crown-rhinestones-2867205/\" target=\"_blank\" rel=\"noopener noreferrer\">pixel2013</a> via Pixabay"
   },
   {
     "article_id": "rss-51c867fa",
@@ -24,10 +41,12 @@
       "luxury diamond ring architectural lighting",
       "The Geometry of Desire: Why the Asscher Cut Remains the Ultimate Art Deco Icon"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-14T12:53:27Z",
-    "updated_at": "2026-12-14T12:53:27Z"
+    "updated_at": "2026-12-15T11:17:29Z",
+    "image_local": "/assets/images/48bbec.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@nazinamari?utm_source=coda_pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Marina Nazina</a> on <a href=\"https://unsplash.com/?utm_source=coda_pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-62b21999",
