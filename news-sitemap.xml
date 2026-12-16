@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-velvet-green-revolution-why-the-new-samba-is-the-season-s-best-suit-38ed1f.html</loc>
+    <news:news>
+      <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T05:41:32Z</news:publication_date>
+      <news:title>The Velvet Green Revolution: Why the New Samba is the Season’s Best Suit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-year-of-the-transitional-layer-redefining-the-winter-wardrobe-37467a.html</loc>
+    <news:news>
+      <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T05:40:07Z</news:publication_date>
+      <news:title>The Year of the Transitional Layer: Redefining the Winter Wardrobe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-blueprint-fifteen-designers-decode-the-business-of-2026-9ff2a4.html</loc>
+    <news:news>
+      <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T05:39:29Z</news:publication_date>
+      <news:title>The New Blueprint: Fifteen Designers Decode the Business of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-cinematic-gaze-miu-miu-and-lacma-forge-a-new-visual-dialogue-205492.html</loc>
     <news:news>
       <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
@@ -206,6 +230,14 @@
       <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T06:00:00Z</news:publication_date>
       <news:title>Off-Duty Uniform: How Stylists Wear Monochrome Knits Right Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-vertical-aesthetic-how-victor-wembanyama-redefined-modern-tailoring-c64d82.html</loc>
+    <news:news>
+      <news:publication><news:name>CODA</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T19:55:48Z</news:publication_date>
+      <news:title>The Vertical Aesthetic: How Victor Wembanyama Redefined Modern Tailoring</news:title>
     </news:news>
   </url>
 </urlset>
