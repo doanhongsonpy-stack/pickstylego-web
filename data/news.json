@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T05:43:43Z",
+  "updated_at": "2026-12-16T16:53:34Z",
   "articles": [
+    {
+      "id": "rss-1c3ba567",
+      "title": "The Quiet Curation: Where the Industry Sources High-End Aesthetics for Less",
+      "excerpt": "Ava Sterling explores the strategic market shift toward high-street staples that mirror the architectural precision and material integrity of the season’s most coveted runway labels.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-quiet-curation-where-the-industry-sources-high-end-aesthetics-for-le-97908d.html",
+      "image_url": "https://pickstylego.com/assets/images/97908d.jpg",
+      "published_at": "2026-12-16T16:50:37Z"
+    },
+    {
+      "id": "rss-65fc4334",
+      "title": "The High-Low Convergence: Julianne Moore and the Art of the Bravo Lip",
+      "excerpt": "When an Academy Award winner adopts the beauty signatures of reality television, it signals a sophisticated shift in how we perceive modern celebrity performance and polish.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-high-low-convergence-julianne-moore-and-the-art-of-the-bravo-lip-3b24de.html",
+      "image_url": "https://pickstylego.com/assets/images/3b24de.jpg",
+      "published_at": "2026-12-16T16:49:45Z"
+    },
+    {
+      "id": "rss-16a1e6ff",
+      "title": "The Scent of Sovereignty: Which Retailers Are Defining the Indie Fragrance Era?",
+      "excerpt": "As the prestige market pivots toward niche houses, the race to curate the next cult-classic scent has become the ultimate test of retail intuition and brand longevity.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-scent-of-sovereignty-which-retailers-are-defining-the-indie-fragranc-e5935c.html",
+      "image_url": "https://pickstylego.com/assets/images/e5935c.jpg",
+      "published_at": "2026-12-16T16:48:55Z"
+    },
     {
       "id": "rss-4b2d8938",
       "title": "The Velvet Green Revolution: Why the New Samba is the Season’s Best Suit",
