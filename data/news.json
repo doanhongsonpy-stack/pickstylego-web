@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T16:53:34Z",
+  "updated_at": "2026-12-16T23:55:12Z",
   "articles": [
+    {
+      "id": "rss-c77f7a9e",
+      "title": "Chasing the Aurora: Six Icelandic Sanctuaries for the Modern Nomad",
+      "excerpt": "<i>As the solar cycle reaches its peak, Iceland’s wild landscapes offer a front-row seat to the heavens. We curate six stays where architectural minimalism meets the ethereal dance of the Northern Lights.</i>",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/chasing-the-aurora-six-icelandic-sanctuaries-for-the-modern-nomad-03512f.html",
+      "image_url": "https://pickstylego.com/assets/images/03512f.jpg",
+      "published_at": "2026-12-16T23:51:12Z"
+    },
+    {
+      "id": "rss-a4530653",
+      "title": "The New Balance 1890A: A Study in Textural Subversion and Pink Snakeskin",
+      "excerpt": "Camille Diorio explores how the Holiday 2026 'Pink Eraser' drop redefines the hybrid sneaker, blending the formality of a moc-toe loafer with a daring, tactile edge.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-new-balance-1890a-a-study-in-textural-subversion-and-pink-snakeskin-6c4260.html",
+      "image_url": "https://pickstylego.com/assets/images/6c4260.jpg",
+      "published_at": "2026-12-16T23:50:09Z"
+    },
     {
       "id": "rss-1c3ba567",
       "title": "The Quiet Curation: Where the Industry Sources High-End Aesthetics for Less",
