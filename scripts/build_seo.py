@@ -263,7 +263,8 @@ def _header_html(active_slug: str = "") -> str:
         f'<a href="{t["path"]}">{html.escape(t["label"])}</a>'
         for t in TOPIC_PAGES
     )
-    return f"""<header class="site-header">
+    return f"""<div class="top-promo-bar">THE WINTER ISSUE &middot; FRONT ROW RUNWAY &middot; SHOP THE EDIT</div>
+<header class="site-header">
   <div class="masthead-top">
     <div class="container masthead-top-inner">
       <div class="masthead-left">
@@ -475,6 +476,30 @@ def _render_shop_band_html() -> str:
 </section>"""
 
 
+def _render_feature_pair_card(it: Dict[str, Any]) -> str:
+    tmeta = _topic_meta_for(_resolve_sub_category(it))
+    img_html = _picture_img_html(_resolve_image_src(it), it["title"], eager=False)
+    author = html.escape(it.get("author") or f"{BRAND_DISPLAY} Editors")
+    return f"""<article class="feature-pair-card">
+  <a class="feature-pair-media" href="{it['rel_url']}">{img_html}</a>
+  <div class="feature-pair-body">
+    <a class="kicker" href="{tmeta['path']}">{html.escape(tmeta['label'])}</a>
+    <h3 class="feature-pair-title"><a href="{it['rel_url']}">{html.escape(it['title'])}</a></h3>
+    <p class="feature-pair-deck">{html.escape(it.get('excerpt', ''))}</p>
+    <div class="byline-meta">BY {author}</div>
+  </div>
+</article>"""
+
+
+def _centered_sec_head(title: str, href: str, link_label: str) -> str:
+    return f"""<div class="sec-head-centered">
+  <div class="sec-head-line-row">
+    <h2 class="sec-title">{title}</h2>
+  </div>
+  <a class="sec-more" href="{href}">{link_label} &rarr;</a>
+</div>"""
+
+
 def _render_homepage(published: List[Dict[str, Any]]) -> str:
     if not published:
         hero_html = """<section class="hero-section">
@@ -493,38 +518,39 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
         lead_img_html = _picture_img_html(lead_img_src, lead["title"], eager=True)
         lead_author = html.escape(lead.get("author") or f"{BRAND_DISPLAY} Editors")
 
-        latest_items = published[1:6] or published[:4]
-        latest_html_parts = []
-        for i, item in enumerate(latest_items, start=1):
+        trending_items = published[1:5] or published[:4]
+        trending_cards = []
+        for i, item in enumerate(trending_items, start=1):
             imeta = _topic_meta_for(_resolve_sub_category(item))
-            latest_html_parts.append(
-                f"""<div class="latest-item">
-  <div class="latest-num">{i:02d}</div>
+            thumb_html = _picture_img_html(_resolve_image_src(item), item["title"], eager=False)
+            trending_cards.append(
+                f"""<article class="trending-card">
+  <a class="trending-thumb" href="{item['rel_url']}">{thumb_html}</a>
   <div>
-    <a class="kicker" href="{imeta['path']}">{html.escape(imeta['label'])}</a>
-    <h3 class="latest-item-title"><a href="{item['rel_url']}">{html.escape(item['title'])}</a></h3>
-    <div class="byline-meta">{_reading_time_minutes(item.get('body_html', ''))} MIN READ</div>
+    <div class="trending-num">{i:02d} &middot; {html.escape(imeta['label'])}</div>
+    <h3 class="trending-title"><a href="{item['rel_url']}">{html.escape(item['title'])}</a></h3>
   </div>
-</div>"""
+</article>"""
             )
 
-        hero_html = f"""<section class="hero-section">
-  <div class="container hero-split">
-    <article class="hero-lead">
-      <a class="hero-lead-media" href="{lead['rel_url']}">{lead_img_html}</a>
-      <div class="hero-lead-body">
-        <a class="kicker" href="{lead_meta['path']}">{html.escape(lead_meta['label'])}</a>
-        <h1 class="hero-lead-title"><a href="{lead['rel_url']}">{html.escape(lead['title'])}</a></h1>
-        <p class="hero-lead-deck">{html.escape(lead.get('excerpt', ''))}</p>
-        <div class="byline-meta">BY {lead_author} &middot; {lead.get('date_display', '')}</div>
-      </div>
-    </article>
-    <aside class="latest-rail" aria-label="The Latest">
-      <div class="latest-rail-head">
-        <h2 class="latest-rail-title">THE LATEST</h2>
-      </div>
-      {"".join(latest_html_parts)}
-    </aside>
+        hero_html = f"""<section class="cover-hero-wrap">
+  <article class="cover-hero">
+    <a class="cover-hero-media" href="{lead['rel_url']}">{lead_img_html}</a>
+    <div class="cover-hero-scrim" aria-hidden="true"></div>
+    <div class="cover-hero-overlay">
+      <a class="kicker" href="{lead_meta['path']}">{html.escape(lead_meta['label'])} &middot; COVER STORY</a>
+      <h1 class="cover-hero-title"><a href="{lead['rel_url']}">{html.escape(lead['title'])}</a></h1>
+      <p class="cover-hero-deck">{html.escape(lead.get('excerpt', ''))}</p>
+      <div class="byline-meta">BY {lead_author} &middot; {lead.get('date_display', '')}</div>
+    </div>
+  </article>
+</section>
+<section class="trending-strip" aria-label="Trending Now">
+  <div class="container">
+    <h2 class="trending-strip-label">TRENDING NOW</h2>
+    <div class="trending-grid">
+      {"".join(trending_cards)}
+    </div>
   </div>
 </section>"""
 
@@ -535,31 +561,33 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
                 primary.extend(fallback[: count - len(primary)])
             return primary[:count]
 
-        used_ids: set[str] = {lead["id"]}
+        used_ids: set[str] = {a["id"] for a in published[:5]}
 
-        fashion_items = _pick_for({"fashion", "style", "shopping"}, 4, used_ids)
-        fashion_cards = "".join(_render_card_html(it, ratio_cls="", show_excerpt=True) for it in fashion_items)
+        fashion_items = _pick_for({"fashion", "style"}, 6, used_ids)
+        fashion_pair = "".join(_render_feature_pair_card(it) for it in fashion_items[:2])
+        fashion_row = "".join(_render_card_html(it, ratio_cls="", show_excerpt=False) for it in fashion_items[2:6])
 
-        runway_items = _pick_for({"runway", "fashion"}, 4, set())
+        runway_items = _pick_for({"runway"}, 4, set())
         runway_lead = runway_items[0]
         runway_sub = runway_items[1:4]
         runway_lead_img = _picture_img_html(_resolve_image_src(runway_lead), runway_lead["title"], eager=False)
         runway_sub_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in runway_sub)
 
-        beauty_items = _pick_for({"beauty"}, 3, set())
-        beauty_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=True) for it in beauty_items)
+        beauty_items = _pick_for({"beauty"}, 5, set())
+        beauty_pair = "".join(_render_feature_pair_card(it) for it in beauty_items[:2])
+        beauty_row = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in beauty_items[2:5])
 
-        culture_items = _pick_for({"culture", "style"}, 3, set())
-        culture_cards = "".join(_render_card_html(it, ratio_cls="ratio-16x10", show_excerpt=True) for it in culture_items)
+        culture_items = _pick_for({"culture", "style", "shopping"}, 4, set())
+        culture_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in culture_items)
 
         body_sections = f"""<section class="editorial-section">
   <div class="container">
-    <div class="sec-head">
-      <h2 class="sec-title">FASHION &amp; STYLE</h2>
-      <a class="sec-more" href="/fashion.html">VIEW ALL &rarr;</a>
+    {_centered_sec_head("FASHION", "/fashion.html", "EXPLORE ALL FASHION")}
+    <div class="feature-pair">
+      {fashion_pair}
     </div>
     <div class="grid-4">
-      {fashion_cards}
+      {fashion_row}
     </div>
   </div>
 </section>
@@ -587,12 +615,12 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
 
 <section class="editorial-section">
   <div class="container">
-    <div class="sec-head">
-      <h2 class="sec-title">BEAUTY</h2>
-      <a class="sec-more" href="/beauty.html">VIEW ALL &rarr;</a>
+    {_centered_sec_head("BEAUTY", "/beauty.html", "EXPLORE ALL BEAUTY")}
+    <div class="feature-pair">
+      {beauty_pair}
     </div>
     <div class="grid-3">
-      {beauty_cards}
+      {beauty_row}
     </div>
   </div>
 </section>
@@ -601,11 +629,8 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
 
 <section class="editorial-section">
   <div class="container">
-    <div class="sec-head">
-      <h2 class="sec-title">CULTURE &amp; LIVING</h2>
-      <a class="sec-more" href="/culture.html">VIEW ALL &rarr;</a>
-    </div>
-    <div class="grid-3">
+    {_centered_sec_head("CULTURE &amp; STYLE", "/culture.html", "EXPLORE CULTURE")}
+    <div class="grid-4">
       {culture_cards}
     </div>
   </div>

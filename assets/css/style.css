@@ -91,7 +91,17 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
   transition: width 0.08s linear;
 }
 
-/* 2-Tier ELLE-Style Masthead */
+/* 2-Tier ELLE-Style Masthead + Top Promo Bar */
+.top-promo-bar {
+  background: #000000;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 7px 16px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
 .site-header {
   position: sticky;
   top: 0;
@@ -315,7 +325,225 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
 }
 .band-dark .byline-meta { color: #A8A8A8; }
 
-/* Hero Split (65% Lead Feature + 35% The Latest Wire) */
+/* ELLE Cover Hero Stage + 4-Column Trending Strip */
+.cover-hero-wrap {
+  padding: 20px 0 0;
+}
+.cover-hero {
+  position: relative;
+  max-width: 1360px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #111111;
+}
+.cover-hero-media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  max-height: 76vh;
+  width: 100%;
+  overflow: hidden;
+}
+.cover-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.7s ease;
+}
+.cover-hero:hover .cover-hero-media img {
+  transform: scale(1.02);
+}
+.cover-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.78) 0%,
+    rgba(0, 0, 0, 0.36) 44%,
+    rgba(0, 0, 0, 0.04) 78%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  pointer-events: none;
+}
+.cover-hero-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 32px 36px;
+  text-align: center;
+  color: #FFFFFF;
+  z-index: 2;
+}
+.cover-hero-overlay .kicker {
+  color: #FFFFFF;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+  padding-bottom: 4px;
+  margin-bottom: 12px;
+}
+.cover-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.4vw, 4rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  max-width: 22ch;
+  margin: 0 auto 12px;
+  color: #FFFFFF;
+}
+.cover-hero-title a { color: #FFFFFF; }
+.cover-hero-deck {
+  font-family: var(--font-editorial);
+  font-size: clamp(1.1rem, 1.7vw, 1.4rem);
+  font-style: italic;
+  line-height: 1.38;
+  max-width: 58ch;
+  margin: 0 auto 12px;
+  color: rgba(255, 255, 255, 0.92);
+}
+.cover-hero-overlay .byline-meta {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* 4-Column Trending Strip below Cover Hero */
+.trending-strip {
+  padding: 28px 0 36px;
+  border-bottom: 1px solid var(--line);
+}
+.trending-strip-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+  color: var(--ink);
+}
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+}
+.trending-card {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 4px 18px 4px 0;
+  border-right: 1px solid var(--line);
+  margin-right: 18px;
+}
+.trending-card:last-child {
+  border-right: 0;
+  margin-right: 0;
+  padding-right: 0;
+}
+.trending-thumb {
+  width: 84px;
+  height: 84px;
+  overflow: hidden;
+  background: #F2F2F2;
+  flex-shrink: 0;
+}
+.trending-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.trending-num {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.trending-title {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.24;
+  margin: 0;
+}
+
+/* ELLE Centered Display Section Headers */
+.sec-head-centered {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.sec-head-line-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+.sec-head-line-row::before,
+.sec-head-line-row::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--ink);
+}
+.sec-head-centered .sec-title {
+  font-size: clamp(2rem, 3.6vw, 3.05rem);
+  letter-spacing: 0.08em;
+}
+.sec-head-centered .sec-more {
+  display: inline-block;
+  margin-top: 2px;
+}
+
+/* 2-Column Oversized Feature Pair */
+.feature-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-bottom: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+}
+.feature-pair-card {
+  display: flex;
+  flex-direction: column;
+}
+.feature-pair-media {
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #F2F2F2;
+  margin-bottom: 16px;
+}
+.feature-pair-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.5s ease;
+}
+.feature-pair-card:hover .feature-pair-media img {
+  transform: scale(1.025);
+}
+.feature-pair-body {
+  text-align: center;
+  padding: 0 12px;
+}
+.feature-pair-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+.feature-pair-deck {
+  font-family: var(--font-editorial);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  margin: 0 auto 8px;
+  max-width: 46ch;
+}
+
+/* Hero Split (kept for listing/fallback compatibility) */
 .hero-section {
   padding: 36px 0 44px;
   border-bottom: 1px solid var(--line);
@@ -908,6 +1136,8 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trending-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .trending-card { border-right: 0; margin-right: 0; padding-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 16px; }
   .hero-split { grid-template-columns: 1fr; }
   .runway-hero-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -915,11 +1145,20 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
 
 @media (max-width: 720px) {
   .container { padding: 0 16px; }
+  .top-promo-bar { font-size: 0.56rem; letter-spacing: 0.14em; }
   .edition-tag, .nav-shop-link { display: none; }
   .masthead-top-inner { min-height: 62px; }
   .btn-subscribe { padding: 7px 11px; font-size: 0.64rem; }
   .nav-links { justify-content: flex-start; gap: 20px; }
-  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .cover-hero-wrap { padding-top: 0; }
+  .cover-hero-media { aspect-ratio: 4 / 3; max-height: none; }
+  .cover-hero-scrim { display: none; }
+  .cover-hero-overlay { position: static; background: #FFFFFF; color: var(--ink); padding: 20px 16px 24px; border-bottom: 1px solid var(--line); }
+  .cover-hero-overlay .kicker { color: var(--ink); border-bottom-color: var(--ink); }
+  .cover-hero-title, .cover-hero-title a { color: var(--ink); }
+  .cover-hero-deck { color: var(--ink-soft); }
+  .cover-hero-overlay .byline-meta { color: var(--muted); }
+  .trending-grid, .feature-pair, .grid-3, .grid-2 { grid-template-columns: 1fr; }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .newsletter-form { flex-direction: column; gap: 8px; }
   .newsletter-form input { border-right: 1px solid var(--ink); }
