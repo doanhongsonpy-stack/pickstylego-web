@@ -25,11 +25,11 @@
     var banner = document.createElement("aside");
     banner.id = "pwa-install-banner";
     banner.className = "pwa-install-banner";
-    banner.setAttribute("aria-label", "Install coda App");
+    banner.setAttribute("aria-label", "Install PickStyleGo App");
     banner.innerHTML =
       '<div class="pwa-banner-text">' +
-      "<strong>Save coda</strong>" +
-      "<span>Quick access to Pet Toxin Checker &amp; FDA recall alerts.</span>" +
+      "<strong>Save PickStyleGo</strong>" +
+      "<span>Quick access to runway, fashion &amp; beauty dispatches.</span>" +
       "</div>" +
       '<div class="pwa-banner-actions">' +
       '<button type="button" class="pwa-install-btn">Add App</button>' +

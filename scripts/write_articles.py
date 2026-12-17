@@ -1,8 +1,9 @@
-"""Rewrite queued RSS items into original CODA luxury fashion magazine articles across 6 editorial desks."""
+"""Rewrite queued RSS items into original PickStyleGo luxury fashion magazine articles across 6 editorial desks."""
 
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import re
 from datetime import datetime, timezone
@@ -49,9 +50,14 @@ EDITORIAL_PERSONAS: Dict[str, Dict[str, str]] = {
 FASHION_CATEGORIES = ("fashion", "beauty", "runway", "culture", "shopping", "style")
 
 
+def _plain_text(text: str) -> str:
+    cleaned = re.sub(r"<[^>]+>", "", html.unescape(text or ""))
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
 def _slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
-    return s[:72].strip("-") or "coda-editorial"
+    return s[:72].strip("-") or "pickstylego-editorial"
 
 
 def _parse_iso(ts: str) -> datetime:
@@ -120,7 +126,7 @@ def rewrite_queued_articles(max_per_run: int = 3) -> int:
     published_count = 0
     tried_ids: Set[str] = set()
     max_attempts = max_per_run + 4
-    brand_display = (BRAND_NAME or "CODA").strip().upper()
+    brand_display = (BRAND_NAME or "PickStyleGo").strip().upper()
 
     for _ in range(max_attempts):
         if published_count >= max_per_run:
@@ -162,8 +168,8 @@ Rules:
 
 Return strictly JSON:
 {{
-  "title": "Chic editorial magazine headline (45-78 chars)",
-  "excerpt": "1-2 sentence italic-style editorial deck (110-175 chars)",
+  "title": "Chic editorial magazine headline (45-78 chars, plain text, no HTML tags)",
+  "excerpt": "1-2 sentence plain-text editorial deck without HTML tags (110-175 chars)",
   "body_html": "<p>...</p><h2>...</h2><p>...</p><blockquote>...</blockquote>...",
   "image_query": "short fashion editorial photo query",
   "image_alt": "descriptive editorial alt text"
@@ -171,7 +177,7 @@ Return strictly JSON:
 
         try:
             draft = gemini.generate_json(prompt, max_output_tokens=2600, temperature=0.45)
-            new_title = draft["title"].strip()
+            new_title = _plain_text(draft["title"])
             body_html = draft["body_html"].strip()
             passed, issues, metrics = audit_article(
                 new_title, body_html, sub_category, min_words=350, max_words=1000
@@ -198,9 +204,9 @@ Return strictly JSON:
             item["sub_category"] = sub_category
             item["author"] = persona["name"]
             item["persona"] = persona["desk"]
-            item["excerpt"] = draft.get("excerpt", "").strip()[:220]
+            item["excerpt"] = _plain_text(draft.get("excerpt", ""))[:220]
             item["body_html"] = body_html
-            item["image_alt"] = draft.get("image_alt", new_title).strip()
+            item["image_alt"] = _plain_text(draft.get("image_alt", new_title)) or new_title
             item["image_query"] = img_query
             item["word_count"] = metrics["word_count"]
 

@@ -35,7 +35,7 @@ ALLOWED_OPENVERSE_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 UNSPLASH_HOURLY_CAP = 45  # Strictly below 50 req/h limit
 DEDUP_WINDOW_DAYS = 21
 DHASH_MAX_HAMMING = 6
-WIKIMEDIA_USER_AGENT = f"CODAMagazine/2.0 (https://pickstylego.com; {CONTACT_EMAIL})"
+WIKIMEDIA_USER_AGENT = f"PickStyleGoMagazine/2.0 (https://pickstylego.com; {CONTACT_EMAIL})"
 
 HF_FLUX_MODEL = "black-forest-labs/FLUX.1-schnell"
 HF_ENDPOINTS = (
@@ -44,67 +44,60 @@ HF_ENDPOINTS = (
 )
 
 ABSTRACT_AI_ALLOWED_KEYWORDS = (
-    "pet insurance",
-    "insurance",
-    "rental law",
-    "tenant law",
-    "renter rights",
-    "landlord",
-    "lease",
-    "hoa",
-    "renovation budget",
-    "remodel budget",
-    "home budget",
-    "budgeting",
-    "cost breakdown",
-    "vet bill",
-    "financing",
-    "legal",
-    "liability",
-    "warranty",
-    "tax deduction",
-    "policy comparison",
+    "fashion week calendar",
+    "luxury market",
+    "retail earnings",
+    "fashion economics",
+    "supply chain",
+    "sustainability report",
+    "resale market",
+    "luxury pricing",
+    "copyright",
+    "trademark",
+    "fashion law",
+    "tariff",
+    "brand valuation",
+    "consumer trend",
+    "beauty regulation",
+    "cosmetic regulation",
 )
 
 CONCRETE_REAL_PHOTO_KEYWORDS = (
-    "dog",
-    "dogs",
-    "puppy",
-    "canine",
-    "cat",
-    "cats",
-    "kitten",
-    "feline",
-    "paw",
-    "fur",
-    "litter",
-    "sofa",
-    "couch",
-    "rug",
-    "carpet",
-    "floor",
-    "hardwood",
-    "furniture",
-    "kitchen",
-    "pantry",
-    "fridge",
-    "refrigerator",
-    "counter",
-    "sink",
-    "dishwasher",
-    "washer",
-    "dryer",
-    "vacuum",
-    "appliance",
-    "plant",
-    "plants",
-    "houseplant",
-    "garden",
-    "lawn",
-    "backyard",
-    "cleaning",
-    "towel",
-    "blanket",
+    "fashion",
+    "runway",
+    "couture",
+    "street style",
+    "tailoring",
+    "blazer",
+    "coat",
+    "trench",
+    "dress",
+    "gown",
+    "knitwear",
+    "cashmere",
+    "denim",
+    "leather",
+    "handbag",
+    "tote",
+    "heels",
+    "loafers",
+    "sneakers",
+    "sunglasses",
+    "jewelry",
+    "watch",
+    "beauty",
+    "skincare",
+    "makeup",
+    "lipstick",
+    "serum",
+    "fragrance",
+    "perfume",
+    "model",
+    "editorial",
+    "atelier",
+    "gallery",
+    "exhibition",
+    "wardrobe",
 )
 
 
@@ -294,7 +287,7 @@ def _search_unsplash(query: str, used_urls: set) -> List[Dict[str, str]]:
             user = item.get("user", {})
             author_name = user.get("name") or "Unsplash Contributor"
             author_link = user.get("links", {}).get("html") or "https://unsplash.com"
-            utm = "?utm_source=coda_pickstylego&utm_medium=referral"
+            utm = "?utm_source=pickstylego&utm_medium=referral"
             credit_html = (
                 f'Photo by <a href="{author_link}{utm}" target="_blank" rel="noopener noreferrer">'
                 f"{author_name}</a> on "
@@ -817,7 +810,7 @@ def fetch_and_prepare_image(
 ) -> Tuple[Optional[str], Optional[str]]:
     """Run 2-round real photo search (specific -> broad) across clean stock sources + 3-layer 21-day dedup + Vision QC.
 
-    Hard rule: 100% real photos for dogs, cats, furniture, appliances, plants.
+    Hard rule: 100% real photos for runway, street style, garments, accessories, and beauty products.
     AI illustration (HF_TOKEN) is allowed ONLY for abstract topics when both real-photo rounds fail.
     Otherwise returns (None, None) so caller queues pending_image without generating Editorial Graphic cards.
     """
@@ -901,7 +894,7 @@ def queue_pending_image_request(
         "slug": article_draft.get("slug", ""),
         "hash6": article_draft.get("hash6", ""),
         "title": article_draft.get("title", ""),
-        "category": article_draft.get("category", "pet"),
+        "category": article_draft.get("category", "fashion"),
         "suggested_queries": clean_queries[:4],
         "status": "pending",
         "reason": reason,

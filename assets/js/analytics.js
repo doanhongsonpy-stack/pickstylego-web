@@ -6,14 +6,17 @@
   const gcMeta = document.querySelector('meta[name="goatcounter-site"]');
 
   const gtmId =
+    (window.PSG_ANALYTICS && window.PSG_ANALYTICS.gtmId) ||
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.gtmId) ||
     (gtmMeta && gtmMeta.content) ||
     "";
   const ga4Id =
+    (window.PSG_ANALYTICS && window.PSG_ANALYTICS.ga4Id) ||
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.ga4Id) ||
     (gaMeta && gaMeta.content) ||
     "";
   const goatSite =
+    (window.PSG_ANALYTICS && window.PSG_ANALYTICS.goatcounterSite) ||
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.goatcounterSite) ||
     (gcMeta && gcMeta.content) ||
     "";
@@ -64,7 +67,7 @@
     if (!anchor) return;
 
     const href = anchor.getAttribute("href") || "";
-    const promoId = anchor.getAttribute("data-promo-id") || "meovant-link";
+    const promoId = anchor.getAttribute("data-promo-id") || "pickstylego-shop-link";
     const productName =
       anchor.getAttribute("data-promo-title") ||
       (anchor.textContent || "").trim().slice(0, 80) ||
@@ -88,7 +91,7 @@
 
     if (href.indexOf("shop.pickstylego.com") !== -1 || anchor.hasAttribute("data-promo-id")) {
       window.dataLayer.push({
-        event: "meovant_outbound_click",
+        event: "pickstylego_outbound_click",
         promo_id: promoId,
         product_name: productName,
         placement: placement,
@@ -106,7 +109,7 @@
         page_path: pagePath
       });
       if (href.indexOf("shop.pickstylego.com") !== -1 || anchor.hasAttribute("data-promo-id")) {
-        window.gtag("event", "meovant_outbound_click", {
+        window.gtag("event", "pickstylego_outbound_click", {
           promo_id: promoId,
           product_name: productName,
           placement: placement,
@@ -118,8 +121,8 @@
 
     if (window.goatcounter && typeof window.goatcounter.count === "function") {
       window.goatcounter.count({
-        path: "meovant-click/" + encodeURIComponent(subCategory) + "/" + encodeURIComponent(promoId),
-        title: "Meovant Click: " + productName,
+        path: "pickstylego-shop-click/" + encodeURIComponent(subCategory) + "/" + encodeURIComponent(promoId),
+        title: "PickStyleGo Shop Click: " + productName,
         event: true
       });
     }

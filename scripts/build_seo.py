@@ -1,4 +1,4 @@
-"""Build static HTML pages (ELLE-inspired luxury fashion editorial layout for CODA), XML sitemaps, RSS 2.0 feed.xml, and data/news.json."""
+"""Build static HTML pages (ELLE-inspired luxury fashion editorial layout for PickStyleGo), XML sitemaps, RSS 2.0 feed.xml, and data/news.json."""
 
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ from config import (
     STORE_URL,
 )
 
-BRAND_DISPLAY = (BRAND_NAME or "CODA").strip().upper()
+BRAND_DISPLAY = (BRAND_NAME or "PickStyleGo").strip().upper()
 
 GOOGLE_FONTS_HTML = """  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -128,6 +128,11 @@ def _asset_url(rel_path: str) -> str:
         return f"{rel_path}?v={h}"
     except OSError:
         return f"{rel_path}?v=1"
+
+
+def _plain_text(text: str) -> str:
+    cleaned = re.sub(r"<[^>]+>", "", html.unescape(text or ""))
+    return re.sub(r"\s+", " ", cleaned).strip()
 
 
 def _slugify(text: str) -> str:
@@ -288,7 +293,7 @@ def _header_html(active_slug: str = "") -> str:
   <div id="coda-search-drawer" class="header-drawer" hidden>
     <div class="container">
       <div class="search-drawer-form">
-        <input id="site-search-input" type="search" placeholder="Search designers, beauty, runway, style..." autocomplete="off" aria-label="Search CODA">
+        <input id="site-search-input" type="search" placeholder="Search designers, beauty, runway, style..." autocomplete="off" aria-label="Search PickStyleGo">
         <div id="site-search-results" class="search-results" hidden></div>
       </div>
     </div>
@@ -474,7 +479,7 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
     if not published:
         hero_html = """<section class="hero-section">
   <div class="container">
-    <h1 class="hero-lead-title">CODA Fashion &amp; Culture Dispatch</h1>
+    <h1 class="hero-lead-title">PICKSTYLEGO Fashion &amp; Culture Dispatch</h1>
     <p class="hero-lead-deck">Editorial features are being prepared. Check back shortly.</p>
   </div>
 </section>"""
@@ -1003,7 +1008,9 @@ def build_all() -> int:
             print(f"[build_seo] Skipping {art.get('id')} — missing image.")
             continue
 
-        slug = _slugify(art.get("slug") or art.get("title") or "story")
+        clean_title = _plain_text(art.get("title") or "Untitled Story")
+        clean_excerpt = _plain_text(art.get("excerpt") or "")
+        slug = _slugify(art.get("slug") or clean_title or "story")
         hash6 = art.get("hash6") or _stable_hash6(art)
         rel_url = f"/articles/{slug}-{hash6}.html"
         canonical = f"{SITE_URL}{rel_url}"
@@ -1012,6 +1019,8 @@ def build_all() -> int:
 
         item = {
             **art,
+            "title": clean_title,
+            "excerpt": clean_excerpt,
             "slug": slug,
             "hash6": hash6,
             "sub_category": sub_cat,

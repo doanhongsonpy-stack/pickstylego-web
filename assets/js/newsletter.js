@@ -5,9 +5,9 @@
     const fallback = {
       endpoint: "https://formsubmit.co/ajax/contact@pickstylego.com",
       sheets_webhook_url: "",
-      subject: "New coda Friday Safety Dispatch Subscriber",
+      subject: "New PickStyleGo Daily Edit Subscriber",
       success_message:
-        "You're subscribed! Watch your inbox on Fridays for FDA pet recall alerts and home care checklists.",
+        "You're subscribed! Watch your inbox for runway notes, beauty launches, and curated style edits.",
       error_message:
         "Could not complete subscription right now. Please try again shortly."
     };

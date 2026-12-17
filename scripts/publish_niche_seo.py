@@ -1,4 +1,4 @@
-"""Publish 1 daily Evergreen SEO pillar guide (800-1,050 words) for CODA fashion, beauty, and style readers."""
+"""Publish 1 daily Evergreen SEO pillar guide (800-1,050 words) for PickStyleGo fashion, beauty, and style readers."""
 
 from __future__ import annotations
 
@@ -100,7 +100,7 @@ EVERGREEN_TOPICS: List[Dict[str, str]] = [
 
 def _slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-    return s[:72].strip("-") or "coda-evergreen-guide"
+    return s[:72].strip("-") or "pickstylego-evergreen-guide"
 
 
 def publish_daily_evergreen() -> bool:

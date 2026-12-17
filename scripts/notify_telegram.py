@@ -43,7 +43,7 @@ def main() -> None:
             pending_cnt = sum(1 for r in reqs if r.get("status") == "pending")
 
         text = (
-            "coda — Sync Report\n"
+            "PickStyleGo — Sync Report\n"
             f"Published articles: {published_cnt}\n"
             f"Pending image queue: {pending_cnt}\n"
             f"Latest: {latest_line}"

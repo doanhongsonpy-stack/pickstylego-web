@@ -92,7 +92,7 @@ def backfill_images(mode: str = "fallback_only", limit: int = 10) -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Backfill clean real photos for coda articles.")
+    parser = argparse.ArgumentParser(description="Backfill clean real photos for PickStyleGo articles.")
     parser.add_argument(
         "--mode",
         choices=("fallback_only", "all"),

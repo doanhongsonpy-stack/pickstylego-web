@@ -1,5 +1,5 @@
 """Fetch verified international Fashion, Beauty, Runway, Culture & Shopping RSS/Atom feeds via feedparser,
-deduplicate events across sources, classify into CODA's 6 editorial sections, and persist to data/articles.json."""
+deduplicate events across sources, classify into PickStyleGo's 6 editorial sections, and persist to data/articles.json."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
 )
-BOT_UA = "CODAEditorialBot/1.0 (+https://pickstylego.com)"
+BOT_UA = "PickStyleGoEditorialBot/1.0 (+https://pickstylego.com)"
 
 FASHION_RSS_FEEDS: List[Dict[str, str]] = [
     # --- GROUP 1: Fashion & Industry ---
@@ -275,7 +275,7 @@ def _is_off_niche_title(title: str) -> bool:
 def _classify_item(
     title: str, summary: str, feed_meta: Dict[str, str]
 ) -> Tuple[str, str]:
-    """Return (category, sub_category) aligned with CODA's 6 fashion sections."""
+    """Return (category, sub_category) aligned with PickStyleGo's 6 fashion sections."""
     default_cat = feed_meta.get("default_category", "fashion")
     tokens = set(re.findall(r"[a-z]+", f"{title} {summary}".lower()))
 
@@ -321,7 +321,7 @@ def _parse_pub_date(entry: Any) -> str:
 
 def _slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-    return s[:72].strip("-") or "coda-story"
+    return s[:72].strip("-") or "pickstylego-story"
 
 
 def _load_json_list(path) -> List[Dict[str, Any]]:

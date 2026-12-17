@@ -1,4 +1,4 @@
-"""Central configuration for coda (Repo 1)."""
+"""Central configuration for PickStyleGo (Repo 1)."""
 
 import os
 from pathlib import Path
@@ -13,7 +13,7 @@ IMAGES_DIR = ASSETS_DIR / "images"
 FONTS_DIR = ASSETS_DIR / "fonts"
 ARTICLES_DIR = BASE_DIR / "articles"
 
-BRAND_NAME = os.environ.get("BRAND_NAME", "coda")
+BRAND_NAME = os.environ.get("BRAND_NAME", "PickStyleGo")
 DOMAIN = os.environ.get("DOMAIN", "pickstylego.com")
 SITE_URL = os.environ.get("SITE_URL", f"https://{DOMAIN}").rstrip("/")
 STORE_URL = os.environ.get("STORE_URL", "https://shop.pickstylego.com").rstrip("/")

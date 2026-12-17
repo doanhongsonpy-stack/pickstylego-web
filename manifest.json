@@ -1,13 +1,13 @@
 {
-  "name": "coda",
-  "short_name": "Cozy Home",
-  "description": "Daily FDA pet safety alerts, veterinary-informed cat and dog care, and practical U.S. household routines.",
+  "name": "PickStyleGo — Fashion, Beauty & Culture",
+  "short_name": "PickStyleGo",
+  "description": "US & Global luxury fashion, runway reports, beauty dispatches, and curated shopping edits.",
   "start_url": "/?utm_source=pwa",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#1E2A38",
-  "background_color": "#FAF6F0",
+  "theme_color": "#000000",
+  "background_color": "#FFFFFF",
   "icons": [
     {
       "src": "/assets/images/icon-192.png",

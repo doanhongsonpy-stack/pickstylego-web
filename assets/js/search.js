@@ -21,7 +21,7 @@
       "shopping": "Shopping",
       "style": "Style"
     };
-    return map[sub] || "CODA";
+    return map[sub] || "PickStyleGo";
   }
 
   function loadIndex() {
