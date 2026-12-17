@@ -69,8 +69,8 @@ FASHION_RSS_FEEDS: List[Dict[str, str]] = [
     },
     # --- GROUP 2: Runway & Luxury ---
     {
-        "name": "The Fashion Law",
-        "url": "https://www.thefashionlaw.com/feed/",
+        "name": "Marie Claire",
+        "url": "https://www.marieclaire.com/feeds.xml",
         "default_category": "runway",
         "sub_category": "runway",
         "tier": "core",
@@ -102,8 +102,8 @@ FASHION_RSS_FEEDS: List[Dict[str, str]] = [
         "group": "3-beauty",
     },
     {
-        "name": "Into The Gloss",
-        "url": "https://intothegloss.com/feed/",
+        "name": "Google News: Beauty & Skincare Edit",
+        "url": "https://news.google.com/rss/search?q=(%22dermatologist+skincare%22+OR+%22makeup+artist+tip%22+OR+%22hair+trend%22)+when:5d&hl=en-US&gl=US&ceid=US:en",
         "default_category": "beauty",
         "sub_category": "beauty",
         "tier": "core",
@@ -119,8 +119,8 @@ FASHION_RSS_FEEDS: List[Dict[str, str]] = [
     },
     # --- GROUP 4: Style & Streetwear ---
     {
-        "name": "Hypebae",
-        "url": "https://hypebae.com/feed",
+        "name": "The Zoe Report",
+        "url": "https://www.thezoereport.com/rss",
         "default_category": "style",
         "sub_category": "style",
         "tier": "core",
