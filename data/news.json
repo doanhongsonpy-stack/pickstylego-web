@@ -1,10 +1,40 @@
 {
-  "updated_at": "2026-12-17T14:59:43Z",
+  "updated_at": "2026-12-17T15:31:01Z",
   "articles": [
+    {
+      "id": "rss-fadb43cb",
+      "title": "Astrid Thieme’s Reine des Roses: A Masterpiece of Couture Permanence",
+      "excerpt": "As Astrid Thieme’s Haute Couture No. 4 enters the secondary market, we examine the enduring legacy of the 'Reine des Roses' and the shifting landscape of collectible runway history.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/astrid-thieme-s-reine-des-roses-a-masterpiece-of-couture-permanence-92a500.html",
+      "image_url": "https://pickstylego.com/assets/images/92a500.jpg",
+      "published_at": "2026-12-17T15:29:05Z"
+    },
+    {
+      "id": "rss-f8ff7c93",
+      "title": "The Winds of Change: A Sartorial Retrospective of the 2026 Royal Calendar",
+      "excerpt": "From the Sussexes' return to the British Isles to the Princess of Wales’s rugged ascent, we analyze the style and substance defining the monarchy this year.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-winds-of-change-a-sartorial-retrospective-of-the-2026-royal-calendar-8bec26.html",
+      "image_url": "https://pickstylego.com/assets/images/8bec26.jpg",
+      "published_at": "2026-12-17T15:23:41Z"
+    },
+    {
+      "id": "rss-1613931b",
+      "title": "The Kalogeras Sisters Are Redefining the Architecture of Curl Care",
+      "excerpt": "Sunday, Demitra, and Eliana Kalogeras launch TOSSI, a brand moving away from the outdated narrative of taming texture toward a philosophy of celebration.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-kalogeras-sisters-are-redefining-the-architecture-of-curl-care-2c0c20.html",
+      "image_url": "https://pickstylego.com/assets/images/2c0c20.jpg",
+      "published_at": "2026-12-17T15:22:52Z"
+    },
     {
       "id": "rss-0013061d",
       "title": "The Digital Atelier: Luxury Fashion’s Latest Security Crisis",
-      "excerpt": "<i>As Italian heritage houses confront a wave of suspected ransomware attacks, the industry faces a reckoning between artisanal legacy and digital vulnerability.</i>",
+      "excerpt": "As Italian heritage houses confront a wave of suspected ransomware attacks, the industry faces a reckoning between artisanal legacy and digital vulnerability.",
       "category": "fashion",
       "sub_category": "fashion",
       "url": "https://pickstylego.com/articles/the-digital-atelier-luxury-fashion-s-latest-security-crisis-dbb3de.html",
@@ -34,7 +64,7 @@
     {
       "id": "rss-73d4622b",
       "title": "The Architectural Anatomy of Bianca Censori: Beyond the Paparazzi Lens",
-      "excerpt": "<i>Moving past the tabloid noise, Bianca Censori’s latest installation reveals a disciplined, structural exploration of the female form as a modern art object.</i>",
+      "excerpt": "Moving past the tabloid noise, Bianca Censori’s latest installation reveals a disciplined, structural exploration of the female form as a modern art object.",
       "category": "style",
       "sub_category": "style",
       "url": "https://pickstylego.com/articles/the-architectural-anatomy-of-bianca-censori-beyond-the-paparazzi-lens-9165ab.html",
@@ -44,7 +74,7 @@
     {
       "id": "rss-c3840796",
       "title": "The Architect of Influence: Joe Bruce Joins the Mother London Vanguard",
-      "excerpt": "<i>As the creative landscape shifts toward a new era of narrative-driven design, Mother London secures a visionary to define the next chapter of visual culture.</i>",
+      "excerpt": "As the creative landscape shifts toward a new era of narrative-driven design, Mother London secures a visionary to define the next chapter of visual culture.",
       "category": "culture",
       "sub_category": "culture",
       "url": "https://pickstylego.com/articles/the-architect-of-influence-joe-bruce-joins-the-mother-london-vanguard-0c9477.html",
@@ -54,7 +84,7 @@
     {
       "id": "rss-6812ae08",
       "title": "The New Corporate Code: SWT Active Reimagines the Office Siren Aesthetic",
-      "excerpt": "<i>SWT Active’s latest collection, 'Pinstripe,' bridges the gap between boardroom precision and off-duty ease with a nod to nineties nostalgia.</i>",
+      "excerpt": "SWT Active’s latest collection, 'Pinstripe,' bridges the gap between boardroom precision and off-duty ease with a nod to nineties nostalgia.",
       "category": "shopping",
       "sub_category": "shopping",
       "url": "https://pickstylego.com/articles/the-new-corporate-code-swt-active-reimagines-the-office-siren-aesthetic-b9ceb2.html",
@@ -74,7 +104,7 @@
     {
       "id": "rss-5c115eaa",
       "title": "Beyond the Band: Why Gold Is the New Standard for Anniversary Milestones",
-      "excerpt": "<i>Forget the predictable diamond solitaire. This season, we are trading traditional settings for the architectural precision of Tiffany & Co. gold.</i>",
+      "excerpt": "Forget the predictable diamond solitaire. This season, we are trading traditional settings for the architectural precision of Tiffany & Co. gold.",
       "category": "fashion",
       "sub_category": "fashion",
       "url": "https://pickstylego.com/articles/beyond-the-band-why-gold-is-the-new-standard-for-anniversary-milestones-7e7db6.html",
@@ -84,7 +114,7 @@
     {
       "id": "rss-bd28a74b",
       "title": "Milan Men’s FW27: A Study in Architectural Precision and Quiet Luxury",
-      "excerpt": "<i>As the industry descends upon Milan for the Fall/Winter 2027 collections, the focus shifts toward a rigorous re-examination of Italian heritage and craft.</i>",
+      "excerpt": "As the industry descends upon Milan for the Fall/Winter 2027 collections, the focus shifts toward a rigorous re-examination of Italian heritage and craft.",
       "category": "runway",
       "sub_category": "runway",
       "url": "https://pickstylego.com/articles/milan-men-s-fw27-a-study-in-architectural-precision-and-quiet-luxury-53ca3e.html",
@@ -94,7 +124,7 @@
     {
       "id": "rss-c77f7a9e",
       "title": "Chasing the Aurora: Six Icelandic Sanctuaries for the Modern Nomad",
-      "excerpt": "<i>As the solar cycle reaches its peak, Iceland’s wild landscapes offer a front-row seat to the heavens. We curate six stays where architectural minimalism meets the ethereal dance of the Northern Lights.</i>",
+      "excerpt": "As the solar cycle reaches its peak, Iceland’s wild landscapes offer a front-row seat to the heavens. We curate six stays where architectural minimalism meets the ethereal dance of the Northern Lights.",
       "category": "culture",
       "sub_category": "culture",
       "url": "https://pickstylego.com/articles/chasing-the-aurora-six-icelandic-sanctuaries-for-the-modern-nomad-03512f.html",
@@ -164,7 +194,7 @@
     {
       "id": "rss-d1f8e6f2",
       "title": "The New Blueprint: Fifteen Designers Decode the Business of 2026",
-      "excerpt": "<i>From the atelier to the bottom line, fifteen of fashion’s most influential emerging talents reveal the hard-won lessons that defined their year.</i>",
+      "excerpt": "From the atelier to the bottom line, fifteen of fashion’s most influential emerging talents reveal the hard-won lessons that defined their year.",
       "category": "fashion",
       "sub_category": "fashion",
       "url": "https://pickstylego.com/articles/the-new-blueprint-fifteen-designers-decode-the-business-of-2026-9ff2a4.html",
@@ -214,7 +244,7 @@
     {
       "id": "rss-bc39e1cc",
       "title": "Pucci’s Siren Call: A Mythic Voyage to the Heart of Naples",
-      "excerpt": "<i>As the house of Pucci prepares to unveil its latest collection in Naples, we explore the siren-inspired narrative set to redefine the brand’s Mediterranean soul.</i>",
+      "excerpt": "As the house of Pucci prepares to unveil its latest collection in Naples, we explore the siren-inspired narrative set to redefine the brand’s Mediterranean soul.",
       "category": "runway",
       "sub_category": "runway",
       "url": "https://pickstylego.com/articles/pucci-s-siren-call-a-mythic-voyage-to-the-heart-of-naples-e2df71.html",
@@ -274,7 +304,7 @@
     {
       "id": "rss-6595391e",
       "title": "The Art of the Slumber: When Duvet Couture Takes the Runway",
-      "excerpt": "<i>From the bedroom to the atelier, the latest campaign from Freedom redefines the boundaries of domestic luxury through the lens of high-fashion craftsmanship.</i>",
+      "excerpt": "From the bedroom to the atelier, the latest campaign from Freedom redefines the boundaries of domestic luxury through the lens of high-fashion craftsmanship.",
       "category": "runway",
       "sub_category": "runway",
       "url": "https://pickstylego.com/articles/the-art-of-the-slumber-when-duvet-couture-takes-the-runway-ec8223.html",
@@ -284,7 +314,7 @@
     {
       "id": "rss-24bb200e",
       "title": "The Stan Smith Pivot: Adidas Reimagines the Ballet Flat for the Modern Muse",
-      "excerpt": "<i>The iconic court shoe sheds its laces to embrace a delicate, gathered silhouette. Camille Diorio explores the evolution of the new adidas Stan Smith Ballerina.</i>",
+      "excerpt": "The iconic court shoe sheds its laces to embrace a delicate, gathered silhouette. Camille Diorio explores the evolution of the new adidas Stan Smith Ballerina.",
       "category": "style",
       "sub_category": "style",
       "url": "https://pickstylego.com/articles/the-stan-smith-pivot-adidas-reimagines-the-ballet-flat-for-the-modern-mu-d2d699.html",
@@ -294,7 +324,7 @@
     {
       "id": "rss-e3d7f84a",
       "title": "Angelina Jolie’s Mumbai Moment: A Study in Architectural Elegance",
-      "excerpt": "<i>At the Time100 Next India Gala, Angelina Jolie eschewed the standard red-carpet silhouette in favor of a golden, fluid kaftan that redefined modern grace.</i>",
+      "excerpt": "At the Time100 Next India Gala, Angelina Jolie eschewed the standard red-carpet silhouette in favor of a golden, fluid kaftan that redefined modern grace.",
       "category": "culture",
       "sub_category": "culture",
       "url": "https://pickstylego.com/articles/angelina-jolie-s-mumbai-moment-a-study-in-architectural-elegance-940a3e.html",
@@ -304,7 +334,7 @@
     {
       "id": "rss-3d2e58ba",
       "title": "Vatican Chic: Inside the Clooneys’ Rome Beauty Aesthetic",
-      "excerpt": "<i>When the Clooneys met the Pope, the approach to grooming was one of quiet, deliberate refinement. Here is how Dimitris Giannetos orchestrated their Roman holiday.</i>",
+      "excerpt": "When the Clooneys met the Pope, the approach to grooming was one of quiet, deliberate refinement. Here is how Dimitris Giannetos orchestrated their Roman holiday.",
       "category": "beauty",
       "sub_category": "beauty",
       "url": "https://pickstylego.com/articles/vatican-chic-inside-the-clooneys-rome-beauty-aesthetic-e29d98.html",
@@ -314,7 +344,7 @@
     {
       "id": "rss-c0a0c683",
       "title": "The London Edit: Seven Sartorial Shifts for the New Year",
-      "excerpt": "<i>As we pivot toward the new year, we look to the London vanguard to define the season’s most enduring silhouettes and sophisticated styling codes.</i>",
+      "excerpt": "As we pivot toward the new year, we look to the London vanguard to define the season’s most enduring silhouettes and sophisticated styling codes.",
       "category": "shopping",
       "sub_category": "shopping",
       "url": "https://pickstylego.com/articles/the-london-edit-seven-sartorial-shifts-for-the-new-year-8fdcde.html",
@@ -324,7 +354,7 @@
     {
       "id": "rss-e7588948",
       "title": "The New Vanguard: Aisling Camps and the Shifting Moral Compass of Luxury",
-      "excerpt": "<i>As Aisling Camps claims the 2026 Empowered Vision Award, the industry confronts a seismic shift in ethics and the cooling of legacy powerhouses.</i>",
+      "excerpt": "As Aisling Camps claims the 2026 Empowered Vision Award, the industry confronts a seismic shift in ethics and the cooling of legacy powerhouses.",
       "category": "culture",
       "sub_category": "culture",
       "url": "https://pickstylego.com/articles/the-new-vanguard-aisling-camps-and-the-shifting-moral-compass-of-luxury-752cdb.html",
@@ -334,7 +364,7 @@
     {
       "id": "rss-29755a0d",
       "title": "The Beauty Edit: Cellular Longevity and the Art of the Invisible Finish",
-      "excerpt": "<i>From the emerging science of senescent cells to the nuanced techniques of celebrity makeup masters, we curate the week's essential beauty intelligence.</i>",
+      "excerpt": "From the emerging science of senescent cells to the nuanced techniques of celebrity makeup masters, we curate the week's essential beauty intelligence.",
       "category": "beauty",
       "sub_category": "beauty",
       "url": "https://pickstylego.com/articles/the-beauty-edit-cellular-longevity-and-the-art-of-the-invisible-finish-287f39.html",
@@ -344,7 +374,7 @@
     {
       "id": "rss-eeaecad1",
       "title": "The Aviator’s Footprint: Why the AVIREX x adidas BW Army is Essential",
-      "excerpt": "<em>The legendary flight-jacket outfitter AVIREX lends its rugged heritage to the iconic adidas BW Army, creating a masterclass in utilitarian refinement.</em>",
+      "excerpt": "The legendary flight-jacket outfitter AVIREX lends its rugged heritage to the iconic adidas BW Army, creating a masterclass in utilitarian refinement.",
       "category": "style",
       "sub_category": "style",
       "url": "https://pickstylego.com/articles/the-aviator-s-footprint-why-the-avirex-x-adidas-bw-army-is-essential-99819d.html",
@@ -364,7 +394,7 @@
     {
       "id": "rss-62b21999",
       "title": "The Vertical Aesthetic: How Victor Wembanyama Redefined Modern Tailoring",
-      "excerpt": "<i>From the hardwood to the front row, the basketball phenom is recalibrating the proportions of luxury menswear with a singular, statuesque elegance.</i>",
+      "excerpt": "From the hardwood to the front row, the basketball phenom is recalibrating the proportions of luxury menswear with a singular, statuesque elegance.",
       "category": "runway",
       "sub_category": "runway",
       "url": "https://pickstylego.com/articles/the-vertical-aesthetic-how-victor-wembanyama-redefined-modern-tailoring-c64d82.html",
