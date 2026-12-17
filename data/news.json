@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T16:24:58Z",
+  "updated_at": "2026-12-17T18:56:54Z",
   "articles": [
+    {
+      "id": "rss-0ace6fd4",
+      "title": "The Grand Ritual: Marina Abramović’s Balkan Birthday Spectacle",
+      "excerpt": "Performance art’s most formidable icon marked her 80th year with a visceral, sensory-laden celebration that blurred the lines between gala and avant-garde installation.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-grand-ritual-marina-abramovi-s-balkan-birthday-spectacle-295ee7.html",
+      "image_url": "https://pickstylego.com/assets/images/295ee7.jpg",
+      "published_at": "2026-12-17T18:55:21Z"
+    },
+    {
+      "id": "rss-11ff4cad",
+      "title": "The Investment Edit: 26 J.Crew Pieces Worth Securing for 2027",
+      "excerpt": "Market Editor Ava Sterling curates the essential J.Crew sale finds that transcend seasonal trends, offering a masterclass in building a timeless wardrobe.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-investment-edit-26-j-crew-pieces-worth-securing-for-2027-cb0587.html",
+      "image_url": "https://pickstylego.com/assets/images/cb0587.jpg",
+      "published_at": "2026-12-17T18:53:35Z"
+    },
     {
       "id": "rss-ca30f394",
       "title": "The Sculptural Dance: Martha Graham and Isamu Noguchi’s Century of Influence",
