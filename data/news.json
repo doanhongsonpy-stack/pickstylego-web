@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T23:55:12Z",
+  "updated_at": "2026-12-17T05:01:23Z",
   "articles": [
+    {
+      "id": "rss-38cb120e",
+      "title": "The Humanist Shift: Why 2027 Makeup Is All About Skin, Not Masking",
+      "excerpt": "As we move toward 2027, the artistry of the face is undergoing a quiet revolution. We are trading heavy artifice for a celebration of the human form.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-humanist-shift-why-2027-makeup-is-all-about-skin-not-masking-ede942.html",
+      "image_url": "https://pickstylego.com/assets/images/ede942.jpg",
+      "published_at": "2026-12-17T04:58:52Z"
+    },
+    {
+      "id": "rss-5c115eaa",
+      "title": "Beyond the Band: Why Gold Is the New Standard for Anniversary Milestones",
+      "excerpt": "<i>Forget the predictable diamond solitaire. This season, we are trading traditional settings for the architectural precision of Tiffany & Co. gold.</i>",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/beyond-the-band-why-gold-is-the-new-standard-for-anniversary-milestones-7e7db6.html",
+      "image_url": "https://pickstylego.com/assets/images/7e7db6.jpg",
+      "published_at": "2026-12-17T04:58:21Z"
+    },
+    {
+      "id": "rss-bd28a74b",
+      "title": "Milan Men’s FW27: A Study in Architectural Precision and Quiet Luxury",
+      "excerpt": "<i>As the industry descends upon Milan for the Fall/Winter 2027 collections, the focus shifts toward a rigorous re-examination of Italian heritage and craft.</i>",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/milan-men-s-fw27-a-study-in-architectural-precision-and-quiet-luxury-53ca3e.html",
+      "image_url": "https://pickstylego.com/assets/images/53ca3e.jpg",
+      "published_at": "2026-12-17T04:56:56Z"
+    },
     {
       "id": "rss-c77f7a9e",
       "title": "Chasing the Aurora: Six Icelandic Sanctuaries for the Modern Nomad",
@@ -110,6 +140,16 @@
       "url": "https://pickstylego.com/articles/the-raw-and-the-refined-nan-goldin-reclaims-the-british-skyline-b98360.html",
       "image_url": "https://pickstylego.com/assets/images/b98360.jpg",
       "published_at": "2026-12-15T11:14:49Z"
+    },
+    {
+      "id": "rss-bc39e1cc",
+      "title": "Pucci’s Siren Call: A Mythic Voyage to the Heart of Naples",
+      "excerpt": "<i>As the house of Pucci prepares to unveil its latest collection in Naples, we explore the siren-inspired narrative set to redefine the brand’s Mediterranean soul.</i>",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/pucci-s-siren-call-a-mythic-voyage-to-the-heart-of-naples-e2df71.html",
+      "image_url": "https://pickstylego.com/assets/images/e2df71.jpg",
+      "published_at": "2026-12-15T06:00:00Z"
     },
     {
       "id": "rss-e4e5a977",

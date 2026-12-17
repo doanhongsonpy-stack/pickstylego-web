@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-2337764e",
+    "slug": "the-new-silhouette-how-zoe-salda-a-reimagined-the-puffer-and-denim",
+    "hash6": "97ed3d",
+    "title": "The New Silhouette: How Zoe Saldaña Reimagined the Puffer and Denim",
+    "category": "fashion",
+    "suggested_queries": [
+      "Zoe Saldana street style puffer jacket denim sneakers",
+      "The New Silhouette: How Zoe Saldaña Reimagined the Puffer and Denim"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-17T04:57:43Z",
+    "updated_at": "2026-12-17T04:57:43Z"
+  },
+  {
     "article_id": "rss-bc39e1cc",
     "slug": "pucci-s-siren-call-a-mythic-voyage-to-the-heart-of-naples",
     "hash6": "e2df71",
@@ -9,10 +24,12 @@
       "luxury fashion model Mediterranean coastline",
       "Pucci’s Siren Call: A Mythic Voyage to the Heart of Naples"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-16T23:52:55Z",
-    "updated_at": "2026-12-16T23:52:55Z"
+    "updated_at": "2026-12-17T05:00:36Z",
+    "image_local": "/assets/images/e2df71.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@naeimj?utm_source=coda_pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">naeim jafari</a> on <a href=\"https://unsplash.com/?utm_source=coda_pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d0543808",
