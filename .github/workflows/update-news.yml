@@ -54,6 +54,7 @@ jobs:
         env:
           GA4_MEASUREMENT_ID: ${{ secrets.GA4_MEASUREMENT_ID }}
           GOATCOUNTER_SITE: ${{ secrets.GOATCOUNTER_SITE }}
+          SKIMLINKS_PUBLISHER_ID: ${{ secrets.SKIMLINKS_PUBLISHER_ID }}
           STORE_URL: ${{ vars.STORE_URL || 'https://shop.pickstylego.com' }}
         run: python scripts/build_seo.py
 

@@ -25,6 +25,7 @@ from config import (
     NEWS_JSON,
     PRODUCTS_JSON,
     SITE_URL,
+    SKIMLINKS_PUBLISHER_ID,
     STORE_URL,
 )
 
@@ -377,6 +378,7 @@ def _footer_html() -> str:
     </div>
   </div>
 </footer>
+{f'<script defer src="https://s.skimresources.com/js/{html.escape(SKIMLINKS_PUBLISHER_ID)}.skimlinks.js"></script>' if SKIMLINKS_PUBLISHER_ID else ''}
 <script>
 (function () {{
   var menuBtn = document.getElementById("coda-menu-btn");
@@ -455,18 +457,82 @@ def _render_card_html(
 </article>"""
 
 
-def _render_shop_band_html() -> str:
+def _load_products() -> List[Dict[str, Any]]:
     if not PRODUCTS_JSON.exists():
-        return ""
+        return []
     try:
         products = json.loads(PRODUCTS_JSON.read_text(encoding="utf-8"))
+        return products if isinstance(products, list) else []
     except Exception:
+        return []
+
+
+def _pick_products_for_category(sub_cat: str, limit: int = 2) -> List[Dict[str, Any]]:
+    products = _load_products()
+    if not products:
+        return []
+    sc = (sub_cat or "fashion").strip().lower()
+    matched = [
+        p for p in products
+        if sc in [str(c).strip().lower() for c in (p.get("categories") or [])]
+    ]
+    pool = matched + [p for p in products if p not in matched]
+    return pool[:limit]
+
+
+def _render_in_article_shop_html(sub_cat: str) -> str:
+    picks = _pick_products_for_category(sub_cat, limit=2)
+    if not picks:
         return ""
-    if not isinstance(products, list) or not products:
+    rows: List[str] = []
+    for idx, p in enumerate(picks, start=1):
+        pid = html.escape(str(p.get("id") or f"shop-{sub_cat}-{idx}"))
+        brand = html.escape(str(p.get("brand") or BRAND_DISPLAY))
+        title = html.escape(str(p.get("title") or ""))
+        price = html.escape(str(p.get("price") or ""))
+        retailer = html.escape(str(p.get("retailer") or "Official Store"))
+        note = html.escape(str(p.get("editor_note") or ""))
+        img = html.escape(str(p.get("image") or ""))
+        url = html.escape(str(p.get("url") or STORE_URL))
+        if not title or not img:
+            continue
+        note_html = f'<p class="article-shop-note">{note}</p>' if note else ""
+        rows.append(
+            f"""<article class="article-shop-item">
+  <a class="article-shop-thumb" href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="in_article_shop">
+    <img src="{img}" alt="{title}" loading="lazy" decoding="async">
+  </a>
+  <div>
+    <div class="article-shop-brand">{brand}</div>
+    <h3 class="article-shop-title"><a href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="in_article_shop">{title}</a></h3>
+    {note_html}
+    <div class="article-shop-foot">
+      <span class="article-shop-price">{price}</span>
+      <span class="article-shop-retailer">AT {retailer}</span>
+      <a class="btn-article-shop" href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="in_article_shop">SHOP NOW</a>
+    </div>
+  </div>
+</article>"""
+        )
+    if not rows:
+        return ""
+    return f"""<section class="article-shop-edit" aria-label="Shop The Edit">
+  <div class="article-shop-heading">
+    <h2>SHOP THE EDIT</h2>
+    <span>CURATED BY {html.escape(BRAND_DISPLAY)}</span>
+  </div>
+  {"".join(rows)}
+</section>"""
+
+
+def _render_shop_band_html() -> str:
+    products = _load_products()
+    if not products:
         return ""
 
     cards = []
-    for p in products[:4]:
+    for idx, p in enumerate(products[:4], start=1):
+        pid = html.escape(str(p.get("id") or f"home-shop-{idx}"))
         brand = html.escape(str(p.get("brand") or BRAND_DISPLAY))
         title = html.escape(str(p.get("title") or ""))
         price = html.escape(str(p.get("price") or ""))
@@ -476,13 +542,13 @@ def _render_shop_band_html() -> str:
             continue
         cards.append(
             f"""<article class="shop-card">
-  <a class="shop-card-media" href="{url}" target="_blank" rel="noopener sponsored">
+  <a class="shop-card-media" href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="home_shop_band">
     <img src="{img}" alt="{title}" loading="lazy" decoding="async">
   </a>
   <div class="shop-brand">{brand}</div>
-  <h3 class="shop-title"><a href="{url}" target="_blank" rel="noopener sponsored">{title}</a></h3>
+  <h3 class="shop-title"><a href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="home_shop_band">{title}</a></h3>
   <div class="shop-price">{price}</div>
-  <a class="btn-shop-now" href="{url}" target="_blank" rel="noopener sponsored">SHOP NOW</a>
+  <a class="btn-shop-now" href="{url}" target="_blank" rel="noopener sponsored" data-promo-id="{pid}" data-promo-title="{title}" data-promo-placement="home_shop_band">SHOP NOW</a>
 </article>"""
         )
 
@@ -980,6 +1046,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       {enriched_body}
     </div>
 
+    {_render_in_article_shop_html(tmeta['slug'])}
     {faq_html}
     {_author_bio_html(raw_author)}
 

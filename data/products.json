@@ -1,30 +1,68 @@
 [
   {
+    "id": "psg-trench-01",
     "brand": "ATELIER NOIR",
     "title": "Double-Breasted Wool Trench Coat",
     "price": "$485",
+    "retailer": "Nordstrom",
+    "editor_note": "Why we love it: Structured storm flaps and fluid drape elevate even the simplest monochrome knit.",
+    "categories": ["fashion", "runway", "style"],
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
     "url": "https://shop.pickstylego.com/"
   },
   {
+    "id": "psg-bag-02",
     "brand": "MAISON LUNE",
     "title": "Structured Box Calfskin Shoulder Bag",
     "price": "$390",
+    "retailer": "Net-a-Porter",
+    "editor_note": "Why we love it: Supple pebble-grain leather and quiet gold hardware built for desk-to-dinner wear.",
+    "categories": ["fashion", "shopping", "style"],
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
     "url": "https://shop.pickstylego.com/"
   },
   {
+    "id": "psg-slip-03",
     "brand": "VELOUR STUDIO",
     "title": "Silk Satin Bias Midi Slip Dress",
     "price": "$260",
+    "retailer": "Saks Fifth Avenue",
+    "editor_note": "Why we love it: Heavyweight mulberry silk cuts cleanly on the bias without clinging.",
+    "categories": ["runway", "fashion", "culture"],
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
     "url": "https://shop.pickstylego.com/"
   },
   {
+    "id": "psg-shades-04",
     "brand": "SORA OPTICS",
     "title": "Sculpted Acetate Cat-Eye Sunglasses",
     "price": "$195",
+    "retailer": "SSENSE",
+    "editor_note": "Why we love it: Crisp beveled frames that sharpen tailored outerwear and off-duty denim alike.",
+    "categories": ["style", "shopping", "culture"],
     "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+    "url": "https://shop.pickstylego.com/"
+  },
+  {
+    "id": "psg-serum-05",
+    "brand": "LUMINA LAB",
+    "title": "Ceramide Barrier Dew Elixir",
+    "price": "$88",
+    "retailer": "Sephora",
+    "editor_note": "Why we love it: Backstage makeup artists press two drops into damp skin for instant glass-skin luminosity.",
+    "categories": ["beauty"],
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "url": "https://shop.pickstylego.com/"
+  },
+  {
+    "id": "psg-scent-06",
+    "brand": "MAISON ORRIS",
+    "title": "Iris & Smoked Cedar Eau de Parfum",
+    "price": "$215",
+    "retailer": "Bergdorf Goodman",
+    "editor_note": "Why we love it: Powdery Florentine iris grounded by dry cedarwood—intimate, modern, and unforgettable.",
+    "categories": ["beauty", "culture", "shopping"],
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80",
     "url": "https://shop.pickstylego.com/"
   }
 ]
