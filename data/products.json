@@ -1,5 +1,17 @@
 [
   {
+    "id": "psg-dior-ladydior",
+    "brand": "DIOR",
+    "title": "Small Lady Dior Bag (Pre-Owned)",
+    "price": "$1,152",
+    "retailer": "Switch",
+    "editor_note": "Why we love it: Iconic cannage quilting and sculptural top handles make archival Dior an enduring collector investment.",
+    "categories": ["fashion", "runway", "shopping"],
+    "keywords": ["dior", "handbag", "luxury bag", "pre-owned", "archival", "designer bag"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1794307925874",
+    "url": "https://go.shopmy.us/p-121337412"
+  },
+  {
     "id": "psg-misela-tote",
     "brand": "MISELA",
     "title": "Nora at Anatolia Small Tote Bag",
@@ -7,19 +19,57 @@
     "retailer": "MISELA",
     "editor_note": "Why we love it: Architectural structured silhouette crafted in supple leather that carries essentials from morning meetings to evening dinners.",
     "categories": ["fashion", "shopping", "runway"],
+    "keywords": ["misela", "tote", "leather bag", "structured", "carryall", "work bag"],
     "image": "https://static.shopmy.us/uploads/pretty-prod-1783548713285",
     "url": "https://go.shopmy.us/p-83019726"
   },
   {
-    "id": "psg-madewell-belt",
-    "brand": "MADEWELL",
-    "title": "Chunky Metal Leather Belt",
-    "price": "$64.99",
-    "retailer": "Madewell",
-    "editor_note": "Why we love it: Bold sculpted hardware anchors oversized blazers, wool coats, and relaxed straight-leg denim with zero effort.",
+    "id": "psg-atorie-bag",
+    "brand": "ATORIE",
+    "title": "XL Lazy Retro Shoulder Bag",
+    "price": "$350",
+    "retailer": "Atorie",
+    "editor_note": "Why we love it: Generous slouchy proportions balance sharp wool tailoring and street-style outerwear effortlessly.",
+    "categories": ["fashion", "shopping", "style"],
+    "keywords": ["atorie", "shoulder bag", "slouchy", "retro", "tote", "handbag"],
+    "image": "https://static.shopmy.us/uploads/img-product-1792671989299",
+    "url": "https://go.shopmy.us/p-121336897"
+  },
+  {
+    "id": "psg-mk-hamilton",
+    "brand": "MICHAEL KORS",
+    "title": "Hamilton Extra-Small Textured Leather Soft Crossbody Bag",
+    "price": "$199.50",
+    "retailer": "Michael Kors",
+    "editor_note": "Why we love it: Compact textured leather paired with signature hardware gives everyday city errands polished ease.",
+    "categories": ["fashion", "shopping", "style"],
+    "keywords": ["michael kors", "crossbody", "hamilton", "leather bag", "handbag"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1791259244417",
+    "url": "https://go.shopmy.us/p-121338163"
+  },
+  {
+    "id": "psg-adidas-samba",
+    "brand": "ADIDAS",
+    "title": "Samba OG Shoes",
+    "price": "$150",
+    "retailer": "Level Shoes",
+    "editor_note": "Why we love it: Low-profile gum-sole heritage trainers remain the street-style anchor for tailored trousers and trench coats.",
     "categories": ["fashion", "style", "shopping"],
-    "image": "https://static.shopmy.us/uploads/pretty-prod-1754816514536",
-    "url": "https://go.shopmy.us/p-83019964"
+    "keywords": ["adidas", "samba", "sneaker", "shoes", "trainer", "street style"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1797249581401",
+    "url": "https://go.shopmy.us/p-121337119"
+  },
+  {
+    "id": "psg-vuori-jogger",
+    "brand": "VUORI",
+    "title": "Sunday Performance Jogger",
+    "price": "$110",
+    "retailer": "Vuori",
+    "editor_note": "Why we love it: Tailored athletic taper and ultra-soft knit elevate travel days and weekend coffee runs.",
+    "categories": ["style", "shopping", "fashion"],
+    "keywords": ["vuori", "jogger", "loungewear", "off-duty", "travel", "knit"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1796452232912",
+    "url": "https://go.shopmy.us/p-121338464"
   },
   {
     "id": "psg-lululemon-align",
@@ -29,8 +79,33 @@
     "retailer": "lululemon",
     "editor_note": "Why we love it: Weightless buttery-soft fabric makes this the off-duty base layer editors pair with long trench coats and loafers.",
     "categories": ["style", "fashion", "shopping"],
+    "keywords": ["lululemon", "align", "leggings", "high-rise", "off-duty", "athleisure"],
     "image": "https://static.shopmy.us/uploads/pretty-prod-1782112547715",
     "url": "https://go.shopmy.us/p-83020038"
+  },
+  {
+    "id": "psg-vs-pajama",
+    "brand": "VICTORIA'S SECRET",
+    "title": "Flannel Long Pajama Set",
+    "price": "$79.95",
+    "retailer": "Victoria's Secret",
+    "editor_note": "Why we love it: Brushed cotton-modal flannel with crisp piping delivers classic winter evening comfort.",
+    "categories": ["style", "shopping", "culture"],
+    "keywords": ["victoria's secret", "flannel", "pajama", "sleepwear", "lounge", "winter"],
+    "image": "https://static.shopmy.us/uploads/31544f9c-c77c-4802-9ccd-cdeb95cd109dImage%201.jpg",
+    "url": "https://go.shopmy.us/p-121336782"
+  },
+  {
+    "id": "psg-madewell-belt",
+    "brand": "MADEWELL",
+    "title": "Chunky Metal Leather Belt",
+    "price": "$64.99",
+    "retailer": "Madewell",
+    "editor_note": "Why we love it: Bold sculpted hardware anchors oversized blazers, wool coats, and relaxed straight-leg denim with zero effort.",
+    "categories": ["fashion", "style", "shopping"],
+    "keywords": ["madewell", "belt", "leather", "hardware", "waist", "blazer"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1754816514536",
+    "url": "https://go.shopmy.us/p-83019964"
   },
   {
     "id": "psg-currentbody-led",
@@ -40,8 +115,21 @@
     "retailer": "CurrentBody",
     "editor_note": "Why we love it: Clinical-grade red and near-infrared wavelengths bring studio-level radiance and firmness to an at-home winter skincare ritual.",
     "categories": ["beauty", "shopping"],
+    "keywords": ["currentbody", "led", "red light", "mask", "skincare", "radiance"],
     "image": "https://static.shopmy.us/uploads/pretty-prod-1789545457784",
-    "url": "https://go.shopmy.us/p-111336971"
+    "url": "https://go.shopmy.us/p-121337993"
+  },
+  {
+    "id": "psg-niod-cais3",
+    "brand": "NIOD",
+    "title": "Copper Amino Isolate Serum 3 1:1 (CAIS3) 30ml",
+    "price": "$62",
+    "retailer": "NIOD",
+    "editor_note": "Why we love it: Concentrated copper peptide science targets visible skin texture, elasticity, and overall barrier resilience.",
+    "categories": ["beauty", "shopping"],
+    "keywords": ["niod", "copper", "peptide", "serum", "skincare", "cais3"],
+    "image": "https://static.shopmy.us/pins/zoom-83019773-1788191689132-niod-copper-amino-isolate-serum-3-1-cais3-30ml.png",
+    "url": "https://go.shopmy.us/p-83019773"
   },
   {
     "id": "psg-maxmara-parfum",
@@ -51,6 +139,7 @@
     "retailer": "Ulta",
     "editor_note": "Why we love it: Warm, poised floral-woody sophistication that lingers like a cashmere coat long after you leave the room.",
     "categories": ["beauty", "culture", "runway"],
+    "keywords": ["max mara", "perfume", "fragrance", "scent", "parfum"],
     "image": "https://static.shopmy.us/uploads/pretty-prod-1786373389020",
     "url": "https://go.shopmy.us/p-84055951"
   },
@@ -62,7 +151,56 @@
     "retailer": "Rhode Skin",
     "editor_note": "Why we love it: Creamy satin-finish pigment melts effortlessly into bare skin or foundation for a fresh backstage flush in seconds.",
     "categories": ["beauty", "style"],
+    "keywords": ["rhode", "blush", "makeup", "cheek", "cream", "glow"],
     "image": "https://static.shopmy.us/uploads/pretty-prod-1787326882935",
     "url": "https://go.shopmy.us/p-83020113"
+  },
+  {
+    "id": "psg-laneige-minis",
+    "brand": "LANEIGE",
+    "title": "Midnight Minis Hydrating Lip Sleeping Mask 5 pc. Set",
+    "price": "$20",
+    "retailer": "Space NK",
+    "editor_note": "Why we love it: Five pocket-sized berry and vanilla lip masks keep winter lips plush overnight and glossy by day.",
+    "categories": ["beauty", "shopping"],
+    "keywords": ["laneige", "lip mask", "hydrating", "gift set", "lip", "skincare"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1789645605381",
+    "url": "https://go.shopmy.us/p-121337629"
+  },
+  {
+    "id": "psg-vieve-trio",
+    "brand": "VIEVE",
+    "title": "The Starter Trio Makeup Set",
+    "price": "£36",
+    "retailer": "VIEVE",
+    "editor_note": "Why we love it: Three backstage staples designed for luminous, sculpted complexion warmth in under five minutes.",
+    "categories": ["beauty", "runway", "shopping"],
+    "keywords": ["vieve", "makeup", "starter trio", "gift set", "complexion"],
+    "image": "https://static.shopmy.us/uploads/pin-match-prepared%2F3975092c-2d64-4ca5-a38e-4c97e451ebfa.jpg",
+    "url": "https://go.shopmy.us/p-121337535"
+  },
+  {
+    "id": "psg-sdj-set",
+    "brand": "SOL DE JANEIRO",
+    "title": "Lifted Bum Bums & Spirits Body Care Set",
+    "price": "$49",
+    "retailer": "Sol de Janeiro",
+    "editor_note": "Why we love it: Cult-favorite body cream and warm gourmand mist layer effortlessly for soft, subtly scented winter skin.",
+    "categories": ["beauty", "shopping"],
+    "keywords": ["sol de janeiro", "body care", "cream", "mist", "gift set", "hydration"],
+    "image": "https://static.shopmy.us/uploads/pretty-prod-1792343370918",
+    "url": "https://go.shopmy.us/p-121337195"
+  },
+  {
+    "id": "psg-boots-cracker",
+    "brand": "BOOTS",
+    "title": "Beauty Christmas Cracker - Cheer",
+    "price": "£25",
+    "retailer": "Boots",
+    "editor_note": "Why we love it: A curated festive beauty edit tucked into an effortless dinner-table or stocking gift.",
+    "categories": ["beauty", "shopping", "culture"],
+    "keywords": ["boots", "cracker", "holiday", "gift set", "beauty"],
+    "image": "https://static.shopmy.us/uploads/img-product-1793339606516",
+    "url": "https://go.shopmy.us/p-121337810"
   }
 ]

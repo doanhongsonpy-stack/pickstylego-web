@@ -467,21 +467,29 @@ def _load_products() -> List[Dict[str, Any]]:
         return []
 
 
-def _pick_products_for_category(sub_cat: str, limit: int = 2) -> List[Dict[str, Any]]:
+def _pick_products_for_category(
+    sub_cat: str, limit: int = 2, context_text: str = ""
+) -> List[Dict[str, Any]]:
     products = _load_products()
     if not products:
         return []
     sc = (sub_cat or "fashion").strip().lower()
-    matched = [
-        p for p in products
-        if sc in [str(c).strip().lower() for c in (p.get("categories") or [])]
-    ]
-    pool = matched + [p for p in products if p not in matched]
-    return pool[:limit]
+    ctx = re.sub(r"<[^>]+>", " ", context_text or "").lower()
+
+    scored: List[tuple[int, int, Dict[str, Any]]] = []
+    for idx, p in enumerate(products):
+        cats = [str(c).strip().lower() for c in (p.get("categories") or [])]
+        kws = [str(k).strip().lower() for k in (p.get("keywords") or []) if str(k).strip()]
+        kw_hits = sum(1 for kw in kws if kw in ctx) if ctx else 0
+        score = (kw_hits * 3) + (2 if sc in cats else 0)
+        scored.append((score, -idx, p))
+
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [item[2] for item in scored[:limit]]
 
 
-def _render_in_article_shop_html(sub_cat: str) -> str:
-    picks = _pick_products_for_category(sub_cat, limit=2)
+def _render_in_article_shop_html(sub_cat: str, context_text: str = "") -> str:
+    picks = _pick_products_for_category(sub_cat, limit=2, context_text=context_text)
     if not picks:
         return ""
     rows: List[str] = []
@@ -1046,7 +1054,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       {enriched_body}
     </div>
 
-    {_render_in_article_shop_html(tmeta['slug'])}
+    {_render_in_article_shop_html(tmeta['slug'], f"{item.get('title', '')} {item.get('excerpt', '')} {item.get('body_html', '')}")}
     {faq_html}
     {_author_bio_html(raw_author)}
 
