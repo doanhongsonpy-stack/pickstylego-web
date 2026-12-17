@@ -41,10 +41,12 @@
       "minimalist male model runway photography",
       "Milan Men’s FW27: A Study in Architectural Precision and Italian Heritage"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-16T23:51:59Z",
-    "updated_at": "2026-12-16T23:51:59Z"
+    "updated_at": "2026-12-17T12:36:48Z",
+    "image_local": "/assets/images/df9ea3.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/man-model-portrait-hairstyle-1283231/\" target=\"_blank\" rel=\"noopener noreferrer\">Pexels</a> via Pixabay"
   },
   {
     "article_id": "rss-65d1ed3d",
