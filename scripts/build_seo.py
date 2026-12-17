@@ -37,7 +37,8 @@ GOOGLE_FONTS_HTML = """  <link rel="preconnect" href="https://fonts.googleapis.c
 
 PWA_HEAD_HTML = """  <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#000000">
-  <link rel="apple-touch-icon" href="/assets/images/icon-192.png">"""
+  <link rel="apple-touch-icon" href="/assets/images/icon-192.png">
+  <meta name="p:domain_verify" content="ce48affb3ebb8d0899dfbd923aecff8e"/>"""
 
 TOPIC_PAGES: List[Dict[str, str]] = [
     {
