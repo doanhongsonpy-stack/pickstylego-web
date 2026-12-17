@@ -310,44 +310,70 @@ def _header_html(active_slug: str = "") -> str:
 
 def _footer_html() -> str:
     year = datetime.now(timezone.utc).year
-    section_links = "\n          ".join(
-        f'<li><a href="{t["path"]}">{html.escape(t["label"])}</a></li>'
-        for t in TOPIC_PAGES
-    )
     return f"""<footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a class="footer-brand" href="/">{html.escape(BRAND_DISPLAY)}</a>
-        <p class="footer-tagline">Independent fashion reporting, runway critique, beauty intelligence, and modern cultural style from pickstylego.com.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Sections</h4>
-        <ul>
-          {section_links}
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Magazine</h4>
-        <ul>
-          <li><a href="/about.html">About {html.escape(BRAND_DISPLAY)}</a></li>
-          <li><a href="/editorial-policy.html">Editorial Standards</a></li>
-          <li><a href="/feed.xml">RSS Feed</a></li>
-          <li><a href="/sitemap.xml">Sitemap</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Legal &amp; Contact</h4>
-        <ul>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
-          <li><a href="/dmca.html">DMCA &amp; Credits</a></li>
-          <li><a href="mailto:{html.escape(CONTACT_EMAIL)}">{html.escape(CONTACT_EMAIL)}</a></li>
-        </ul>
+    <div class="footer-top-row">
+      <a class="footer-brand" href="/">{html.escape(BRAND_DISPLAY)}</a>
+      <div class="footer-socials" aria-label="{html.escape(BRAND_DISPLAY)} Social Channels">
+        <a class="footer-social-link" href="/feed.xml" aria-label="X">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="footer-social-link" href="/runway.html" aria-label="TikTok">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </a>
+        <a class="footer-social-link" href="/fashion.html" aria-label="YouTube">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.75 15.02V8.98L15.5 12z"/></svg>
+        </a>
+        <a class="footer-social-link" href="/culture.html" aria-label="Facebook">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4z"/></svg>
+        </a>
+        <a class="footer-social-link" href="/beauty.html" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="footer-social-link" href="/shopping.html" aria-label="Pinterest">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.83-.09-2.1.02-3 .1-.82.65-5.21.65-5.21s-.17-.33-.17-.82c0-.77.45-1.34 1-1.34.47 0 .7.35.7.78 0 .48-.3 1.19-.46 1.85-.13.55.28 1 .82 1 .99 0 1.75-1.04 1.75-2.55 0-1.33-.96-2.26-2.32-2.26-1.58 0-2.51 1.19-2.51 2.41 0 .48.18.99.41 1.27a.16.16 0 0 1 .04.16c-.04.18-.14.55-.16.63-.02.1-.08.12-.19.07-.7-.33-1.14-1.35-1.14-2.18 0-1.77 1.29-3.4 3.71-3.4 1.95 0 3.46 1.39 3.46 3.24 0 1.93-1.22 3.49-2.91 3.49-.57 0-1.1-.3-1.29-.65l-.35 1.33c-.13.49-.47 1.1-.7 1.48A10 10 0 1 0 12 2z"/></svg>
+        </a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; {year} {html.escape(BRAND_DISPLAY)} &middot; PICKSTYLEGO.COM</span>
-      <span>ALL RIGHTS RESERVED</span>
+
+    <div class="footer-links-grid">
+      <a href="#newsletter">Newsletter</a>
+      <a href="mailto:{html.escape(CONTACT_EMAIL)}">Contact Us</a>
+      <a href="/fashion.html">Fashion</a>
+      <a href="/runway.html">Runway</a>
+
+      <a href="/sitemap.xml">Site Map</a>
+      <a href="/editorial-policy.html">Editorial Standards</a>
+      <a href="/beauty.html">Beauty</a>
+      <a href="/style.html">Style</a>
+
+      <a href="/about.html">About {html.escape(BRAND_DISPLAY)}</a>
+      <a href="#newsletter">Subscribe</a>
+      <a href="/culture.html">Culture</a>
+      <a href="/shopping.html">Shopping</a>
+    </div>
+
+    <div class="footer-publisher-lockup">
+      <div class="footer-publisher-name">{html.escape(BRAND_DISPLAY)}</div>
+      <div class="footer-publisher-sub">FASHION &amp; LUXURY<br>DIGITAL COLLECTION</div>
+    </div>
+
+    <div class="footer-disclosures">
+      <p>A Part of {html.escape(BRAND_DISPLAY)} Digital Media</p>
+      <p>We may earn commission from links on this page, but we only recommend products and stories selected independently by our editors.</p>
+      <p>With our commitment to publishing engaging, quality content, we may use AI tools to help source ideas, edit and transform our content, and assist in creating dynamic new experiences. All uses of AI are subject to human editorial oversight.</p>
+      <p>&copy;{year} {html.escape(BRAND_DISPLAY)} Digital Media. All Rights Reserved.</p>
+    </div>
+
+    <div class="footer-legal-row">
+      <a href="/privacy.html">Privacy Notice</a>
+      <a href="/editorial-policy.html">Editorial Policy</a>
+      <a href="/dmca.html">DMCA &amp; Credits</a>
+      <a href="/feed.xml">RSS Feed</a>
+      <a href="/sitemap.xml">Site Map</a>
+    </div>
+    <div>
+      <button class="cookies-btn" type="button" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">Cookies Choices</button>
     </div>
   </div>
 </footer>
@@ -746,6 +772,78 @@ def _render_listing_page(
 </html>"""
 
 
+AUTHOR_BIOS: Dict[str, Dict[str, str]] = {
+    "Claire Vance": {
+        "role": "Senior Fashion & Street Style Editor",
+        "bio": "Claire Vance covers New York and Paris street style, architectural tailoring, and the evolving uniform of modern luxury wardrobes.",
+    },
+    "Nadia Kim": {
+        "role": "Beauty & Skincare Director",
+        "bio": "Nadia Kim reports on backstage runway artistry, clinical skincare formulation, and modern fragrance houses for PickStyleGo.",
+    },
+    "Sophia Chen": {
+        "role": "Runway & Collections Critic",
+        "bio": "Sophia Chen tracks international fashion weeks across Paris, Milan, London, and New York with an eye for atelier craft and silhouette.",
+    },
+    "Julian Mercer": {
+        "role": "Culture & Arts Editor",
+        "bio": "Julian Mercer writes on costume exhibitions, cinema styling, contemporary art spaces, and the intersection of design and culture.",
+    },
+    "Ava Sterling": {
+        "role": "Market & Shopping Editor",
+        "bio": "Ava Sterling curates investment leather goods, tailoring staples, and vetted seasonal pieces for Shop The Edit.",
+    },
+    "Camille Diorio": {
+        "role": "Style & Wardrobe Architect",
+        "bio": "Camille Diorio specializes in tonal dressing, capsule wardrobes, and high-low styling essays for everyday wear.",
+    },
+}
+
+
+def _author_bio_html(author_name: str) -> str:
+    name_clean = (author_name or f"{BRAND_DISPLAY} Editors").strip()
+    meta = AUTHOR_BIOS.get(
+        name_clean,
+        {
+            "role": f"{BRAND_DISPLAY} Editorial Desk",
+            "bio": f"Reporting on luxury fashion, runway collections, beauty intelligence, and modern culture for {BRAND_DISPLAY}.",
+        },
+    )
+    parts = [p[0].upper() for p in name_clean.split()[:2] if p]
+    initials = "".join(parts) or "PS"
+    return f"""<aside class="author-bio-box" aria-label="About the author">
+  <div class="author-monogram" aria-hidden="true">{html.escape(initials)}</div>
+  <div>
+    <div class="author-bio-name">{html.escape(name_clean)} <span class="author-bio-role">&middot; {html.escape(meta['role'])}</span></div>
+    <p class="author-bio-text">{html.escape(meta['bio'])}</p>
+  </div>
+</aside>"""
+
+
+def _inject_related_story_html(body_html: str, rel: Dict[str, Any] | None) -> str:
+    if not body_html or not rel:
+        return body_html
+    img_src = _resolve_image_src(rel)
+    thumb_html = _picture_img_html(img_src, rel["title"], eager=False) if img_src else ""
+    card = (
+        '<aside class="in-article-related" aria-label="Related Story">'
+        f'<a class="in-article-related-thumb" href="{rel["rel_url"]}">{thumb_html}</a>'
+        '<div>'
+        '<span class="in-article-related-kicker">RELATED STORY</span>'
+        f'<h3 class="in-article-related-title"><a href="{rel["rel_url"]}">{html.escape(rel["title"])}</a></h3>'
+        '</div>'
+        '</aside>'
+    )
+    matches = list(re.finditer(r"</p>", body_html, flags=re.IGNORECASE))
+    if len(matches) >= 2:
+        pos = matches[1].end()
+        return body_html[:pos] + card + body_html[pos:]
+    if matches:
+        pos = matches[0].end()
+        return body_html[:pos] + card + body_html[pos:]
+    return body_html + card
+
+
 def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> str:
     tmeta = _topic_meta_for(_resolve_sub_category(item))
     canonical = item["canonical_url"]
@@ -753,14 +851,46 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
     abs_img = _absolute_image_url(item)
     preload = _hero_preload_html(img_src)
     hero_img_html = _picture_img_html(img_src, item["title"], eager=True)
-    author = html.escape(item.get("author") or f"{BRAND_DISPLAY} Editors")
+    raw_author = str(item.get("author") or f"{BRAND_DISPLAY} Editors").strip()
+    author = html.escape(raw_author)
     read_mins = _reading_time_minutes(item.get("body_html", ""))
     pub_iso = item.get("published_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     related = [a for a in all_published if a["id"] != item["id"] and _resolve_sub_category(a) == tmeta["slug"]]
-    if len(related) < 3:
+    if len(related) < 4:
         related.extend([a for a in all_published if a["id"] != item["id"] and a not in related])
-    related_cards = "".join(_render_card_html(r, ratio_cls="", show_excerpt=False) for r in related[:3])
+    in_body_rel = related[0] if related else None
+    bottom_related = related[1:4] if len(related) > 3 else related[:3]
+    related_cards = "".join(_render_card_html(r, ratio_cls="", show_excerpt=False) for r in bottom_related)
+
+    enriched_body = _inject_related_story_html(item.get("body_html", ""), in_body_rel)
+
+    faqs_list = [
+        f for f in (item.get("faqs") or [])
+        if isinstance(f, dict) and str(f.get("question", "")).strip() and str(f.get("answer", "")).strip()
+    ]
+    faq_html = ""
+    faq_ld_tag = ""
+    if faqs_list:
+        faq_items_html = "".join(
+            f'<div class="article-faq-item"><h3 class="article-faq-q">{html.escape(str(f["question"]))}</h3>'
+            f'<p class="article-faq-a">{html.escape(str(f["answer"]))}</p></div>'
+            for f in faqs_list[:5]
+        )
+        faq_html = f'<section class="article-faq" aria-label="Frequently Asked Questions"><h2 class="article-faq-heading">FREQUENTLY ASKED QUESTIONS</h2>{faq_items_html}</section>'
+        ld_faq = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": str(f["question"]),
+                    "acceptedAnswer": {"@type": "Answer", "text": str(f["answer"])},
+                }
+                for f in faqs_list[:5]
+            ],
+        }
+        faq_ld_tag = f'\n  <script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script>'
 
     ld_news = {
         "@context": "https://schema.org",
@@ -770,7 +900,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
         "image": [abs_img],
         "datePublished": pub_iso,
         "dateModified": pub_iso,
-        "author": {"@type": "Person", "name": item.get("author") or f"{BRAND_DISPLAY} Editors"},
+        "author": {"@type": "Person", "name": raw_author},
         "publisher": {
             "@type": "Organization",
             "name": BRAND_DISPLAY,
@@ -790,7 +920,8 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
     u_enc = quote_plus(canonical)
     t_enc = quote_plus(item["title"])
-    caption_text = html.escape(item.get("image_credit") or f"{BRAND_DISPLAY} Editorial")
+    media_credit_raw = str(item.get("media_credit_html") or "").strip()
+    caption_html = media_credit_raw if media_credit_raw else html.escape(item.get("image_credit") or f"{BRAND_DISPLAY} Editorial")
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -814,7 +945,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   <link rel="stylesheet" href="{_css_href()}">
 {_analytics_meta()}
   <script type="application/ld+json">{json.dumps(ld_news, ensure_ascii=False)}</script>
-  <script type="application/ld+json">{json.dumps(ld_crumb, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(ld_crumb, ensure_ascii=False)}</script>{faq_ld_tag}
 </head>
 <body>
 <div class="reading-progress-wrap" aria-hidden="true"><div id="reading-progress-bar" class="reading-progress-bar"></div></div>
@@ -842,12 +973,15 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
     <figure class="article-hero-wrap">
       <div class="article-hero-media">{hero_img_html}</div>
-      <figcaption class="article-hero-caption">{caption_text}</figcaption>
+      <figcaption class="article-hero-caption">{caption_html}</figcaption>
     </figure>
 
     <div class="article-body">
-      {item.get('body_html', '')}
+      {enriched_body}
     </div>
+
+    {faq_html}
+    {_author_bio_html(raw_author)}
 
     <section class="related-section">
       <div class="sec-head">

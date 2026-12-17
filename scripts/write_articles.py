@@ -158,7 +158,7 @@ Source Headline: {raw_title}
 Source Notes: {raw_summary}
 Source Desk: {source_name}
 
-Write a 100% original U.S. English magazine feature strictly between 500 and 780 words.
+Write a 100% original U.S. English magazine feature strictly between 680 and 950 words.
 Rules:
 - Use clean semantic HTML in body_html (<p>, <h2>, <blockquote>, <ul>, <li>, <strong>).
 - Include at least two crisp <h2> editorial subheadings and exactly ONE memorable <blockquote> pull-quote capturing the thesis.
@@ -180,7 +180,7 @@ Return strictly JSON:
             new_title = _plain_text(draft["title"])
             body_html = draft["body_html"].strip()
             passed, issues, metrics = audit_article(
-                new_title, body_html, sub_category, min_words=350, max_words=1000
+                new_title, body_html, sub_category, min_words=520, max_words=1150
             )
             if not passed:
                 print(f"[write_articles] Editorial guard flagged {item['id']}: {issues}")
