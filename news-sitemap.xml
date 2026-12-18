@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-audacity-why-gutsy-glamour-defined-this-week-s-red-carpet-9fd881.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T04:21:27Z</news:publication_date>
+      <news:title>The Art of Audacity: Why Gutsy Glamour Defined This Week’s Red Carpet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-post-boot-era-new-york-s-new-uniform-for-the-transitional-season-1120af.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T04:19:59Z</news:publication_date>
+      <news:title>The Post-Boot Era: New York’s New Uniform for the Transitional Season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-winter-flush-6-makeup-artist-approved-ways-to-wear-seasonal-blush-89e329.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14T12:01:59Z</news:publication_date>
       <news:title>The New Curio: Why High Fashion is Embracing the Playful Allure of Bag Charms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-art-of-the-slumber-when-duvet-couture-takes-the-runway-ec8223.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T23:37:20Z</news:publication_date>
-      <news:title>The Art of the Slumber: When Duvet Couture Takes the Runway</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-stan-smith-pivot-adidas-reimagines-the-ballet-flat-for-the-modern-mu-d2d699.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T23:35:45Z</news:publication_date>
-      <news:title>The Stan Smith Pivot: Adidas Reimagines the Ballet Flat for the Modern Muse</news:title>
     </news:news>
   </url>
 </urlset>
