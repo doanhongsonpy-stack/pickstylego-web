@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-spectacle-of-stature-how-the-2026-red-carpet-redefined-luxury-fashio-d04f02.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:44:12Z</news:publication_date>
+      <news:title>The Spectacle of Stature: How the 2026 Red Carpet Redefined Luxury Fashion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-vanguard-why-utility-and-heritage-won-2026-ec6cb8.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:43:27Z</news:publication_date>
+      <news:title>The New Vanguard: Why Utility and Heritage Won 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-minimalist-manifesto-rethinking-new-year-s-eve-through-khy-b13a6f.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:42Z</news:publication_date>
+      <news:title>The New Minimalist Manifesto: Rethinking New Year’s Eve Through Khy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-art-of-the-carry-curating-beauty-essentials-for-reformation-s-iconic-8747f9.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T11:15:22Z</news:publication_date>
       <news:title>The New Minimalist Canon: Why Westman Atelier Remains the Gold Standard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-raw-and-the-refined-nan-goldin-reclaims-the-british-skyline-b98360.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T11:14:49Z</news:publication_date>
-      <news:title>The Raw and the Refined: Nan Goldin Reclaims the British Skyline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/pucci-s-siren-call-a-mythic-voyage-to-the-heart-of-naples-e2df71.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T06:00:00Z</news:publication_date>
-      <news:title>Pucci’s Siren Call: A Mythic Voyage to the Heart of Naples</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/desert-noir-the-subversive-beauty-architecture-of-dune-part-three-196b2e.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T12:55:02Z</news:publication_date>
-      <news:title>Desert Noir: The Subversive Beauty Architecture of Dune: Part Three</news:title>
     </news:news>
   </url>
 </urlset>

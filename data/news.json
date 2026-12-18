@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-18T12:10:05Z",
+  "updated_at": "2026-12-18T18:45:50Z",
   "articles": [
+    {
+      "id": "rss-9f2d2327",
+      "title": "The Spectacle of Stature: How the 2026 Red Carpet Redefined Luxury Fashion",
+      "excerpt": "As the red carpet evolves into the primary stage for modern couture, WWD’s Alex Badia charts a year where celebrity style dictated the global fashion agenda.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-spectacle-of-stature-how-the-2026-red-carpet-redefined-luxury-fashio-d04f02.html",
+      "image_url": "https://pickstylego.com/assets/images/d04f02.jpg",
+      "published_at": "2026-12-18T18:44:12Z"
+    },
+    {
+      "id": "rss-93858c9d",
+      "title": "The New Vanguard: Why Utility and Heritage Won 2026",
+      "excerpt": "BERA.ai’s latest index reveals a seismic shift in consumer loyalty, proving that pricing power now favors brands that master the balance of utility and identity.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-new-vanguard-why-utility-and-heritage-won-2026-ec6cb8.html",
+      "image_url": "https://pickstylego.com/assets/images/ec6cb8.jpg",
+      "published_at": "2026-12-18T18:43:27Z"
+    },
+    {
+      "id": "rss-cabeb8e1",
+      "title": "The New Minimalist Manifesto: Rethinking New Year’s Eve Through Khy",
+      "excerpt": "Forget the sequins and predictable party attire. This season, we are looking to Khy’s latest collection to redefine the art of the sophisticated, tonal New Year’s Eve ensemble.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-new-minimalist-manifesto-rethinking-new-year-s-eve-through-khy-b13a6f.html",
+      "image_url": "https://pickstylego.com/assets/images/b13a6f.jpg",
+      "published_at": "2026-12-18T18:42:42Z"
+    },
     {
       "id": "rss-c5e00d97",
       "title": "The Art of the Carry: Curating Beauty Essentials for Reformation’s Iconic Bags",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/angelina-jolie-s-mumbai-moment-a-study-in-architectural-elegance-940a3e.html",
       "image_url": "https://pickstylego.com/assets/images/940a3e.jpg",
       "published_at": "2026-12-13T23:34:23Z"
-    },
-    {
-      "id": "rss-3d2e58ba",
-      "title": "Vatican Chic: Inside the Clooneys’ Rome Beauty Aesthetic",
-      "excerpt": "When the Clooneys met the Pope, the approach to grooming was one of quiet, deliberate refinement. Here is how Dimitris Giannetos orchestrated their Roman holiday.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/vatican-chic-inside-the-clooneys-rome-beauty-aesthetic-e29d98.html",
-      "image_url": "https://pickstylego.com/assets/images/e29d98.jpg",
-      "published_at": "2026-12-13T07:25:01Z"
-    },
-    {
-      "id": "rss-c0a0c683",
-      "title": "The London Edit: Seven Sartorial Shifts for the New Year",
-      "excerpt": "As we pivot toward the new year, we look to the London vanguard to define the season’s most enduring silhouettes and sophisticated styling codes.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-london-edit-seven-sartorial-shifts-for-the-new-year-8fdcde.html",
-      "image_url": "https://pickstylego.com/assets/images/8fdcde.jpg",
-      "published_at": "2026-12-13T07:24:02Z"
-    },
-    {
-      "id": "rss-e7588948",
-      "title": "The New Vanguard: Aisling Camps and the Shifting Moral Compass of Luxury",
-      "excerpt": "As Aisling Camps claims the 2026 Empowered Vision Award, the industry confronts a seismic shift in ethics and the cooling of legacy powerhouses.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-new-vanguard-aisling-camps-and-the-shifting-moral-compass-of-luxury-752cdb.html",
-      "image_url": "https://pickstylego.com/assets/images/752cdb.jpg",
-      "published_at": "2026-12-13T07:23:21Z"
     }
   ]
 }
