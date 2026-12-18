@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-18T04:23:13Z",
+  "updated_at": "2026-12-18T12:10:05Z",
   "articles": [
+    {
+      "id": "rss-c5e00d97",
+      "title": "The Art of the Carry: Curating Beauty Essentials for Reformation’s Iconic Bags",
+      "excerpt": "Nadia Kim bridges the gap between structural design and skincare science, matching the season’s most coveted Reformation silhouettes with high-performance beauty rituals.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-art-of-the-carry-curating-beauty-essentials-for-reformation-s-iconic-8747f9.html",
+      "image_url": "https://pickstylego.com/assets/images/8747f9.jpg",
+      "published_at": "2026-12-18T12:08:58Z"
+    },
+    {
+      "id": "rss-eb9566cc",
+      "title": "The Parisian Blueprint: Decoding the Essential Architecture of Winter Style",
+      "excerpt": "From the Rive Gauche to the Marais, we examine the six foundational pillars that define the effortless, high-contrast elegance of the modern French woman’s winter wardrobe.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-parisian-blueprint-decoding-the-essential-architecture-of-winter-sty-01de26.html",
+      "image_url": "https://pickstylego.com/assets/images/01de26.jpg",
+      "published_at": "2026-12-18T12:08:38Z"
+    },
+    {
+      "id": "rss-5d965937",
+      "title": "The Ankle’s Ascent: Why Fine Hosiery Is the New Frontier of Men’s Luxury",
+      "excerpt": "Once a utilitarian afterthought, the humble sock has evolved into a definitive sartorial signature for the modern man who values precision from the ground up.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-ankle-s-ascent-why-fine-hosiery-is-the-new-frontier-of-men-s-luxury-12fc3d.html",
+      "image_url": "https://pickstylego.com/assets/images/12fc3d.jpg",
+      "published_at": "2026-12-18T12:08:21Z"
+    },
     {
       "id": "rss-3956fa8c",
       "title": "The Art of Audacity: Why Gutsy Glamour Defined This Week’s Red Carpet",
@@ -130,6 +160,16 @@
       "url": "https://pickstylego.com/articles/elevated-off-duty-dressing-why-vuori-joggers-lululemon-aligns-and-flanne-229ab1.html",
       "image_url": "https://pickstylego.com/assets/images/d2d699.jpg",
       "published_at": "2026-12-17T16:10:00Z"
+    },
+    {
+      "id": "rss-39cbd553",
+      "title": "The Last-Minute Luxury Edit: Securing Your Uggs Before the Holiday Deadline",
+      "excerpt": "As the festive season reaches its crescendo, we identify the essential Ugg silhouettes currently available for expedited delivery to complete your winter wardrobe.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-last-minute-luxury-edit-securing-your-uggs-before-the-holiday-deadli-9240fd.html",
+      "image_url": "https://pickstylego.com/assets/images/9240fd.jpg",
+      "published_at": "2026-12-17T16:07:26Z"
     },
     {
       "id": "rss-dcf5c7e6",
@@ -560,46 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-vanguard-aisling-camps-and-the-shifting-moral-compass-of-luxury-752cdb.html",
       "image_url": "https://pickstylego.com/assets/images/752cdb.jpg",
       "published_at": "2026-12-13T07:23:21Z"
-    },
-    {
-      "id": "rss-29755a0d",
-      "title": "The Beauty Edit: Cellular Longevity and the Art of the Invisible Finish",
-      "excerpt": "From the emerging science of senescent cells to the nuanced techniques of celebrity makeup masters, we curate the week's essential beauty intelligence.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-beauty-edit-cellular-longevity-and-the-art-of-the-invisible-finish-287f39.html",
-      "image_url": "https://pickstylego.com/assets/images/287f39.jpg",
-      "published_at": "2026-12-12T17:17:43Z"
-    },
-    {
-      "id": "rss-eeaecad1",
-      "title": "The Aviator’s Footprint: Why the AVIREX x adidas BW Army is Essential",
-      "excerpt": "The legendary flight-jacket outfitter AVIREX lends its rugged heritage to the iconic adidas BW Army, creating a masterclass in utilitarian refinement.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-aviator-s-footprint-why-the-avirex-x-adidas-bw-army-is-essential-99819d.html",
-      "image_url": "https://pickstylego.com/assets/images/99819d.jpg",
-      "published_at": "2026-12-12T17:16:41Z"
-    },
-    {
-      "id": "rss-6336e872",
-      "title": "The Zara Edit: 31 Strategic Additions for Your 2027 Wardrobe",
-      "excerpt": "Ava Sterling curates the essential Zara arrivals defining the new season. Discover the precise pieces to anchor your wardrobe for the year ahead.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-zara-edit-31-strategic-additions-for-your-2027-wardrobe-dd623a.html",
-      "image_url": "https://pickstylego.com/assets/images/dd623a.jpg",
-      "published_at": "2026-12-12T17:15:17Z"
-    },
-    {
-      "id": "rss-62b21999",
-      "title": "The Vertical Aesthetic: How Victor Wembanyama Redefined Modern Tailoring",
-      "excerpt": "From the hardwood to the front row, the basketball phenom is recalibrating the proportions of luxury menswear with a singular, statuesque elegance.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-vertical-aesthetic-how-victor-wembanyama-redefined-modern-tailoring-c64d82.html",
-      "image_url": "https://pickstylego.com/assets/images/c64d82.jpg",
-      "published_at": "2026-12-09T19:55:48Z"
     }
   ]
 }

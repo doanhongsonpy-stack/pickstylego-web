@@ -56,10 +56,12 @@
       "minimalist winter luxury fashion photography",
       "The Last-Minute Luxury Edit: Securing Your Uggs Before the Holiday Deadline"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-17T16:21:34Z",
-    "updated_at": "2026-12-17T16:21:34Z"
+    "updated_at": "2026-12-18T12:10:05Z",
+    "image_local": "/assets/images/9240fd.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@estoniaincorporated?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Estonia Incorporated</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d04b9fdc",
