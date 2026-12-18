@@ -1,5 +1,22 @@
 [
   {
+    "article_id": "rss-7ae72f21",
+    "slug": "the-art-of-the-veil-why-creamy-powder-foundations-are-essential-for-matu",
+    "hash6": "ff5119",
+    "title": "The Art of the Veil: Why Creamy Powder Foundations Are Essential for Mature Skin",
+    "category": "beauty",
+    "suggested_queries": [
+      "minimalist beauty portrait soft lighting",
+      "The Art of the Veil: Why Creamy Powder Foundations Are Essential for Mature Skin"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T23:25:36Z",
+    "updated_at": "2026-12-18T23:27:55Z",
+    "image_local": "/assets/images/ff5119.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@hieuanhcauam?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Elist Nguyen</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-edd50682",
     "slug": "the-architecture-of-softness-ermanno-scervino-s-resort-2027-evolution",
     "hash6": "2abdc4",
@@ -24,10 +41,12 @@
       "minimalist architectural fashion editorial",
       "The Architect of Influence: Marcelo Padoca Joins LERMA/"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T04:20:51Z",
-    "updated_at": "2026-12-18T04:20:51Z"
+    "updated_at": "2026-12-18T23:29:15Z",
+    "image_local": "/assets/images/c1f313.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jasrolyn?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jas Rolyn</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-8ba98466",
