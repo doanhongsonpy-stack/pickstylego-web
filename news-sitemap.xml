@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-intelligence-bianca-anghelina-on-the-new-executive-a-b5d16e.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:15:10Z</news:publication_date>
+      <news:title>The Architecture of Intelligence: Bianca Anghelina on the New Executive Aesthetic</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-era-of-parisian-minimalism-camille-rowe-s-understated-nuptials-31afcd.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:14:40Z</news:publication_date>
+      <news:title>The New Era of Parisian Minimalism: Camille Rowe’s Understated Nuptials</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-2026-beauty-forecast-what-readers-actually-invested-in-this-year-8e26c6.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T16:48:55Z</news:publication_date>
       <news:title>The Scent of Sovereignty: Which Retailers Are Defining the Indie Fragrance Era?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-velvet-green-revolution-why-the-new-samba-is-the-season-s-best-suit-38ed1f.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T05:41:32Z</news:publication_date>
-      <news:title>The Velvet Green Revolution: Why the New Samba is the Season’s Best Suit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-year-of-the-transitional-layer-redefining-the-winter-wardrobe-37467a.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T05:40:07Z</news:publication_date>
-      <news:title>The Year of the Transitional Layer: Redefining the Winter Wardrobe</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T23:29:15Z",
+  "updated_at": "2026-12-19T04:18:36Z",
   "articles": [
+    {
+      "id": "rss-d53f301a",
+      "title": "The Architecture of Intelligence: Bianca Anghelina on the New Executive Aesthetic",
+      "excerpt": "Aily Labs CEO Bianca Anghelina redefines the intersection of high-level technology and sartorial precision, proving that the modern executive wardrobe is a study in logic.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-architecture-of-intelligence-bianca-anghelina-on-the-new-executive-a-b5d16e.html",
+      "image_url": "https://pickstylego.com/assets/images/b5d16e.jpg",
+      "published_at": "2026-12-19T04:15:10Z"
+    },
+    {
+      "id": "rss-5dee1c5c",
+      "title": "The New Era of Parisian Minimalism: Camille Rowe’s Understated Nuptials",
+      "excerpt": "In an era of maximalist bridal excess, model Camille Rowe and Theo Niarchos redefine luxury through the lens of quiet sophistication and French-American heritage.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-new-era-of-parisian-minimalism-camille-rowe-s-understated-nuptials-31afcd.html",
+      "image_url": "https://pickstylego.com/assets/images/31afcd.jpg",
+      "published_at": "2026-12-19T04:14:40Z"
+    },
     {
       "id": "rss-33a7843c",
       "title": "The 2026 Beauty Forecast: What Readers Actually Invested In This Year",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-neutral-shift-amal-clooney-proves-the-enduring-power-of-the-nude-hee-c7dda4.html",
       "image_url": "https://pickstylego.com/assets/images/c7dda4.jpg",
       "published_at": "2026-12-14T12:54:16Z"
-    },
-    {
-      "id": "rss-67c8d84d",
-      "title": "Inherited Influence: The New Guard of Fashion’s Genetic Dynasty",
-      "excerpt": "As the discourse surrounding nepotism reaches a fever pitch, we examine how the industry’s most visible scions are pivoting from privilege to permanent prestige.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/inherited-influence-the-new-guard-of-fashion-s-genetic-dynasty-86e0a7.html",
-      "image_url": "https://pickstylego.com/assets/images/86e0a7.jpg",
-      "published_at": "2026-12-14T12:53:56Z"
-    },
-    {
-      "id": "rss-51c867fa",
-      "title": "The Geometry of Desire: Why the Asscher Cut Remains the Ultimate Art Deco Icon",
-      "excerpt": "From the legendary collections of Elizabeth Taylor to the modern hands of Elle Fanning, the Asscher cut diamond endures as a masterclass in architectural elegance and vintage allure.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-geometry-of-desire-why-the-asscher-cut-remains-the-ultimate-art-deco-48bbec.html",
-      "image_url": "https://pickstylego.com/assets/images/48bbec.jpg",
-      "published_at": "2026-12-14T12:45:36Z"
     }
   ]
 }
