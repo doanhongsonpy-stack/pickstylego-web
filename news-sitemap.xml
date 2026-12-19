@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-the-arc-kendall-jenner-s-layered-cut-defines-the-sea-f1eb82.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T11:37:55Z</news:publication_date>
+      <news:title>The Architecture of the Arc: Kendall Jenner’s Layered Cut Defines the Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-montreal-edit-a-curated-guide-to-canada-s-cultural-capital-eba756.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T11:37:23Z</news:publication_date>
+      <news:title>The Montreal Edit: A Curated Guide to Canada’s Cultural Capital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/beyond-the-beret-reimagining-emily-cooper-s-final-act-through-a-parisian-886212.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T11:37:07Z</news:publication_date>
+      <news:title>Beyond the Beret: Reimagining Emily Cooper’s Final Act Through a Parisian Lens</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-architecture-of-intelligence-bianca-anghelina-on-the-new-executive-a-b5d16e.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -70,6 +94,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T18:42:42Z</news:publication_date>
       <news:title>The New Minimalist Manifesto: Rethinking New Year’s Eve Through Khy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-softness-ermanno-scervino-s-resort-2027-evolution-2abdc4.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:37:37Z</news:publication_date>
+      <news:title>The Architecture of Softness: Ermanno Scervino’s Resort 2027 Evolution</news:title>
     </news:news>
   </url>
   <url>
@@ -366,38 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T20:36:18Z</news:publication_date>
       <news:title>The Infinite Canvas: Why Levi’s Remains the Architect of Denim Culture</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/fleur-du-sport-where-boudoir-sensuality-meets-high-performance-athletics-d268c2.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T16:57:57Z</news:publication_date>
-      <news:title>Fleur du Sport: Where Boudoir Sensuality Meets High-Performance Athletics</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-quiet-curation-where-the-industry-sources-high-end-aesthetics-for-le-97908d.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T16:50:37Z</news:publication_date>
-      <news:title>The Quiet Curation: Where the Industry Sources High-End Aesthetics for Less</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-high-low-convergence-julianne-moore-and-the-art-of-the-bravo-lip-3b24de.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T16:49:45Z</news:publication_date>
-      <news:title>The High-Low Convergence: Julianne Moore and the Art of the Bravo Lip</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-scent-of-sovereignty-which-retailers-are-defining-the-indie-fragranc-e5935c.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T16:48:55Z</news:publication_date>
-      <news:title>The Scent of Sovereignty: Which Retailers Are Defining the Indie Fragrance Era?</news:title>
     </news:news>
   </url>
 </urlset>

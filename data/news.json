@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T04:18:36Z",
+  "updated_at": "2026-12-19T11:39:30Z",
   "articles": [
+    {
+      "id": "rss-8e78bb30",
+      "title": "The Architecture of the Arc: Kendall Jenner’s Layered Cut Defines the Season",
+      "excerpt": "Camille Diorio explores the resurgence of the face-framing flip, a precision haircut that bridges the gap between nineties minimalism and modern editorial movement.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-architecture-of-the-arc-kendall-jenner-s-layered-cut-defines-the-sea-f1eb82.html",
+      "image_url": "https://pickstylego.com/assets/images/f1eb82.jpg",
+      "published_at": "2026-12-19T11:37:55Z"
+    },
+    {
+      "id": "rss-92eadad2",
+      "title": "The Montreal Edit: A Curated Guide to Canada’s Cultural Capital",
+      "excerpt": "From the cobblestones of Old Montreal to the avant-garde boutiques of the Mile End, we explore the city’s most sophisticated stays and sartorial destinations.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-montreal-edit-a-curated-guide-to-canada-s-cultural-capital-eba756.html",
+      "image_url": "https://pickstylego.com/assets/images/eba756.jpg",
+      "published_at": "2026-12-19T11:37:23Z"
+    },
+    {
+      "id": "rss-690c47d4",
+      "title": "Beyond the Beret: Reimagining Emily Cooper’s Final Act Through a Parisian Lens",
+      "excerpt": "As Emily in Paris nears its curtain call, Sophia Chen explores how the protagonist might finally trade costume for couture by embracing the authentic codes of the Rive Gauche.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/beyond-the-beret-reimagining-emily-cooper-s-final-act-through-a-parisian-886212.html",
+      "image_url": "https://pickstylego.com/assets/images/886212.jpg",
+      "published_at": "2026-12-19T11:37:07Z"
+    },
     {
       "id": "rss-d53f301a",
       "title": "The Architecture of Intelligence: Bianca Anghelina on the New Executive Aesthetic",
@@ -90,6 +120,16 @@
       "url": "https://pickstylego.com/articles/the-new-minimalist-manifesto-rethinking-new-year-s-eve-through-khy-b13a6f.html",
       "image_url": "https://pickstylego.com/assets/images/b13a6f.jpg",
       "published_at": "2026-12-18T18:42:42Z"
+    },
+    {
+      "id": "rss-edd50682",
+      "title": "The Architecture of Softness: Ermanno Scervino’s Resort 2027 Evolution",
+      "excerpt": "Claire Vance explores how the Florentine master of tailoring bridges the gap between structured masculine silhouettes and the ethereal fluidity of Italian lace.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-architecture-of-softness-ermanno-scervino-s-resort-2027-evolution-2abdc4.html",
+      "image_url": "https://pickstylego.com/assets/images/2abdc4.jpg",
+      "published_at": "2026-12-18T18:37:37Z"
     },
     {
       "id": "rss-c5e00d97",
@@ -560,46 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-minimalist-canon-why-westman-atelier-remains-the-gold-standard-9dcd27.html",
       "image_url": "https://pickstylego.com/assets/images/9dcd27.jpg",
       "published_at": "2026-12-15T11:15:22Z"
-    },
-    {
-      "id": "rss-fdebaac0",
-      "title": "The Raw and the Refined: Nan Goldin Reclaims the British Skyline",
-      "excerpt": "In an unprecedented move from the gallery to the pavement, Nan Goldin transforms the UK’s urban landscape into a sprawling, intimate archive of the human condition.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-raw-and-the-refined-nan-goldin-reclaims-the-british-skyline-b98360.html",
-      "image_url": "https://pickstylego.com/assets/images/b98360.jpg",
-      "published_at": "2026-12-15T11:14:49Z"
-    },
-    {
-      "id": "rss-bc39e1cc",
-      "title": "Pucci’s Siren Call: A Mythic Voyage to the Heart of Naples",
-      "excerpt": "As the house of Pucci prepares to unveil its latest collection in Naples, we explore the siren-inspired narrative set to redefine the brand’s Mediterranean soul.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/pucci-s-siren-call-a-mythic-voyage-to-the-heart-of-naples-e2df71.html",
-      "image_url": "https://pickstylego.com/assets/images/e2df71.jpg",
-      "published_at": "2026-12-15T06:00:00Z"
-    },
-    {
-      "id": "rss-e4e5a977",
-      "title": "Desert Noir: The Subversive Beauty Architecture of Dune: Part Three",
-      "excerpt": "From Berghain-inspired industrialism to the exact serum behind Zendaya’s luminous complexion, we deconstruct the high-fashion grit of the year’s most anticipated sci-fi sequel.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/desert-noir-the-subversive-beauty-architecture-of-dune-part-three-196b2e.html",
-      "image_url": "https://pickstylego.com/assets/images/196b2e.jpg",
-      "published_at": "2026-12-14T12:55:02Z"
-    },
-    {
-      "id": "rss-1941ed4a",
-      "title": "The Neutral Shift: Amal Clooney Proves the Enduring Power of the Nude Heel",
-      "excerpt": "While black footwear remains a closet staple, the human rights attorney makes a compelling case for the flesh-toned pump as the ultimate companion for every silhouette.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-neutral-shift-amal-clooney-proves-the-enduring-power-of-the-nude-hee-c7dda4.html",
-      "image_url": "https://pickstylego.com/assets/images/c7dda4.jpg",
-      "published_at": "2026-12-14T12:54:16Z"
     }
   ]
 }
