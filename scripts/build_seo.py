@@ -52,6 +52,14 @@ TOPIC_PAGES: List[Dict[str, str]] = [
         "subtitle": "The season's defining silhouettes, street-style dispatches, and wardrobe architecture.",
     },
     {
+        "slug": "celebrity",
+        "path": "/celebrity.html",
+        "label": "Celebrity Style",
+        "category": "celebrity",
+        "title": "Celebrity Style",
+        "subtitle": "Red carpet dispatches, street-style sightings, and what Hollywood's best-dressed icons are wearing now.",
+    },
+    {
         "slug": "beauty",
         "path": "/beauty.html",
         "label": "Beauty",
@@ -165,11 +173,36 @@ def _reading_time_minutes(body_html: str) -> int:
     return max(2, round(words / 210))
 
 
+CELEBRITY_STYLE_RE = re.compile(
+    r"\b("
+    r"red carpet|met gala|oscars|academy awards|cannes|golden globes|emmys|grammys|"
+    r"premiere|celebrity style|spotted wearing|best[- ]dressed|what\s+[a-z\s]{2,24}\s+wore|"
+    r"angelina jolie|zendaya|hailey bieber|bella hadid|kendall jenner|gigi hadid|"
+    r"taylor swift|rihanna|sabrina carpenter|jennifer lawrence|margot robbie|"
+    r"timoth[eé]e chalamet|anne hathaway|dua lipa|elle fanning|princess of wales|"
+    r"kate middleton|meghan markle|camille rowe|bianca censori|selena gomez|"
+    r"emma stone|sydney sweeney|dakota johnson|kaia gerber|blackpink|jennie|lisa|ros[eé]|"
+    r"front row|movie premiere|after[- ]party|street[- ]style sighting"
+    r")\b",
+    flags=re.IGNORECASE,
+)
+
+
 def _resolve_sub_category(art: Dict[str, Any]) -> str:
     sub = str(art.get("sub_category") or "").strip().lower()
+    cat = str(art.get("category") or "").strip().lower()
+    if sub == "celebrity" or cat == "celebrity":
+        return "celebrity"
+    art_id_low = str(art.get("id") or "").strip().lower()
+    if (
+        not art_id_low.startswith(("shopmy-", "evergreen-"))
+        and not art.get("buying_intent")
+    ):
+        celeb_hay = f"{art.get('title', '')} {art.get('excerpt', '')}"
+        if CELEBRITY_STYLE_RE.search(celeb_hay):
+            return "celebrity"
     if sub in TOPIC_MAP:
         return sub
-    cat = str(art.get("category") or "").strip().lower()
     if cat in TOPIC_MAP:
         return cat
     return "fashion"
@@ -680,6 +713,9 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
         runway_lead_img = _picture_img_html(_resolve_image_src(runway_lead), runway_lead["title"], eager=False)
         runway_sub_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in runway_sub)
 
+        celeb_items = _pick_for({"celebrity"}, 4, set())
+        celeb_cards = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in celeb_items)
+
         beauty_items = _pick_for({"beauty"}, 5, set())
         beauty_pair = "".join(_render_feature_pair_card(it) for it in beauty_items[:2])
         beauty_row = "".join(_render_card_html(it, ratio_cls="ratio-4x5", show_excerpt=False) for it in beauty_items[2:5])
@@ -695,6 +731,15 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
     </div>
     <div class="grid-4">
       {fashion_row}
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container">
+    {_centered_sec_head("CELEBRITY STYLE", "/celebrity.html", "EXPLORE CELEBRITY STYLE")}
+    <div class="grid-4">
+      {celeb_cards}
     </div>
   </div>
 </section>
@@ -942,6 +987,15 @@ SEO_CLUSTERS: Dict[str, Dict[str, Any]] = {
             "runway", "couture", "paris", "street style", "atelier", "collection",
         ],
     },
+    "celebrity-style": {
+        "label": "Celebrity Style & Red Carpet",
+        "keywords": [
+            "celebrity", "red carpet", "met gala", "oscars", "cannes", "premiere",
+            "angelina jolie", "zendaya", "hailey bieber", "bella hadid", "rihanna",
+            "taylor swift", "elle fanning", "princess of wales", "bianca censori",
+            "camille rowe", "spotted wearing", "front row",
+        ],
+    },
 }
 
 
@@ -970,6 +1024,8 @@ def _resolve_article_cluster(article: Dict[str, Any]) -> str:
     if best_cluster:
         return best_cluster
     sub_cat = _resolve_sub_category(article)
+    if sub_cat == "celebrity":
+        return "celebrity-style"
     if sub_cat == "beauty":
         return "skincare-led-beauty"
     if sub_cat == "shopping":

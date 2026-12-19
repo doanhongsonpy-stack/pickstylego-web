@@ -176,6 +176,23 @@ FASHION_RSS_FEEDS: List[Dict[str, str]] = [
         "tier": "core",
         "group": "6-shopping",
     },
+    # --- GROUP 7: Celebrity Style & Red Carpet ---
+    {
+        "name": "Google News: Celebrity Style & Red Carpet",
+        "url": "https://news.google.com/rss/search?q=(%22celebrity+style%22+OR+%22red+carpet+fashion%22+OR+%22spotted+wearing%22+OR+%22best+dressed%22)+when:5d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "celebrity",
+        "sub_category": "celebrity",
+        "tier": "core",
+        "group": "7-celebrity",
+    },
+    {
+        "name": "Google News: What Stars Wore",
+        "url": "https://news.google.com/rss/search?q=(%22wore+a%22+OR+%22red+carpet+gown%22+OR+%22Met+Gala%22+OR+%22premiere+look%22)+fashion+when:5d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "celebrity",
+        "sub_category": "celebrity",
+        "tier": "core",
+        "group": "7-celebrity",
+    },
 ]
 
 # Keep backward-compatible alias if any external script references US_RSS_FEEDS
