@@ -265,7 +265,7 @@ def _header_html(active_slug: str = "") -> str:
         f'<a href="{t["path"]}">{html.escape(t["label"])}</a>'
         for t in TOPIC_PAGES
     )
-    return f"""<div class="top-promo-bar">THE WINTER ISSUE &middot; FRONT ROW RUNWAY &middot; SHOP THE EDIT</div>
+    return f"""<div class="top-promo-bar">THE WINTER ISSUE &middot; <a href="/shopping.html" style="color:#FFFFFF;text-decoration:underline;text-underline-offset:3px;">SHOP THE EDIT</a> &middot; <a href="https://shopmy.us/shop/doanhongson1593gmailcom" target="_blank" rel="noopener noreferrer sponsored" style="color:#C4A872;font-weight:700;text-decoration:none;">SHOPMY STOREFRONT &rarr;</a></div>
 <header class="site-header">
   <div class="masthead-top">
     <div class="container masthead-top-inner">
@@ -304,6 +304,7 @@ def _header_html(active_slug: str = "") -> str:
   <div id="coda-mobile-drawer" class="header-drawer" hidden>
     <div class="container mobile-nav-list">
       {mobile_links}
+      <a href="https://shopmy.us/shop/doanhongson1593gmailcom" target="_blank" rel="noopener noreferrer sponsored">ShopMy Storefront</a>
       <a href="/about.html">About</a>
     </div>
   </div>
@@ -1008,6 +1009,10 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   <meta property="og:description" content="{html.escape(item.get('excerpt', ''))}">
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="{html.escape(abs_img)}">
+  <meta property="og:site_name" content="{html.escape(BRAND_DISPLAY)}">
+  <meta property="article:published_time" content="{html.escape(pub_iso)}">
+  <meta property="article:author" content="{author}">
+  <meta property="article:section" content="{html.escape(tmeta['label'])}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{html.escape(item['title'])}">
   <meta name="twitter:description" content="{html.escape(item.get('excerpt', ''))}">
