@@ -670,5 +670,13 @@
     "source": "pixabay",
     "slug_hash": "b34f66",
     "used_at": "2026-12-19T16:50:47Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1634294511793-300b15a73737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8aGlnaCUyMGZhc2hpb24lMjBlZGl0b3JpYWwlMjB0YWZmZXRhJTIwZHJlc3N8ZW58MXwwfHx8MTc5NzY5OTk5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "390af3ed229862ce101dc2884a33b7dc1d5f533113f104adc361440317ef67aa",
+    "dhash": "fefffbf5b7f4f6f4",
+    "source": "unsplash",
+    "slug_hash": "fba6e3",
+    "used_at": "2026-12-19T17:06:51Z"
   }
 ]
