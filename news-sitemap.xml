@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-gilded-standard-mastering-the-art-of-the-modern-sunless-bronze-43e97c.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:04:23Z</news:publication_date>
+      <news:title>The Gilded Standard: Mastering the Art of the Modern Sunless Bronze</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/royal-itinerary-the-sartorial-stakes-of-the-2027-australian-tour-210f73.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:04:04Z</news:publication_date>
+      <news:title>Royal Itinerary: The Sartorial Stakes of the 2027 Australian Tour</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-arch-of-elegance-how-elle-fanning-mastered-the-red-carpet-pedestal-45b730.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:03:47Z</news:publication_date>
+      <news:title>The Arch of Elegance: How Elle Fanning Mastered the Red Carpet Pedestal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-architecture-of-the-arc-kendall-jenner-s-layered-cut-defines-the-sea-f1eb82.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -38,6 +62,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T04:14:40Z</news:publication_date>
       <news:title>The New Era of Parisian Minimalism: Camille Rowe’s Understated Nuptials</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-denim-silhouette-defining-2027-why-black-heels-are-the-only-pairing-1de2eb.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T23:40:10Z</news:publication_date>
+      <news:title>The Denim Silhouette Defining 2027: Why Black Heels Are the Only Pairing</news:title>
     </news:news>
   </url>
   <url>
@@ -366,38 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T04:58:21Z</news:publication_date>
       <news:title>Beyond the Band: Why Gold Is the New Standard for Anniversary Milestones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/milan-men-s-fw27-a-study-in-architectural-precision-and-quiet-luxury-53ca3e.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T04:56:56Z</news:publication_date>
-      <news:title>Milan Men’s FW27: A Study in Architectural Precision and Quiet Luxury</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/chasing-the-aurora-six-icelandic-sanctuaries-for-the-modern-nomad-03512f.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T23:51:12Z</news:publication_date>
-      <news:title>Chasing the Aurora: Six Icelandic Sanctuaries for the Modern Nomad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-balance-1890a-a-study-in-textural-subversion-and-pink-snakeskin-6c4260.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T23:50:09Z</news:publication_date>
-      <news:title>The New Balance 1890A: A Study in Textural Subversion and Pink Snakeskin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-infinite-canvas-why-levi-s-remains-the-architect-of-denim-culture-04ab89.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T20:36:18Z</news:publication_date>
-      <news:title>The Infinite Canvas: Why Levi’s Remains the Architect of Denim Culture</news:title>
     </news:news>
   </url>
 </urlset>

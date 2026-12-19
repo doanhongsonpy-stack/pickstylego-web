@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-6b78a4fd",
+    "slug": "lisa-ann-walter-and-the-resurgence-of-cinematic-glamour-at-golden-eve",
+    "hash6": "0cfaed",
+    "title": "Lisa Ann Walter and the Resurgence of Cinematic Glamour at Golden Eve",
+    "category": "culture",
+    "suggested_queries": [
+      "sequined evening gown red carpet",
+      "Lisa Ann Walter and the Resurgence of Cinematic Glamour at Golden Eve"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T16:03:16Z",
+    "updated_at": "2026-12-19T16:03:16Z"
+  },
+  {
     "article_id": "rss-e39e9745",
     "slug": "the-denim-silhouette-defining-2027-why-black-heels-are-the-only-pairing",
     "hash6": "1de2eb",
@@ -9,10 +24,12 @@
       "minimalist denim black heels editorial",
       "The Denim Silhouette Defining 2027: Why Black Heels Are the Only Pairing"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T04:15:55Z",
-    "updated_at": "2026-12-19T04:15:55Z"
+    "updated_at": "2026-12-19T16:05:14Z",
+    "image_local": "/assets/images/1de2eb.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/woman-beauty-fashion-makeup-7009979/\" target=\"_blank\" rel=\"noopener noreferrer\">Mamad0vich</a> via Pixabay"
   },
   {
     "article_id": "rss-7ae72f21",
