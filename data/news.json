@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T17:30:36Z",
+  "updated_at": "2026-12-19T21:01:48Z",
   "articles": [
+    {
+      "id": "rss-60c1d6f7",
+      "title": "The December Edit: Defining the Silhouette of Winter 2026",
+      "excerpt": "As the year draws to a close, we analyze the red carpet and street style moments that defined December 2026, from high-octane glamour to subversive tailoring.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-december-edit-defining-the-silhouette-of-winter-2026-e2fa93.html",
+      "image_url": "https://pickstylego.com/assets/images/e2fa93.jpg",
+      "published_at": "2026-12-19T20:59:48Z"
+    },
+    {
+      "id": "rss-14ecb5f5",
+      "title": "The Architect of Presence: How Law Roach Redefined Red-Carpet Narrative",
+      "excerpt": "Law Roach has dismantled the traditional red-carpet paradigm, transforming celebrity styling into a high-stakes masterclass of visual storytelling.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-architect-of-presence-how-law-roach-redefined-red-carpet-narrative-105a97.html",
+      "image_url": "https://pickstylego.com/assets/images/105a97.jpg",
+      "published_at": "2026-12-19T20:59:09Z"
+    },
+    {
+      "id": "rss-70281375",
+      "title": "The Price of Principle: Zara Larsson and the New Era of Celebrity Activism",
+      "excerpt": "As Zara Larsson faces scrutiny over her absence from major fashion events, we examine the shifting intersection of personal conviction and industry influence.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-price-of-principle-zara-larsson-and-the-new-era-of-celebrity-activis-094dad.html",
+      "image_url": "https://pickstylego.com/assets/images/094dad.jpg",
+      "published_at": "2026-12-19T20:58:38Z"
+    },
     {
       "id": "rss-0f5dcc6a",
       "title": "Neon Noir: How Blade Runner 2099 Redefined Modern Cinematic Style",
@@ -40,6 +70,16 @@
       "url": "https://pickstylego.com/articles/the-2026-edit-taffeta-s-grand-return-and-the-new-narrative-of-covers-fba6e3.html",
       "image_url": "https://pickstylego.com/assets/images/fba6e3.jpg",
       "published_at": "2026-12-19T17:06:51Z"
+    },
+    {
+      "id": "rss-b22d5036",
+      "title": "The Return of the Wool Swing Coat: A Study in Cinematic Elegance",
+      "excerpt": "Often dismissed as a festive relic, the structured swing coat is reclaiming its status as the season's most sophisticated investment piece.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-return-of-the-wool-swing-coat-a-study-in-cinematic-elegance-225abc.html",
+      "image_url": "https://pickstylego.com/assets/images/225abc.jpg",
+      "published_at": "2026-12-19T17:04:12Z"
     },
     {
       "id": "evergreen-herfantasybox-body-care-2026",
@@ -560,46 +600,6 @@
       "url": "https://pickstylego.com/articles/the-kalogeras-sisters-are-redefining-the-architecture-of-curl-care-2c0c20.html",
       "image_url": "https://pickstylego.com/assets/images/2c0c20.jpg",
       "published_at": "2026-12-17T15:22:52Z"
-    },
-    {
-      "id": "rss-0013061d",
-      "title": "The Digital Atelier: Luxury Fashion’s Latest Security Crisis",
-      "excerpt": "As Italian heritage houses confront a wave of suspected ransomware attacks, the industry faces a reckoning between artisanal legacy and digital vulnerability.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-digital-atelier-luxury-fashion-s-latest-security-crisis-dbb3de.html",
-      "image_url": "https://pickstylego.com/assets/images/dbb3de.jpg",
-      "published_at": "2026-12-17T14:57:35Z"
-    },
-    {
-      "id": "rss-f081f37b",
-      "title": "The Curated Masculine: A Definitive Guide to Timeless Investment Gifting",
-      "excerpt": "Ava Sterling curates a sophisticated selection of enduring staples and modern essentials designed to satisfy the most discerning sartorial palettes this season.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-curated-masculine-a-definitive-guide-to-timeless-investment-gifting-bd1a63.html",
-      "image_url": "https://pickstylego.com/assets/images/bd1a63.jpg",
-      "published_at": "2026-12-17T14:57:02Z"
-    },
-    {
-      "id": "rss-9a3e3feb",
-      "title": "The New Continental Drift: How Trade Realignment is Reshaping Luxury Logistics",
-      "excerpt": "As Canada, Brazil, and Mexico forge deeper alliances, the fashion industry prepares for a sophisticated pivot in how high-end goods traverse the Western Hemisphere.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-new-continental-drift-how-trade-realignment-is-reshaping-luxury-logi-e2095f.html",
-      "image_url": "https://pickstylego.com/assets/images/e2095f.jpg",
-      "published_at": "2026-12-17T14:56:43Z"
-    },
-    {
-      "id": "rss-73d4622b",
-      "title": "The Architectural Anatomy of Bianca Censori: Beyond the Paparazzi Lens",
-      "excerpt": "Moving past the tabloid noise, Bianca Censori’s latest installation reveals a disciplined, structural exploration of the female form as a modern art object.",
-      "category": "style",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-architectural-anatomy-of-bianca-censori-beyond-the-paparazzi-lens-9165ab.html",
-      "image_url": "https://pickstylego.com/assets/images/9165ab.jpg",
-      "published_at": "2026-12-17T12:35:32Z"
     }
   ]
 }
