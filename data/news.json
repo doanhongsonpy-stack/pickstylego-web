@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-19T16:42:32Z",
+  "updated_at": "2026-12-19T16:53:44Z",
   "articles": [
+    {
+      "id": "rss-acd60c11",
+      "title": "The Art of the Everyday: Why the Sweater-and-Jeans Formula Endures",
+      "excerpt": "Sophia Chen examines the enduring sophistication of the French approach to knitwear and denim, proving that true luxury lies in the precision of the silhouette.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-art-of-the-everyday-why-the-sweater-and-jeans-formula-endures-b34f66.html",
+      "image_url": "https://pickstylego.com/assets/images/b34f66.jpg",
+      "published_at": "2026-12-19T16:50:47Z"
+    },
     {
       "id": "rss-1175fb7f",
       "title": "The Winter Escape: How I Rebuilt My Skin Barrier After 79 Days Without Sun",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-balance-1890a-a-study-in-textural-subversion-and-pink-snakeskin-6c4260.html",
       "image_url": "https://pickstylego.com/assets/images/6c4260.jpg",
       "published_at": "2026-12-16T23:50:09Z"
-    },
-    {
-      "id": "rss-02062e3f",
-      "title": "The Infinite Canvas: Why Levi’s Remains the Architect of Denim Culture",
-      "excerpt": "From Air Jordan to BEAMS, Levi’s has mastered the art of the collaboration. We explore the strategy behind the brand's enduring reign in the luxury space.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-infinite-canvas-why-levi-s-remains-the-architect-of-denim-culture-04ab89.html",
-      "image_url": "https://pickstylego.com/assets/images/04ab89.jpg",
-      "published_at": "2026-12-16T20:36:18Z"
     }
   ]
 }

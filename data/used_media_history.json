@@ -662,5 +662,13 @@
     "source": "pixabay",
     "slug_hash": "443b42",
     "used_at": "2026-12-19T16:40:05Z"
+  },
+  {
+    "url": "https://pixabay.com/get/gdb8b41a128bbdc43d145004d089f8aed64f532617cfca24a5c60532a24d9f89451468bcbb0495faaddaea86209754baf6d7469a203e2a029bc0685b2bd5fb137_1280.jpg",
+    "sha256": "53fd6235a56032b85d8d897810aeb0bd694d8ff4e09b5f869a1a7ee6066a2790",
+    "dhash": "e8d9f8687070f1e4",
+    "source": "pixabay",
+    "slug_hash": "b34f66",
+    "used_at": "2026-12-19T16:50:47Z"
   }
 ]

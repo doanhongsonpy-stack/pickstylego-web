@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-the-everyday-why-the-sweater-and-jeans-formula-endures-b34f66.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:50:47Z</news:publication_date>
+      <news:title>The Art of the Everyday: Why the Sweater-and-Jeans Formula Endures</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-winter-escape-how-i-rebuilt-my-skin-barrier-after-79-days-without-su-443b42.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T14:57:35Z</news:publication_date>
       <news:title>The Digital Atelier: Luxury Fashion’s Latest Security Crisis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-curated-masculine-a-definitive-guide-to-timeless-investment-gifting-bd1a63.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T14:57:02Z</news:publication_date>
-      <news:title>The Curated Masculine: A Definitive Guide to Timeless Investment Gifting</news:title>
     </news:news>
   </url>
 </urlset>
