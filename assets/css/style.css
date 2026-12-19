@@ -1196,6 +1196,81 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
   margin: 0;
 }
 
+/* Key Takeaways Summary Box (Featured Snippets) */
+.article-takeaways {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  padding: 20px 24px 18px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  background: #FAF9F6;
+}
+.article-takeaways-kicker {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8C7040;
+  margin-bottom: 4px;
+}
+.article-takeaways-heading {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.article-takeaways-list {
+  margin: 0;
+  padding-left: 1.25em;
+  font-size: 0.96rem;
+  line-height: 1.56;
+  color: var(--ink-soft);
+}
+.article-takeaways-list li {
+  margin-bottom: 6px;
+}
+
+/* In-Article Editorial & Product Figures */
+.in-article-figure {
+  margin: 2.2em 0;
+}
+.in-article-figure-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #F4F4F2;
+}
+.in-article-figure-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.in-article-figure--product .in-article-figure-media {
+  aspect-ratio: 4 / 3;
+  background: #FAF9F6;
+  border: 1px solid var(--line);
+}
+.in-article-figure--product .in-article-figure-media img {
+  object-fit: contain;
+  padding: 14px;
+}
+.in-article-figure-caption {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.in-article-figure-caption a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* SEO Internal Link Cluster Box */
 .seo-cluster-box {
   max-width: 680px;

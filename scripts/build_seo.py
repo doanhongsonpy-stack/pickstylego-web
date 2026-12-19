@@ -1064,6 +1064,125 @@ def _render_cluster_links_html(cluster_key: str, cluster_links: List[Dict[str, A
     )
 
 
+def _seo_title_tag(raw_title: str) -> str:
+    t = str(raw_title or "").strip()
+    full = f"{t} — {BRAND_DISPLAY}"
+    if len(full) <= 65:
+        return full
+    if len(t) <= 65:
+        return t
+    cut = t[:62].rsplit(" ", 1)[0].rstrip(" :,-—–|;")
+    return f"{cut}..." if cut else t[:62] + "..."
+
+
+def _render_takeaways_html(item: Dict[str, Any]) -> str:
+    raw = item.get("takeaways") or []
+    points = [str(x).strip() for x in raw if str(x).strip()][:4]
+    if not points:
+        return ""
+    lis = "".join(f"<li>{html.escape(pt)}</li>" for pt in points)
+    return (
+        '<aside class="article-takeaways" aria-label="Key Takeaways">'
+        '<div class="article-takeaways-kicker">IN THIS EDIT</div>'
+        '<h2 class="article-takeaways-heading">KEY TAKEAWAYS</h2>'
+        f'<ul class="article-takeaways-list">{lis}</ul>'
+        '</aside>'
+    )
+
+
+def _inject_in_article_figures_html(
+    item: Dict[str, Any],
+    body_html: str,
+    tmeta: Dict[str, str],
+    all_published: List[Dict[str, Any]],
+    exclude_ids: set[str] | None = None,
+) -> str:
+    if not body_html or "<figure" in body_html.lower():
+        return body_html
+    h2s = list(re.finditer(r"<h2\b[^>]*>", body_html, flags=re.IGNORECASE))
+    if len(h2s) < 2:
+        return body_html
+
+    hero_src = _resolve_image_src(item)
+    excl = set(exclude_ids or set())
+    excl.add(str(item.get("id") or ""))
+    figures: List[str] = []
+
+    # Candidate 1: Contextual ShopMy / partner product figure
+    picks = _pick_products_for_category(
+        tmeta["slug"],
+        limit=2,
+        context_text=f"{item.get('title', '')} {item.get('excerpt', '')} {body_html}",
+    )
+    if picks:
+        p = picks[0]
+        p_img = str(p.get("image") or "").strip()
+        p_title = str(p.get("title") or "").strip()
+        p_brand = str(p.get("brand") or BRAND_DISPLAY).strip()
+        p_url = str(p.get("url") or STORE_URL).strip()
+        p_id = str(p.get("id") or "inline-product").strip()
+        if p_img.startswith("https://") and p_title and p_img != hero_src:
+            alt_text = f"{p_brand} {p_title} — {item.get('title', '')}"
+            figures.append(
+                '<figure class="in-article-figure in-article-figure--product">'
+                '<div class="in-article-figure-media">'
+                f'<img src="{html.escape(p_img)}" alt="{html.escape(alt_text)}" loading="lazy" decoding="async">'
+                '</div>'
+                '<figcaption class="in-article-figure-caption">'
+                f'<strong>{html.escape(p_brand)}</strong> &mdash; {html.escape(p_title)} &middot; '
+                f'<a href="{html.escape(p_url)}" target="_blank" rel="noopener sponsored" '
+                f'data-promo-id="{html.escape(p_id)}" data-promo-title="{html.escape(p_title)}" '
+                'data-promo-placement="in_article_figure">Shop Now &rarr;</a>'
+                '</figcaption>'
+                '</figure>'
+            )
+
+    # Candidate 2: Cohesive cluster editorial photograph
+    cluster_key = _resolve_article_cluster(item)
+    cand_pool = [
+        a for a in all_published
+        if str(a.get("id") or "") not in excl
+        and _resolve_article_cluster(a) == cluster_key
+        and _resolve_image_src(a)
+        and _resolve_image_src(a) != hero_src
+    ]
+    if not cand_pool:
+        cand_pool = [
+            a for a in all_published
+            if str(a.get("id") or "") not in excl
+            and _resolve_sub_category(a) == tmeta["slug"]
+            and _resolve_image_src(a)
+            and _resolve_image_src(a) != hero_src
+        ]
+    if cand_pool:
+        cand = cand_pool[0]
+        c_img = _resolve_image_src(cand)
+        c_title = str(cand.get("title") or "").strip()
+        c_url = str(cand.get("rel_url") or "")
+        alt_text = f"{c_title} — {BRAND_DISPLAY} Editorial"
+        figures.append(
+            '<figure class="in-article-figure">'
+            f'<div class="in-article-figure-media">{_picture_img_html(c_img, alt_text, eager=False)}</div>'
+            '<figcaption class="in-article-figure-caption">'
+            f'{html.escape(c_title)} &middot; <a href="{c_url}">Read the edit &rarr;</a>'
+            '</figcaption>'
+            '</figure>'
+        )
+
+    if not figures:
+        return body_html
+
+    insertions: List[Tuple[int, str]] = []
+    insertions.append((h2s[1].start(), figures[0]))
+    if len(h2s) >= 3 and len(figures) >= 2:
+        insertions.append((h2s[2].start(), figures[1]))
+
+    out = body_html
+    for pos, fig_html in sorted(insertions, key=lambda x: x[0], reverse=True):
+        out = out[:pos] + fig_html + out[pos:]
+    return out
+
+
 def _inject_related_story_html(body_html: str, rel: Dict[str, Any] | None) -> str:
     if not body_html or not rel:
         return body_html
@@ -1110,7 +1229,13 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
     related_cards = "".join(_render_card_html(r, ratio_cls="", show_excerpt=False) for r in bottom_related)
 
     enriched_body = _inject_related_story_html(item.get("body_html", ""), in_body_rel)
+    excl_fig_ids = {in_body_rel["id"]} if in_body_rel else set()
+    enriched_body = _inject_in_article_figures_html(
+        item, enriched_body, tmeta, all_published, exclude_ids=excl_fig_ids
+    )
+    takeaways_html = _render_takeaways_html(item)
     cluster_box_html = _render_cluster_links_html(cluster_key, cluster_links)
+    seo_title = _seo_title_tag(item["title"])
 
     faqs_list = [
         f for f in (item.get("faqs") or [])
@@ -1175,7 +1300,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html.escape(item['title'])} — {html.escape(BRAND_DISPLAY)}</title>
+  <title>{html.escape(seo_title)}</title>
   <meta name="description" content="{html.escape(item.get('excerpt', ''))}">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="article">
@@ -1227,6 +1352,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       <figcaption class="article-hero-caption">{caption_html}</figcaption>
     </figure>
 
+    {takeaways_html}
     <div class="article-body">
       {enriched_body}
     </div>
