@@ -21,6 +21,7 @@ from config import (
     BRAND_NAME,
     CONTACT_EMAIL,
     GA4_MEASUREMENT_ID,
+    GTM_CONTAINER_ID,
     GOATCOUNTER_SITE,
     NEWS_JSON,
     PRODUCTS_JSON,
@@ -248,9 +249,11 @@ def _hero_preload_html(img_src: str) -> str:
 
 
 def _analytics_meta() -> str:
+    gtm = html.escape(GTM_CONTAINER_ID or "")
     ga4 = html.escape(GA4_MEASUREMENT_ID or "")
     gc = html.escape(GOATCOUNTER_SITE or "")
     return (
+        f'  <meta name="gtm-id" content="{gtm}">\n'
         f'  <meta name="ga4-id" content="{ga4}">\n'
         f'  <meta name="goatcounter-site" content="{gc}">\n'
         f'  <script defer src="{_asset_url("/assets/js/analytics.js")}"></script>'

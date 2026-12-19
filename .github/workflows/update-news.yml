@@ -52,6 +52,7 @@ jobs:
 
       - name: Build static HTML, sitemaps, RSS feed & news.json
         env:
+          GTM_CONTAINER_ID: ${{ secrets.GTM_CONTAINER_ID }}
           GA4_MEASUREMENT_ID: ${{ secrets.GA4_MEASUREMENT_ID }}
           GOATCOUNTER_SITE: ${{ secrets.GOATCOUNTER_SITE }}
           SKIMLINKS_PUBLISHER_ID: ${{ secrets.SKIMLINKS_PUBLISHER_ID }}
