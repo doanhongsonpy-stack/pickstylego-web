@@ -63,7 +63,24 @@
   }
 
   document.addEventListener("click", function (ev) {
-    const anchor = ev.target && ev.target.closest('a[data-promo-id], a[href*="shop.pickstylego.com"]');
+    const clusterLink = ev.target && ev.target.closest("a.seo-cluster-link");
+    if (clusterLink) {
+      const targetPath = clusterLink.getAttribute("href") || "";
+      const linkTitle = (clusterLink.textContent || "").trim().slice(0, 120);
+      const pagePath = window.location.pathname;
+      const clusterPayload = {
+        target_path: targetPath,
+        link_title: linkTitle,
+        page_path: pagePath
+      };
+      window.dataLayer.push(Object.assign({ event: "cluster_link_click" }, clusterPayload));
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "cluster_link_click", clusterPayload);
+      }
+      return;
+    }
+
+    const anchor = ev.target && ev.target.closest('a[data-promo-id], a[href*="shop.pickstylego.com"], a[href*="shopmy.us"]');
     if (!anchor) return;
 
     const href = anchor.getAttribute("href") || "";
@@ -98,6 +115,21 @@
         sub_category: subCategory,
         page_path: pagePath
       });
+    }
+
+    if (href.indexOf("shopmy.us") !== -1) {
+      const shopmyPayload = {
+        promo_id: promoId,
+        product_name: productName,
+        placement: placement,
+        sub_category: subCategory,
+        page_path: pagePath,
+        destination_url: href
+      };
+      window.dataLayer.push(Object.assign({ event: "shopmy_outbound_click" }, shopmyPayload));
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "shopmy_outbound_click", shopmyPayload);
+      }
     }
 
     if (typeof window.gtag === "function") {
