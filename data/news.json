@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T16:05:31Z",
+  "updated_at": "2026-12-19T16:09:51Z",
   "articles": [
+    {
+      "id": "rss-43072d61",
+      "title": "The California Departure: Analyzing the Sussexes’ West Coast Holiday Aesthetic",
+      "excerpt": "As Prince Harry and Duchess Meghan return to Montecito for the season, Claire Vance explores the intersection of royal heritage and relaxed Pacific Coast tailoring.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-california-departure-analyzing-the-sussexes-west-coast-holiday-aesth-2d803f.html",
+      "image_url": "https://pickstylego.com/assets/images/2d803f.jpg",
+      "published_at": "2026-12-19T16:07:47Z"
+    },
+    {
+      "id": "rss-db20b2a9",
+      "title": "Ink and Intimacy: Reclaiming the Radical Romance of Woolf and Sackville-West",
+      "excerpt": "As we approach 2027, the visceral correspondence between Virginia Woolf and Vita Sackville-West serves as a masterclass in emotional candor and enduring literary devotion.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/ink-and-intimacy-reclaiming-the-radical-romance-of-woolf-and-sackville-w-77b77d.html",
+      "image_url": "https://pickstylego.com/assets/images/77b77d.jpg",
+      "published_at": "2026-12-19T16:06:59Z"
+    },
+    {
+      "id": "rss-0956141a",
+      "title": "The Regal Renaissance: Nike SB Dunk Low Embraces a Dark Hazel Palette",
+      "excerpt": "Camille Diorio explores the intersection of street legacy and tonal sophistication as Nike SB unveils its most atmospheric Dark Hazel and Purple Dynasty colorway yet.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-regal-renaissance-nike-sb-dunk-low-embraces-a-dark-hazel-palette-f6a2b4.html",
+      "image_url": "https://pickstylego.com/assets/images/f6a2b4.jpg",
+      "published_at": "2026-12-19T16:06:41Z"
+    },
     {
       "id": "rss-89f5dc81",
       "title": "The Gilded Standard: Mastering the Art of the Modern Sunless Bronze",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-high-low-convergence-julianne-moore-and-the-art-of-the-bravo-lip-3b24de.html",
       "image_url": "https://pickstylego.com/assets/images/3b24de.jpg",
       "published_at": "2026-12-16T16:49:45Z"
-    },
-    {
-      "id": "rss-16a1e6ff",
-      "title": "The Scent of Sovereignty: Which Retailers Are Defining the Indie Fragrance Era?",
-      "excerpt": "As the prestige market pivots toward niche houses, the race to curate the next cult-classic scent has become the ultimate test of retail intuition and brand longevity.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-scent-of-sovereignty-which-retailers-are-defining-the-indie-fragranc-e5935c.html",
-      "image_url": "https://pickstylego.com/assets/images/e5935c.jpg",
-      "published_at": "2026-12-16T16:48:55Z"
-    },
-    {
-      "id": "rss-4b2d8938",
-      "title": "The Velvet Green Revolution: Why the New Samba is the Season’s Best Suit",
-      "excerpt": "As the lines between tailoring and street style blur, adidas reimagines its most iconic silhouette in a vintage green leather that demands a seat at the formal table.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-velvet-green-revolution-why-the-new-samba-is-the-season-s-best-suit-38ed1f.html",
-      "image_url": "https://pickstylego.com/assets/images/38ed1f.jpg",
-      "published_at": "2026-12-16T05:41:32Z"
-    },
-    {
-      "id": "rss-dfbb4ccf",
-      "title": "The Year of the Transitional Layer: Redefining the Winter Wardrobe",
-      "excerpt": "As a super El Niño ushers in an abnormally warm season, the heavy wool overcoat is taking a backseat to sophisticated, versatile tailoring and the rise of the permanent collection.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-year-of-the-transitional-layer-redefining-the-winter-wardrobe-37467a.html",
-      "image_url": "https://pickstylego.com/assets/images/37467a.jpg",
-      "published_at": "2026-12-16T05:40:07Z"
     }
   ]
 }
