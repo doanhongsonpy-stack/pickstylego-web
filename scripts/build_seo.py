@@ -484,7 +484,7 @@ def _pick_products_for_category(
         cats = [str(c).strip().lower() for c in (p.get("categories") or [])]
         kws = [str(k).strip().lower() for k in (p.get("keywords") or []) if str(k).strip()]
         kw_hits = sum(1 for kw in kws if kw in ctx) if ctx else 0
-        score = (kw_hits * 3) + (2 if sc in cats else 0)
+        score = (kw_hits * 3) + (2 if sc in cats else 0) + (2 if p.get("featured") and sc in cats else 0)
         scored.append((score, -idx, p))
 
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
@@ -541,8 +541,12 @@ def _render_shop_band_html() -> str:
     if not products:
         return ""
 
+    featured = [p for p in products if p.get("featured")][:2]
+    rest = [p for p in products if p not in featured][: max(0, 4 - len(featured))]
+    display_products = (rest + featured)[:4]
+
     cards = []
-    for idx, p in enumerate(products[:4], start=1):
+    for idx, p in enumerate(display_products, start=1):
         pid = html.escape(str(p.get("id") or f"home-shop-{idx}"))
         brand = html.escape(str(p.get("brand") or BRAND_DISPLAY))
         title = html.escape(str(p.get("title") or ""))

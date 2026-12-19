@@ -245,6 +245,17 @@ EVERGREEN_TOPICS: List[Dict[str, Any]] = [
         "topic": "Autumn Monochrome Dressing Guide: Sculptural Blazers, Boots, and Neutrals",
         "query": "autumn blazer leather boots street style editorial",
     },
+    {
+        "id": "clean-botanical-body-care-ritual",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "skincare-led-beauty",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best clean botanical body wash and body oil routine",
+        "topic": "Clean Botanical Body Care Guide: pH-Balanced Washes, Exfoliation, and Body Oils",
+        "query": "minimalist luxury botanical body oil bottle bathroom editorial",
+    },
 ]
 
 

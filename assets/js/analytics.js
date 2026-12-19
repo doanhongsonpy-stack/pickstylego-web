@@ -80,7 +80,7 @@
       return;
     }
 
-    const anchor = ev.target && ev.target.closest('a[data-promo-id], a[href*="shop.pickstylego.com"], a[href*="shopmy.us"]');
+    const anchor = ev.target && ev.target.closest('a[data-promo-id], a[href*="shop.pickstylego.com"], a[href*="shopmy.us"], a[href*="herfantasybox.com"]');
     if (!anchor) return;
 
     const href = anchor.getAttribute("href") || "";
@@ -129,6 +129,21 @@
       window.dataLayer.push(Object.assign({ event: "shopmy_outbound_click" }, shopmyPayload));
       if (typeof window.gtag === "function") {
         window.gtag("event", "shopmy_outbound_click", shopmyPayload);
+      }
+    }
+
+    if (href.indexOf("herfantasybox.com") !== -1) {
+      const hfbPayload = {
+        promo_id: promoId,
+        product_name: productName,
+        placement: placement,
+        sub_category: subCategory,
+        page_path: pagePath,
+        destination_url: href
+      };
+      window.dataLayer.push(Object.assign({ event: "herfantasybox_outbound_click" }, hfbPayload));
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "herfantasybox_outbound_click", hfbPayload);
       }
     }
 

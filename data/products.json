@@ -202,5 +202,30 @@
     "keywords": ["boots", "cracker", "holiday", "gift set", "beauty"],
     "image": "https://static.shopmy.us/uploads/img-product-1793339606516",
     "url": "https://go.shopmy.us/p-121337810"
+  },
+  {
+    "id": "psg-hfb-body-wash",
+    "featured": true,
+    "brand": "HER FANTASY BOX",
+    "title": "Clean Botanical Body Wash & Exfoliating Edit",
+    "price": "From $15.98",
+    "retailer": "Her Fantasy Box",
+    "editor_note": "Why we love it: Clean, pH-balanced botanical body cleansers formulated without harsh sulfates or fillers for soft, refreshed daily skin.",
+    "categories": ["beauty", "shopping", "style"],
+    "keywords": ["her fantasy box", "body wash", "body care", "clean beauty", "botanical", "wellness", "skincare", "hydration", "self-care", "shower"],
+    "image": "https://herfantasybox.com/cdn/shop/files/collection-body-washes.webp",
+    "url": "https://herfantasybox.com/?growi=sean1&utm_source=growi&utm_medium=affiliatedtc&utm_campaign=ambassador-program&utm_term=sean1"
+  },
+  {
+    "id": "psg-hfb-body-oil-bundle",
+    "brand": "HER FANTASY BOX",
+    "title": "Yummy Botanical Wash & Body Oil Ritual Set",
+    "price": "From $29.98",
+    "retailer": "Her Fantasy Box",
+    "editor_note": "Why we love it: Layering a gentle botanical wash with nourishing body oil turns an everyday shower into a spa-grade hydration ritual.",
+    "categories": ["beauty", "shopping"],
+    "keywords": ["her fantasy box", "body oil", "bundle", "gift set", "body care", "hydration", "clean beauty", "wellness", "skincare"],
+    "image": "https://herfantasybox.com/cdn/shop/files/yummy-wash-oil.jpg",
+    "url": "https://herfantasybox.com/?growi=sean1&utm_source=growi&utm_medium=affiliatedtc&utm_campaign=ambassador-program&utm_term=sean1"
   }
 ]
