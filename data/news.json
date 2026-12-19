@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T16:09:51Z",
+  "updated_at": "2026-12-19T16:42:32Z",
   "articles": [
+    {
+      "id": "rss-1175fb7f",
+      "title": "The Winter Escape: How I Rebuilt My Skin Barrier After 79 Days Without Sun",
+      "excerpt": "After nearly three months of avoiding natural light, I headed to the coast. Here is the precise edit of skincare essentials I relied on to protect and restore.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-winter-escape-how-i-rebuilt-my-skin-barrier-after-79-days-without-su-443b42.html",
+      "image_url": "https://pickstylego.com/assets/images/443b42.jpg",
+      "published_at": "2026-12-19T16:40:05Z"
+    },
+    {
+      "id": "rss-293eb7b1",
+      "title": "The Permanent Collection: 9 Nordstrom Staples for a Refined 2027 Wardrobe",
+      "excerpt": "Market Editor Ava Sterling curates the essential Nordstrom investment pieces that transcend seasonal trends to define a lasting, sophisticated aesthetic.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-permanent-collection-9-nordstrom-staples-for-a-refined-2027-wardrobe-804a6f.html",
+      "image_url": "https://pickstylego.com/assets/images/804a6f.jpg",
+      "published_at": "2026-12-19T16:38:39Z"
+    },
+    {
+      "id": "rss-78844919",
+      "title": "The Nordic Noir: Glayden and the Aesthetics of Helsinki’s Sonic Abyss",
+      "excerpt": "From the frost-bitten metal scenes of Finland to the neon-drenched psyche of Amsterdam, Glayden is redefining the architecture of modern despair.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-nordic-noir-glayden-and-the-aesthetics-of-helsinki-s-sonic-abyss-27d43f.html",
+      "image_url": "https://pickstylego.com/assets/images/27d43f.jpg",
+      "published_at": "2026-12-19T16:11:47Z"
+    },
     {
       "id": "rss-43072d61",
       "title": "The California Departure: Analyzing the Sussexes’ West Coast Holiday Aesthetic",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-infinite-canvas-why-levi-s-remains-the-architect-of-denim-culture-04ab89.html",
       "image_url": "https://pickstylego.com/assets/images/04ab89.jpg",
       "published_at": "2026-12-16T20:36:18Z"
-    },
-    {
-      "id": "rss-1725a24c",
-      "title": "Fleur du Sport: Where Boudoir Sensuality Meets High-Performance Athletics",
-      "excerpt": "Fleur du Mal’s second activewear iteration bridges the gap between intimate luxury and technical precision, proving that gym attire can be as sophisticated as it is functional.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/fleur-du-sport-where-boudoir-sensuality-meets-high-performance-athletics-d268c2.html",
-      "image_url": "https://pickstylego.com/assets/images/d268c2.jpg",
-      "published_at": "2026-12-16T16:57:57Z"
-    },
-    {
-      "id": "rss-1c3ba567",
-      "title": "The Quiet Curation: Where the Industry Sources High-End Aesthetics for Less",
-      "excerpt": "Ava Sterling explores the strategic market shift toward high-street staples that mirror the architectural precision and material integrity of the season’s most coveted runway labels.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-quiet-curation-where-the-industry-sources-high-end-aesthetics-for-le-97908d.html",
-      "image_url": "https://pickstylego.com/assets/images/97908d.jpg",
-      "published_at": "2026-12-16T16:50:37Z"
-    },
-    {
-      "id": "rss-65fc4334",
-      "title": "The High-Low Convergence: Julianne Moore and the Art of the Bravo Lip",
-      "excerpt": "When an Academy Award winner adopts the beauty signatures of reality television, it signals a sophisticated shift in how we perceive modern celebrity performance and polish.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-high-low-convergence-julianne-moore-and-the-art-of-the-bravo-lip-3b24de.html",
-      "image_url": "https://pickstylego.com/assets/images/3b24de.jpg",
-      "published_at": "2026-12-16T16:49:45Z"
     }
   ]
 }

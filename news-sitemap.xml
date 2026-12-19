@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-winter-escape-how-i-rebuilt-my-skin-barrier-after-79-days-without-su-443b42.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:40:05Z</news:publication_date>
+      <news:title>The Winter Escape: How I Rebuilt My Skin Barrier After 79 Days Without Sun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-permanent-collection-9-nordstrom-staples-for-a-refined-2027-wardrobe-804a6f.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:38:39Z</news:publication_date>
+      <news:title>The Permanent Collection: 9 Nordstrom Staples for a Refined 2027 Wardrobe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-nordic-noir-glayden-and-the-aesthetics-of-helsinki-s-sonic-abyss-27d43f.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:11:47Z</news:publication_date>
+      <news:title>The Nordic Noir: Glayden and the Aesthetics of Helsinki’s Sonic Abyss</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-california-departure-analyzing-the-sussexes-west-coast-holiday-aesth-2d803f.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T14:57:02Z</news:publication_date>
       <news:title>The Curated Masculine: A Definitive Guide to Timeless Investment Gifting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-continental-drift-how-trade-realignment-is-reshaping-luxury-logi-e2095f.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T14:56:43Z</news:publication_date>
-      <news:title>The New Continental Drift: How Trade Realignment is Reshaping Luxury Logistics</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architectural-anatomy-of-bianca-censori-beyond-the-paparazzi-lens-9165ab.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T12:35:32Z</news:publication_date>
-      <news:title>The Architectural Anatomy of Bianca Censori: Beyond the Paparazzi Lens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architect-of-influence-joe-bruce-joins-the-mother-london-vanguard-0c9477.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T12:34:35Z</news:publication_date>
-      <news:title>The Architect of Influence: Joe Bruce Joins the Mother London Vanguard</news:title>
     </news:news>
   </url>
 </urlset>
