@@ -33,7 +33,7 @@ SEO_BACKLOG_JSON = DATA_DIR / "seo_backlog.json"
 DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
 SUPPORTED_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-3.1-flash-lite-preview")
 
-GA4_MEASUREMENT_ID = os.environ.get("GA4_MEASUREMENT_ID", "")
+GA4_MEASUREMENT_ID = os.environ.get("GA4_MEASUREMENT_ID", "").strip() or "G-9QR25W98ZH"
 GTM_CONTAINER_ID = os.environ.get("GTM_CONTAINER_ID", "").strip() or "GTM-M7SPRPZD"
 GOATCOUNTER_SITE = os.environ.get("GOATCOUNTER_SITE", "").strip() or ""
 SKIMLINKS_PUBLISHER_ID = os.environ.get("SKIMLINKS_PUBLISHER_ID", "").strip()
