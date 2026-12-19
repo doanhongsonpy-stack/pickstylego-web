@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T17:09:18Z",
+  "updated_at": "2026-12-19T17:30:36Z",
   "articles": [
+    {
+      "id": "rss-0f5dcc6a",
+      "title": "Neon Noir: How Blade Runner 2099 Redefined Modern Cinematic Style",
+      "excerpt": "From Hunter Schafer’s press tour aesthetic to Helen Huang’s masterful costume design, Blade Runner 2099 has become the season's unexpected fashion touchstone.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/neon-noir-how-blade-runner-2099-redefined-modern-cinematic-style-a57717.html",
+      "image_url": "https://pickstylego.com/assets/images/a57717.jpg",
+      "published_at": "2026-12-19T17:29:12Z"
+    },
+    {
+      "id": "rss-62100293",
+      "title": "The Winter Edit: Nordstrom’s Definitive Guide to Seasonal Investment Pieces",
+      "excerpt": "Nordstrom fashion director Linda Cui Zhang identifies the essential boots, coats, and knitwear defining the season’s sophisticated winter wardrobe.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-winter-edit-nordstrom-s-definitive-guide-to-seasonal-investment-piec-e1989b.html",
+      "image_url": "https://pickstylego.com/assets/images/e1989b.jpg",
+      "published_at": "2026-12-19T17:28:34Z"
+    },
+    {
+      "id": "rss-cedaa4a7",
+      "title": "The Utility Renaissance: Why Baroque Brown is the New Neutral",
+      "excerpt": "Nike’s latest Air Max Plus iteration marries industrial-grade Cordura with a sophisticated tonal palette, proving that tactical design belongs in the modern wardrobe.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-utility-renaissance-why-baroque-brown-is-the-new-neutral-edd842.html",
+      "image_url": "https://pickstylego.com/assets/images/edd842.jpg",
+      "published_at": "2026-12-19T17:28:02Z"
+    },
     {
       "id": "rss-d9e38b13",
       "title": "The 2026 Edit: Taffeta’s Grand Return and the New Narrative of Covers",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-architectural-anatomy-of-bianca-censori-beyond-the-paparazzi-lens-9165ab.html",
       "image_url": "https://pickstylego.com/assets/images/9165ab.jpg",
       "published_at": "2026-12-17T12:35:32Z"
-    },
-    {
-      "id": "rss-c3840796",
-      "title": "The Architect of Influence: Joe Bruce Joins the Mother London Vanguard",
-      "excerpt": "As the creative landscape shifts toward a new era of narrative-driven design, Mother London secures a visionary to define the next chapter of visual culture.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-architect-of-influence-joe-bruce-joins-the-mother-london-vanguard-0c9477.html",
-      "image_url": "https://pickstylego.com/assets/images/0c9477.jpg",
-      "published_at": "2026-12-17T12:34:35Z"
-    },
-    {
-      "id": "rss-6812ae08",
-      "title": "The New Corporate Code: SWT Active Reimagines the Office Siren Aesthetic",
-      "excerpt": "SWT Active’s latest collection, 'Pinstripe,' bridges the gap between boardroom precision and off-duty ease with a nod to nineties nostalgia.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-new-corporate-code-swt-active-reimagines-the-office-siren-aesthetic-b9ceb2.html",
-      "image_url": "https://pickstylego.com/assets/images/b9ceb2.jpg",
-      "published_at": "2026-12-17T12:33:21Z"
-    },
-    {
-      "id": "rss-38cb120e",
-      "title": "The Humanist Shift: Why 2027 Makeup Is All About Skin, Not Masking",
-      "excerpt": "As we move toward 2027, the artistry of the face is undergoing a quiet revolution. We are trading heavy artifice for a celebration of the human form.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-humanist-shift-why-2027-makeup-is-all-about-skin-not-masking-ede942.html",
-      "image_url": "https://pickstylego.com/assets/images/ede942.jpg",
-      "published_at": "2026-12-17T04:58:52Z"
     }
   ]
 }

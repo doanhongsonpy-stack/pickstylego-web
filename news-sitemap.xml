@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/neon-noir-how-blade-runner-2099-redefined-modern-cinematic-style-a57717.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T17:29:12Z</news:publication_date>
+      <news:title>Neon Noir: How Blade Runner 2099 Redefined Modern Cinematic Style</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-winter-edit-nordstrom-s-definitive-guide-to-seasonal-investment-piec-e1989b.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T17:28:34Z</news:publication_date>
+      <news:title>The Winter Edit: Nordstrom’s Definitive Guide to Seasonal Investment Pieces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-utility-renaissance-why-baroque-brown-is-the-new-neutral-edd842.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T17:28:02Z</news:publication_date>
+      <news:title>The Utility Renaissance: Why Baroque Brown is the New Neutral</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-2026-edit-taffeta-s-grand-return-and-the-new-narrative-of-covers-fba6e3.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T16:02:34Z</news:publication_date>
       <news:title>The Sovereign Silhouette: How Kate Middleton Redefined the Royal Power Suit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-winter-edit-6-quiet-luxury-fashion-and-beauty-investments-worth-buyi-b85771.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T16:00:00Z</news:publication_date>
-      <news:title>The Winter Edit: 6 Quiet-Luxury Fashion and Beauty Investments Worth Buying Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-blunt-metamorphosis-from-runway-satire-to-the-pinnacle-of-red-carpet-f5c7f8.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T15:50:30Z</news:publication_date>
-      <news:title>The Blunt Metamorphosis: From Runway Satire to the Pinnacle of Red Carpet Power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-minimalist-uniform-why-sneakers-are-the-season-s-defining-access-af0969.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T15:44:10Z</news:publication_date>
-      <news:title>The New Minimalist Uniform: Why Sneakers Are the Season’s Defining Accessory</news:title>
     </news:news>
   </url>
 </urlset>
