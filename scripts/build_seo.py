@@ -8,7 +8,7 @@ import json
 import re
 from datetime import datetime, timezone
 from email.utils import format_datetime
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Tuple
 from urllib.parse import quote_plus
 from xml.sax.saxutils import escape as xml_escape
 
@@ -893,6 +893,169 @@ def _author_bio_html(author_name: str) -> str:
 </aside>"""
 
 
+SEO_CLUSTERS: Dict[str, Dict[str, Any]] = {
+    "bags-accessories": {
+        "label": "Handbags & Leather Accessories",
+        "keywords": [
+            "handbag", "tote", "bag", "dior", "misela", "atorie", "crossbody",
+            "michael kors", "belt", "madewell", "leather", "accessories",
+            "hardware", "samba", "sneaker", "shoes", "footwear",
+        ],
+    },
+    "skincare-led-beauty": {
+        "label": "Clinical Skincare & LED Beauty",
+        "keywords": [
+            "skincare", "serum", "peptide", "copper", "niod", "led",
+            "red light", "currentbody", "mask", "barrier", "glass-skin",
+            "hydration", "lip mask", "laneige", "body care", "sol de janeiro",
+        ],
+    },
+    "makeup-fragrance": {
+        "label": "Makeup, Fragrance & Gift Edits",
+        "keywords": [
+            "perfume", "fragrance", "parfum", "max mara", "scent", "blush",
+            "rhode", "makeup", "vieve", "lip", "glow", "complexion",
+            "gift set", "beauty", "cracker",
+        ],
+    },
+    "athleisure-loungewear": {
+        "label": "Off-Duty Athleisure & Loungewear",
+        "keywords": [
+            "vuori", "lululemon", "align", "jogger", "leggings", "athleisure",
+            "loungewear", "pajama", "flannel", "sleepwear", "off-duty",
+            "travel", "knit",
+        ],
+    },
+    "quiet-luxury-wardrobe": {
+        "label": "Quiet Luxury, Tailoring & Runway",
+        "keywords": [
+            "quiet luxury", "tailoring", "trench", "wool coat", "cashmere",
+            "blazer", "capsule", "wardrobe", "linen", "silk", "monochrome",
+            "runway", "couture", "paris", "street style", "atelier", "collection",
+        ],
+    },
+}
+
+
+def _article_search_blob(article: Dict[str, Any]) -> str:
+    return " ".join(
+        str(article.get(k, "") or "")
+        for k in ("title", "excerpt", "target_keyword", "category", "sub_category")
+    ).lower()
+
+
+def _resolve_article_cluster(article: Dict[str, Any]) -> str:
+    explicit = str(article.get("cluster", "")).strip().lower()
+    if explicit in SEO_CLUSTERS:
+        return explicit
+    blob = _article_search_blob(article)
+    best_cluster = ""
+    best_hits = 0
+    for key, meta in SEO_CLUSTERS.items():
+        hits = 0
+        for kw in meta["keywords"]:
+            if re.search(rf"\b{re.escape(kw)}\b", blob):
+                hits += 1
+        if hits > best_hits:
+            best_hits = hits
+            best_cluster = key
+    if best_cluster:
+        return best_cluster
+    sub_cat = _resolve_sub_category(article)
+    if sub_cat == "beauty":
+        return "skincare-led-beauty"
+    if sub_cat == "shopping":
+        return "bags-accessories"
+    if sub_cat == "style":
+        return "athleisure-loungewear"
+    return "quiet-luxury-wardrobe"
+
+
+def _is_flagship_guide(article: Dict[str, Any]) -> bool:
+    aid = str(article.get("id", "")).strip().lower()
+    return (
+        aid.startswith(("shopmy-", "evergreen-"))
+        or bool(article.get("is_evergreen"))
+        or bool(article.get("buying_intent"))
+        or bool(article.get("is_pillar"))
+    )
+
+
+def _pick_cluster_links(
+    item: Dict[str, Any],
+    all_published: List[Dict[str, Any]],
+    limit: int = 4,
+) -> Tuple[str, List[Dict[str, Any]]]:
+    cluster_key = _resolve_article_cluster(item)
+    item_id = item["id"]
+    item_blob = _article_search_blob(item)
+    cluster_kws = SEO_CLUSTERS[cluster_key]["keywords"]
+    item_hits = {kw for kw in cluster_kws if re.search(rf"\b{re.escape(kw)}\b", item_blob)}
+
+    same_scored: List[Tuple[int, float, Dict[str, Any]]] = []
+    fallback_flagships: List[Tuple[int, float, Dict[str, Any]]] = []
+
+    for cand in all_published:
+        if cand["id"] == item_id:
+            continue
+        cand_ts = _parse_dt(str(cand.get("published_at", ""))).timestamp()
+        cand_id_low = str(cand.get("id", "")).strip().lower()
+        is_shopmy = cand_id_low.startswith("shopmy-")
+        is_flagship = _is_flagship_guide(cand)
+
+        if _resolve_article_cluster(cand) == cluster_key:
+            score = (25 if is_shopmy else 0) + (18 if is_flagship else 0)
+            cand_blob = _article_search_blob(cand)
+            shared = sum(1 for kw in item_hits if re.search(rf"\b{re.escape(kw)}\b", cand_blob))
+            score += shared * 2
+            same_scored.append((score, cand_ts, cand))
+        elif is_flagship:
+            fscore = (25 if is_shopmy else 0) + 18
+            fallback_flagships.append((fscore, cand_ts, cand))
+
+    same_scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    chosen: List[Dict[str, Any]] = [x[2] for x in same_scored[:limit]]
+    seen_ids = {c["id"] for c in chosen}
+
+    if len(chosen) < min(3, limit):
+        fallback_flagships.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        for _, _, fc in fallback_flagships:
+            if len(chosen) >= limit:
+                break
+            if fc["id"] not in seen_ids:
+                chosen.append(fc)
+                seen_ids.add(fc["id"])
+
+    return cluster_key, chosen
+
+
+def _render_cluster_links_html(cluster_key: str, cluster_links: List[Dict[str, Any]]) -> str:
+    if not cluster_links:
+        return ""
+    cluster_label = SEO_CLUSTERS.get(cluster_key, {}).get("label", "Editorial Edit")
+    items_html = []
+    for rel in cluster_links:
+        if _is_flagship_guide(rel):
+            badge_cls = "seo-cluster-badge seo-cluster-badge--guide"
+            badge_txt = "BUYING GUIDE"
+        else:
+            badge_cls = "seo-cluster-badge"
+            badge_txt = _topic_meta_for(_resolve_sub_category(rel))["label"].upper()
+        items_html.append(
+            '<li class="seo-cluster-item">'
+            f'<span class="{badge_cls}">{html.escape(badge_txt)}</span>'
+            f'<a class="seo-cluster-link" href="{rel["rel_url"]}">{html.escape(rel["title"])}</a>'
+            '</li>'
+        )
+    return (
+        '<nav class="seo-cluster-box" aria-label="In This Guide Series">'
+        f'<div class="seo-cluster-kicker">TOPIC CLUSTER &middot; {html.escape(cluster_label.upper())}</div>'
+        '<h2 class="seo-cluster-heading">ESSENTIAL READING IN THIS EDIT</h2>'
+        f'<ul class="seo-cluster-list">{"".join(items_html)}</ul>'
+        '</nav>'
+    )
+
+
 def _inject_related_story_html(body_html: str, rel: Dict[str, Any] | None) -> str:
     if not body_html or not rel:
         return body_html
@@ -929,14 +1092,17 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
     read_mins = _reading_time_minutes(item.get("body_html", ""))
     pub_iso = item.get("published_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    cluster_key, cluster_links = _pick_cluster_links(item, all_published, limit=4)
     related = [a for a in all_published if a["id"] != item["id"] and _resolve_sub_category(a) == tmeta["slug"]]
     if len(related) < 4:
         related.extend([a for a in all_published if a["id"] != item["id"] and a not in related])
-    in_body_rel = related[0] if related else None
-    bottom_related = related[1:4] if len(related) > 3 else related[:3]
+    in_body_rel = cluster_links[0] if cluster_links else (related[0] if related else None)
+    bottom_pool = [a for a in related if not in_body_rel or a["id"] != in_body_rel["id"]]
+    bottom_related = bottom_pool[:3] if bottom_pool else related[:3]
     related_cards = "".join(_render_card_html(r, ratio_cls="", show_excerpt=False) for r in bottom_related)
 
     enriched_body = _inject_related_story_html(item.get("body_html", ""), in_body_rel)
+    cluster_box_html = _render_cluster_links_html(cluster_key, cluster_links)
 
     faqs_list = [
         f for f in (item.get("faqs") or [])
@@ -1057,6 +1223,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       {enriched_body}
     </div>
 
+    {cluster_box_html}
     {_render_in_article_shop_html(tmeta['slug'], f"{item.get('title', '')} {item.get('excerpt', '')} {item.get('body_html', '')}")}
     {faq_html}
     {_author_bio_html(raw_author)}

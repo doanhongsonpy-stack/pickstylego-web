@@ -1196,6 +1196,86 @@ img { max-width: 100%; height: auto; display: block; border-radius: 0; }
   margin: 0;
 }
 
+/* SEO Internal Link Cluster Box */
+.seo-cluster-box {
+  max-width: 680px;
+  margin: 40px auto 0;
+  padding: 24px 24px 20px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: #FAF9F6;
+}
+.seo-cluster-kicker {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8C7040;
+  margin-bottom: 6px;
+}
+.seo-cluster-heading {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 16px;
+}
+.seo-cluster-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 22px;
+}
+.seo-cluster-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.seo-cluster-badge {
+  display: inline-block;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  background: #FFFFFF;
+}
+.seo-cluster-badge--guide {
+  border-color: #C4A872;
+  color: #000000;
+  background: #F4EFE3;
+}
+.seo-cluster-link {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--ink);
+  text-decoration: none;
+}
+.seo-cluster-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .seo-cluster-box {
+    padding: 20px 16px 18px;
+  }
+  .seo-cluster-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
 /* In-Article Shop The Edit (Affiliate Product Module) */
 .article-shop-edit {
   max-width: 680px;

@@ -24,76 +24,226 @@ def _current_us_season(dt: datetime | None = None) -> str:
     return "fall"
 
 
-EVERGREEN_TOPICS: List[Dict[str, str]] = [
+EVERGREEN_TOPICS: List[Dict[str, Any]] = [
     {
-        "category": "fashion",
-        "sub_category": "fashion",
-        "season": "spring",
-        "topic": "Spring Tailoring & Trench Coat Capsule Guide: Proportion, Fabric Weight, and Styling",
-        "query": "woman wearing beige trench coat paris street style",
+        "id": "quiet-luxury-work-tote",
+        "category": "shopping",
+        "sub_category": "shopping",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best quiet luxury leather work tote bags",
+        "topic": "Best Quiet Luxury Leather Work Totes: Structure, Capacity, and Hardware Guide",
+        "query": "woman holding minimalist structured leather tote bag city",
     },
     {
+        "id": "pre-owned-lady-dior-guide",
+        "category": "shopping",
+        "sub_category": "shopping",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "pre owned designer handbag buying guide",
+        "topic": "Pre-Owned Designer Bag Buying Guide: Authentication, Quilting, and Resale Value",
+        "query": "luxury quilted leather handbag editorial close up",
+    },
+    {
+        "id": "slouchy-shoulder-vs-structured-tote",
         "category": "fashion",
         "sub_category": "fashion",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "slouchy shoulder bag vs structured tote",
+        "topic": "Slouchy Shoulder Bags vs. Structured Totes: Choosing Your Daily Carryall",
+        "query": "street style leather shoulder bag neutral coat",
+    },
+    {
+        "id": "compact-leather-crossbody-bags",
+        "category": "shopping",
+        "sub_category": "shopping",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best compact textured leather crossbody bag",
+        "topic": "Best Compact Textured Leather Crossbody Bags for Everyday City Errands",
+        "query": "minimalist small leather crossbody bag fashion editorial",
+    },
+    {
+        "id": "sculpted-metal-leather-belt-guide",
+        "category": "style",
+        "sub_category": "style",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best designer style leather belt for blazers",
+        "topic": "How to Choose a Sculpted Leather Belt for Blazers, Wool Coats, and Denim",
+        "query": "woman wearing black leather belt over blazer editorial",
+    },
+    {
+        "id": "low-profile-retro-sneakers-guide",
+        "category": "style",
+        "sub_category": "style",
+        "cluster": "bags-accessories",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "how to style retro gum sole sneakers with trousers",
+        "topic": "Low-Profile Retro Sneaker Buying & Styling Guide: Pairing Trainers With Tailoring",
+        "query": "minimalist white retro sneakers tailored trousers street style",
+    },
+    {
+        "id": "led-red-light-therapy-mask-guide",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "skincare-led-beauty",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best led red light therapy face mask at home",
+        "topic": "LED Red Light Therapy Face Masks Worth Buying: Wavelengths, Fit, and Routine",
+        "query": "glowing skin minimalist luxury beauty skincare portrait",
+    },
+    {
+        "id": "copper-peptide-serum-winter-barrier",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "skincare-led-beauty",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best copper peptide serum for skin barrier",
+        "topic": "Best Clinical Peptide & Copper Serums for Winter Skin Barrier Repair",
+        "query": "luxury dropper skincare serum bottle minimalist studio",
+    },
+    {
+        "id": "overnight-hydrating-lip-masks-guide",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "skincare-led-beauty",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best hydrating overnight lip sleeping mask",
+        "topic": "Best Overnight Hydrating Lip Masks Ranked: Texture, Gloss, and Barrier Care",
+        "query": "glossy hydrated lips minimalist beauty editorial close up",
+    },
+    {
+        "id": "luxury-winter-body-care-mist-layering",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "skincare-led-beauty",
         "season": "winter",
-        "topic": "Winter Wool Coat & Cashmere Layering Guide: How to Dress Warmly Without Bulk",
+        "buying_intent": True,
+        "target_keyword": "best luxury winter body cream and mist set",
+        "topic": "Winter Body Care & Scent Layering Guide: Rich Creams and Warm Mists That Last",
+        "query": "luxury body cream jar aesthetic marble bathroom",
+    },
+    {
+        "id": "cream-pocket-blush-guide",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "makeup-fragrance",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best cream pocket blush for natural glow",
+        "topic": "Best Cream Pocket Blushes for a Natural Flush: Undertones, Finish, and Longevity",
+        "query": "minimalist cream blush editorial makeup portrait",
+    },
+    {
+        "id": "quiet-luxury-signature-perfumes",
+        "category": "beauty",
+        "sub_category": "beauty",
+        "cluster": "makeup-fragrance",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best quiet luxury floral woody perfumes",
+        "topic": "Quiet Luxury Signature Perfumes: Woody, Floral, and Skin-Musk Buying Guide",
+        "query": "minimalist glass perfume bottle warm sunlight editorial",
+    },
+    {
+        "id": "five-minute-backstage-makeup-trio",
+        "category": "runway",
+        "sub_category": "runway",
+        "cluster": "makeup-fragrance",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best minimalist makeup starter kit set",
+        "topic": "The 5-Minute Backstage Makeup Edit: Building a Luminous Three-Piece Kit",
+        "query": "fashion model luminous natural makeup backstage editorial",
+    },
+    {
+        "id": "luxury-beauty-gift-sets-under-100",
+        "category": "shopping",
+        "sub_category": "shopping",
+        "cluster": "makeup-fragrance",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "best luxury beauty gift sets under 100",
+        "topic": "Best Luxury Beauty Gift Sets Under $100: Travel Minis and Cult Favorites",
+        "query": "aesthetic luxury beauty gift box neutral ribbon",
+    },
+    {
+        "id": "vuori-vs-lululemon-athleisure-guide",
+        "category": "style",
+        "sub_category": "style",
+        "cluster": "athleisure-loungewear",
+        "season": "all",
+        "buying_intent": True,
+        "target_keyword": "vuori vs lululemon best luxury athleisure",
+        "topic": "Luxury Athleisure Buying Guide: Performance Joggers vs. High-Rise Leggings",
+        "query": "chic neutral athleisure street style trench coat",
+    },
+    {
+        "id": "brushed-flannel-luxury-loungewear-guide",
+        "category": "shopping",
+        "sub_category": "shopping",
+        "cluster": "athleisure-loungewear",
+        "season": "winter",
+        "buying_intent": True,
+        "target_keyword": "best brushed flannel pajama set winter loungewear",
+        "topic": "Best Luxury Winter Loungewear & Flannel Pajama Sets: Fabric Weight and Fit",
+        "query": "cozy minimalist white cotton pajamas morning light",
+    },
+    {
+        "id": "winter-wool-coat-cashmere-layering",
+        "category": "fashion",
+        "sub_category": "fashion",
+        "cluster": "quiet-luxury-wardrobe",
+        "season": "winter",
+        "buying_intent": True,
+        "target_keyword": "best winter wool coat and cashmere layering guide",
+        "topic": "Winter Wool Coat & Cashmere Layering Guide: Dress Warmly Without Bulk",
         "query": "minimalist winter wool coat street style fashion",
     },
     {
+        "id": "spring-trench-coat-capsule-guide",
         "category": "fashion",
         "sub_category": "fashion",
+        "cluster": "quiet-luxury-wardrobe",
+        "season": "spring",
+        "buying_intent": True,
+        "target_keyword": "best classic beige trench coat capsule guide",
+        "topic": "Spring Tailoring & Trench Coat Buying Guide: Proportion, Weight, and Styling",
+        "query": "woman wearing beige trench coat paris street style",
+    },
+    {
+        "id": "summer-linen-breathable-silk-guide",
+        "category": "fashion",
+        "sub_category": "fashion",
+        "cluster": "quiet-luxury-wardrobe",
         "season": "summer",
-        "topic": "Summer Linen & Breathable Silk Guide: Crisp Tailoring for High-Heat City Days",
+        "buying_intent": True,
+        "target_keyword": "best summer linen tailoring and silk staples",
+        "topic": "Summer Linen & Breathable Silk Buying Guide: Crisp Tailoring for Warm Days",
         "query": "white linen suit editorial summer fashion",
     },
     {
+        "id": "autumn-monochrome-blazer-boots-guide",
         "category": "fashion",
         "sub_category": "fashion",
+        "cluster": "quiet-luxury-wardrobe",
         "season": "fall",
-        "topic": "Autumn Monochrome Dressing Guide: Sculptural Blazers, Boots, and Tonal Neutrals",
+        "buying_intent": True,
+        "target_keyword": "autumn monochrome blazer leather boots guide",
+        "topic": "Autumn Monochrome Dressing Guide: Sculptural Blazers, Boots, and Neutrals",
         "query": "autumn blazer leather boots street style editorial",
-    },
-    {
-        "category": "beauty",
-        "sub_category": "beauty",
-        "season": "all",
-        "topic": "Minimalist Skincare Barrier & Glass-Skin Prep Routine Before Runway-Style Makeup",
-        "query": "minimalist skincare serum beauty portrait studio",
-    },
-    {
-        "category": "runway",
-        "sub_category": "runway",
-        "season": "all",
-        "topic": "How to Read a Runway Collection: Silhouette, Fabrication, and Atelier Details",
-        "query": "fashion runway model haute couture dress",
-    },
-    {
-        "category": "shopping",
-        "sub_category": "shopping",
-        "season": "all",
-        "topic": "The Investment Leather Handbag Guide: Calfskin Finishes, Stitching, and Hardware",
-        "query": "luxury black leather handbag minimalist editorial",
-    },
-    {
-        "category": "style",
-        "sub_category": "style",
-        "season": "all",
-        "topic": "The 10-Piece Parisian Capsule Wardrobe: Building an Effortless Daily Uniform",
-        "query": "minimalist fashion wardrobe rack tailored blazer",
-    },
-    {
-        "category": "culture",
-        "sub_category": "culture",
-        "season": "all",
-        "topic": "Essential Fashion Museums, Archival Retrospectives, and Design Exhibitions",
-        "query": "modern art gallery fashion exhibition architecture",
-    },
-    {
-        "category": "beauty",
-        "sub_category": "beauty",
-        "season": "all",
-        "topic": "Modern Fragrance Wardrobe Guide: Woody, Floral, and Skin-Musk Layering Notes",
-        "query": "minimalist glass perfume bottle editorial lighting",
     },
 ]
 
@@ -162,12 +312,40 @@ def publish_daily_evergreen() -> bool:
     if selected_backlog_idx is not None:
         topic_meta = backlog[selected_backlog_idx]
     else:
-        seasonal_pool = [t for t in EVERGREEN_TOPICS if t.get("season") == current_season] or EVERGREEN_TOPICS
+        published_topic_ids = set()
+        for art in articles:
+            tid = str(art.get("evergreen_topic_id", "")).strip()
+            if tid:
+                published_topic_ids.add(tid)
+            aid = str(art.get("id", "")).strip()
+            m_tid = re.match(r"^evergreen-\d{4}-\d{2}-\d{2}-(.+)$", aid)
+            if m_tid:
+                published_topic_ids.add(m_tid.group(1))
+        candidates = [t for t in EVERGREEN_TOPICS if t["id"] not in published_topic_ids] or EVERGREEN_TOPICS
+        scored_candidates: List[tuple[float, Dict[str, Any]]] = []
+        for entry in candidates:
+            score = 0.0
+            entry_season = str(entry.get("season", "all")).lower()
+            if entry_season == current_season:
+                score += 5.0
+            elif entry_season == "all":
+                score += 3.0
+            if entry.get("buying_intent"):
+                score += 4.0
+            entry_sub = str(entry.get("sub_category", "")).strip().lower()
+            if entry_sub and published_sub_counts.get(entry_sub, 0) < 6:
+                score += 2.0
+            scored_candidates.append((score, entry))
+        best_topic_score = max(s for s, _ in scored_candidates)
+        top_candidates = [e for s, e in scored_candidates if s == best_topic_score]
         day_idx = datetime.now(timezone.utc).timetuple().tm_yday
-        topic_meta = seasonal_pool[day_idx % len(seasonal_pool)]
+        topic_meta = top_candidates[day_idx % len(top_candidates)]
 
     category = topic_meta["category"]
     sub_category = topic_meta.get("sub_category", "")
+    cluster = str(topic_meta.get("cluster", "")).strip()
+    buying_intent = bool(topic_meta.get("buying_intent", False))
+    evergreen_topic_id = str(topic_meta.get("id", category)).strip()
     target_keyword = topic_meta.get("target_keyword", "")
     secondary_kws = topic_meta.get("gsc_secondary_keywords") or []
     secondary_guidance = (
@@ -179,19 +357,33 @@ def publish_daily_evergreen() -> bool:
     faq_guidance = (
         f"Seed FAQ questions to answer concisely: {json.dumps([f.get('question') for f in seed_faqs], ensure_ascii=False)}"
         if seed_faqs
-        else "Include 3-4 practical U.S. reader FAQ question-and-answer pairs."
+        else "Include 4 search-friendly U.S. buyer FAQ question-and-answer pairs."
     )
+
+    if buying_intent:
+        structure_block = """- Structure body_html with clear <h2> headings covering:
+  1) What to Look For Before Buying
+  2) Key Styles & Formulation Breakdown
+  3) Who It's Best For
+  4) Editor Buying Checklist (using <ul><li><strong>...</strong> ...</li></ul>)
+- Include ONE memorable <blockquote> pull-quote.
+- Do NOT fabricate specific prices, discounts, promo codes, or external URLs (real curated product links are inserted separately)."""
+        word_target = "strictly between 850 and 1,050 words"
+    else:
+        structure_block = """- Structure body_html with 4-5 clear <h2> headings, bulleted styling/care edits (<ul><li><strong>...</strong> ...</li></ul>), and ONE memorable <blockquote> pull-quote."""
+        word_target = "strictly between 800 and 1,050 words"
 
     prompt = f"""You are Senior Style & Editorial Director at "{BRAND_NAME}" ({SITE_URL}), a luxury fashion, beauty, runway & culture magazine.
 Topic: {topic_meta['topic']}
 Section: {category}
 Target Long-Tail Keyword: {target_keyword or topic_meta['topic']}{secondary_guidance}
 
-Write an authoritative, timeless evergreen editorial guide strictly between 800 and 1,050 words.
+Write an authoritative, timeless evergreen editorial {'buying ' if buying_intent else ''}guide {word_target}.
 Requirements:
-- Poised U.S. fashion journalism voice (similar to ELLE or Harper's Bazaar)—precise fabric, tailoring, and styling guidance with zero fluff.
+- Poised U.S. luxury fashion magazine journalism voice—precise fabric, tailoring, formulation, and styling guidance with zero fluff.
+- NEVER mention competitor magazine names or unrelated websites in the text.
 - NEVER use AI clichés ("in today's fast-paced world", "delve into", "tapestry", "game-changer", "unlock the secrets", "in conclusion", "look no further", "elevate your").
-- Structure body_html with 4-5 clear <h2> headings, bulleted styling/care edits (<ul><li><strong>...</strong> ...</li></ul>), and ONE memorable <blockquote> pull-quote.
+{structure_block}
 - {faq_guidance}
 
 Return strictly JSON:
@@ -201,7 +393,7 @@ Return strictly JSON:
   "takeaways": ["Concise takeaway 1", "Concise takeaway 2", "Concise takeaway 3"],
   "body_html": "<p>...</p><h2>...</h2><blockquote>...</blockquote>...",
   "faqs": [
-    {{"question": "Specific fashion or beauty reader question?", "answer": "Direct 1-3 sentence authoritative answer."}}
+    {{"question": "Specific fashion or beauty buyer question?", "answer": "Direct 1-3 sentence authoritative answer."}}
   ],
   "image_alt": "Descriptive editorial alt text for cover photo"
 }}"""
@@ -256,6 +448,12 @@ Return strictly JSON:
     }
     if sub_category:
         article_record["sub_category"] = sub_category
+    if cluster:
+        article_record["cluster"] = cluster
+    if buying_intent:
+        article_record["buying_intent"] = True
+    if evergreen_topic_id:
+        article_record["evergreen_topic_id"] = evergreen_topic_id
     if target_keyword:
         article_record["target_keyword"] = target_keyword
     if isinstance(draft.get("takeaways"), list) and draft["takeaways"]:
