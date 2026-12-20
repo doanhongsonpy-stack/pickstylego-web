@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-the-arrival-dissecting-this-week-s-most-compelling-red-carpet-f9fb25.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T00:32:46Z</news:publication_date>
+      <news:title>The Art of the Arrival: Dissecting This Week’s Most Compelling Red Carpet Looks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-december-edit-defining-the-silhouette-of-winter-2026-e2fa93.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T16:15:00Z</news:publication_date>
       <news:title>The Designer Bag &amp; Sneaker Equation: Styling Pre-Owned Dior, Structured Totes, and Adidas Sambas Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-winter-glow-routine-clinical-peptides-led-light-therapy-and-cult-gif-d9d7dd.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T16:12:00Z</news:publication_date>
-      <news:title>The Winter Glow Routine: Clinical Peptides, LED Light Therapy, and Cult Gift Sets Editors Swear By</news:title>
     </news:news>
   </url>
 </urlset>

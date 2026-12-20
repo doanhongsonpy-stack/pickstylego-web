@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-19T21:01:48Z",
+  "updated_at": "2026-12-20T00:35:55Z",
   "articles": [
+    {
+      "id": "rss-d67441dc",
+      "title": "The Art of the Arrival: Dissecting This Week’s Most Compelling Red Carpet Looks",
+      "excerpt": "Claire Vance analyzes the week's most significant sartorial triumphs, focusing on the intersection of architectural tailoring and modern red carpet poise.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-art-of-the-arrival-dissecting-this-week-s-most-compelling-red-carpet-f9fb25.html",
+      "image_url": "https://pickstylego.com/assets/images/f9fb25.jpg",
+      "published_at": "2026-12-20T00:32:46Z"
+    },
     {
       "id": "rss-60c1d6f7",
       "title": "The December Edit: Defining the Silhouette of Winter 2026",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/the-winds-of-change-a-sartorial-retrospective-of-the-2026-royal-calendar-8bec26.html",
       "image_url": "https://pickstylego.com/assets/images/8bec26.jpg",
       "published_at": "2026-12-17T15:23:41Z"
-    },
-    {
-      "id": "rss-1613931b",
-      "title": "The Kalogeras Sisters Are Redefining the Architecture of Curl Care",
-      "excerpt": "Sunday, Demitra, and Eliana Kalogeras launch TOSSI, a brand moving away from the outdated narrative of taming texture toward a philosophy of celebration.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-kalogeras-sisters-are-redefining-the-architecture-of-curl-care-2c0c20.html",
-      "image_url": "https://pickstylego.com/assets/images/2c0c20.jpg",
-      "published_at": "2026-12-17T15:22:52Z"
     }
   ]
 }
