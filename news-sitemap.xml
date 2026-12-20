@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-paddock-runway-how-f1-drivers-redefined-sartorial-velocity-in-2026-5ae63e.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T23:09:17Z</news:publication_date>
+      <news:title>The Paddock Runway: How F1 Drivers Redefined Sartorial Velocity in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-art-of-the-festive-turn-red-carpet-glamour-embraces-holiday-opulence-d1ba88.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -289,6 +297,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://pickstylego.com/articles/the-genetic-inheritance-of-style-decoding-lily-rose-depp-s-red-carpet-re-6d1259.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:52:05Z</news:publication_date>
+      <news:title>The Genetic Inheritance of Style: Decoding Lily-Rose Depp’s Red Carpet Reign</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-spectacle-of-stature-how-the-2026-red-carpet-redefined-luxury-fashio-d04f02.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T23:25:15Z</news:publication_date>
       <news:title>The Princess of Wales and the Art of Royal Solidarity</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-london-girl-aesthetic-monica-barbaro-s-masterclass-in-winter-outerwe-7919ae.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T21:42:53Z</news:publication_date>
-      <news:title>The London Girl Aesthetic: Monica Barbaro’s Masterclass in Winter Outerwear</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-grand-ritual-marina-abramovi-s-balkan-birthday-spectacle-295ee7.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:55:21Z</news:publication_date>
-      <news:title>The Grand Ritual: Marina Abramović’s Balkan Birthday Spectacle</news:title>
     </news:news>
   </url>
 </urlset>

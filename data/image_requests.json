@@ -24,10 +24,12 @@
       "Lily-Rose Depp red carpet",
       "The Genetic Inheritance of Style: Decoding Lily-Rose Depp’s Red Carpet Reign"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T19:51:11Z",
-    "updated_at": "2026-12-20T19:51:11Z"
+    "updated_at": "2026-12-20T23:11:15Z",
+    "image_local": "/assets/images/6d1259.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@m_sajur?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Marcin Sajur</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-45ed1182",

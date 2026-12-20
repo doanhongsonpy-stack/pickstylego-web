@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T19:54:29Z",
+  "updated_at": "2026-12-20T23:11:49Z",
   "articles": [
+    {
+      "id": "rss-1149140e",
+      "title": "The Paddock Runway: How F1 Drivers Redefined Sartorial Velocity in 2026",
+      "excerpt": "As the 2026 Formula 1 season concludes, the paddock has solidified its status as a high-fashion arena. We analyze the style evolution of Lewis Hamilton and Max Verstappen.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-paddock-runway-how-f1-drivers-redefined-sartorial-velocity-in-2026-5ae63e.html",
+      "image_url": "https://pickstylego.com/assets/images/5ae63e.jpg",
+      "published_at": "2026-12-20T23:09:17Z"
+    },
     {
       "id": "rss-bf281ae1",
       "title": "The Art of the Festive Turn: Red Carpet Glamour Embraces Holiday Opulence",
@@ -362,6 +372,16 @@
       "published_at": "2026-12-18T23:17:19Z"
     },
     {
+      "id": "rss-024e383e",
+      "title": "The Genetic Inheritance of Style: Decoding Lily-Rose Depp’s Red Carpet Reign",
+      "excerpt": "With a wardrobe defined by archival Chanel and an innate sense of poise, Lily-Rose Depp has cemented her status as fashion’s most compelling modern muse.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-genetic-inheritance-of-style-decoding-lily-rose-depp-s-red-carpet-re-6d1259.html",
+      "image_url": "https://pickstylego.com/assets/images/6d1259.jpg",
+      "published_at": "2026-12-18T18:52:05Z"
+    },
+    {
       "id": "rss-9f2d2327",
       "title": "The Spectacle of Stature: How the 2026 Red Carpet Redefined Luxury Fashion",
       "excerpt": "As the red carpet evolves into the primary stage for modern couture, WWD’s Alex Badia charts a year where celebrity style dictated the global fashion agenda.",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-ornamentation-when-fine-fragrance-becomes-wearable-art-baf1f0.html",
       "image_url": "https://pickstylego.com/assets/images/baf1f0.jpg",
       "published_at": "2026-12-17T16:04:57Z"
-    },
-    {
-      "id": "rss-1903978c",
-      "title": "The Sovereign Silhouette: How Kate Middleton Redefined the Royal Power Suit",
-      "excerpt": "In 2026, the Princess of Wales transformed the royal wardrobe by centering the power suit, blending sharp contemporary tailoring with traditional poise.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-sovereign-silhouette-how-kate-middleton-redefined-the-royal-power-su-eb9870.html",
-      "image_url": "https://pickstylego.com/assets/images/eb9870.jpg",
-      "published_at": "2026-12-17T16:02:34Z"
-    },
-    {
-      "id": "shopmy-winter-edit-2026",
-      "title": "The Winter Edit: 6 Quiet-Luxury Fashion and Beauty Investments Worth Buying Now",
-      "excerpt": "From MISELA's structured leather tote to CurrentBody LED skincare and Rhode's cult blush, these six editor-vetted pieces define the season.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-winter-edit-6-quiet-luxury-fashion-and-beauty-investments-worth-buyi-b85771.html",
-      "image_url": "https://pickstylego.com/assets/images/97908d.jpg",
-      "published_at": "2026-12-17T16:00:00Z"
     }
   ]
 }
