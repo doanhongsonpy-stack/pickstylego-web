@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-winter-skin-mandate-why-high-fashion-resilience-begins-at-the-base-684053.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:09:59Z</news:publication_date>
+      <news:title>The Winter Skin Mandate: Why High-Fashion Resilience Begins at the Base</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-gilded-standard-why-face-oils-are-the-ultimate-luxury-for-mature-ski-e4c87a.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:09:29Z</news:publication_date>
+      <news:title>The Gilded Standard: Why Face Oils Are the Ultimate Luxury for Mature Skin</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-democracy-of-glamour-defining-the-rcfa-2026-narrative-055cb9.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T18:53:35Z</news:publication_date>
       <news:title>The Investment Edit: 26 J.Crew Pieces Worth Securing for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-sculptural-dance-martha-graham-and-isamu-noguchi-s-century-of-influe-942145.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T16:20:26Z</news:publication_date>
-      <news:title>The Sculptural Dance: Martha Graham and Isamu Noguchi’s Century of Influence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/souvenir-chic-juergen-teller-reimagines-couture-amidst-parisian-grit-828d44.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T16:19:39Z</news:publication_date>
-      <news:title>Souvenir Chic: Juergen Teller Reimagines Couture Amidst Parisian Grit</news:title>
     </news:news>
   </url>
 </urlset>

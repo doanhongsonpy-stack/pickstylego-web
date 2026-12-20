@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-20T07:45:10Z",
+  "updated_at": "2026-12-20T14:11:43Z",
   "articles": [
+    {
+      "id": "rss-47be47cd",
+      "title": "The Winter Skin Mandate: Why High-Fashion Resilience Begins at the Base",
+      "excerpt": "Sophia Chen explores the essential ritual of the weekly skin reset, proving that maintaining a runway-ready complexion during the winter freeze requires more than just prestige labels.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-winter-skin-mandate-why-high-fashion-resilience-begins-at-the-base-684053.html",
+      "image_url": "https://pickstylego.com/assets/images/684053.jpg",
+      "published_at": "2026-12-20T14:09:59Z"
+    },
+    {
+      "id": "rss-6dbd663c",
+      "title": "The Gilded Standard: Why Face Oils Are the Ultimate Luxury for Mature Skin",
+      "excerpt": "Nadia Kim explores the transformative power of lipid-rich elixirs to restore suppleness, smooth fine lines, and reclaim a luminous complexion.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-gilded-standard-why-face-oils-are-the-ultimate-luxury-for-mature-ski-e4c87a.html",
+      "image_url": "https://pickstylego.com/assets/images/e4c87a.jpg",
+      "published_at": "2026-12-20T14:09:29Z"
+    },
     {
       "id": "rss-6e134d8a",
       "title": "The Democracy of Glamour: Defining the RCFA 2026 Narrative",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-blunt-metamorphosis-from-runway-satire-to-the-pinnacle-of-red-carpet-f5c7f8.html",
       "image_url": "https://pickstylego.com/assets/images/f5c7f8.jpg",
       "published_at": "2026-12-17T15:50:30Z"
-    },
-    {
-      "id": "rss-78643dd7",
-      "title": "The New Minimalist Uniform: Why Sneakers Are the Season’s Defining Accessory",
-      "excerpt": "Camille Diorio explores the intersection of heritage design and modern utility, curating the seven essential sneakers currently defining the luxury-casual landscape.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-new-minimalist-uniform-why-sneakers-are-the-season-s-defining-access-af0969.html",
-      "image_url": "https://pickstylego.com/assets/images/af0969.jpg",
-      "published_at": "2026-12-17T15:44:10Z"
-    },
-    {
-      "id": "rss-fadb43cb",
-      "title": "Astrid Thieme’s Reine des Roses: A Masterpiece of Couture Permanence",
-      "excerpt": "As Astrid Thieme’s Haute Couture No. 4 enters the secondary market, we examine the enduring legacy of the 'Reine des Roses' and the shifting landscape of collectible runway history.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/astrid-thieme-s-reine-des-roses-a-masterpiece-of-couture-permanence-92a500.html",
-      "image_url": "https://pickstylego.com/assets/images/92a500.jpg",
-      "published_at": "2026-12-17T15:29:05Z"
     }
   ]
 }
