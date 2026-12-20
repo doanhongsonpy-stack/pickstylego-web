@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T14:11:43Z",
+  "updated_at": "2026-12-20T19:54:29Z",
   "articles": [
+    {
+      "id": "rss-bf281ae1",
+      "title": "The Art of the Festive Turn: Red Carpet Glamour Embraces Holiday Opulence",
+      "excerpt": "As the season shifts, the red carpet has transformed into a masterclass in texture and light, proving that holiday dressing is an exercise in high-stakes elegance.",
+      "category": "culture",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-art-of-the-festive-turn-red-carpet-glamour-embraces-holiday-opulence-d1ba88.html",
+      "image_url": "https://pickstylego.com/assets/images/d1ba88.jpg",
+      "published_at": "2026-12-20T19:52:38Z"
+    },
     {
       "id": "rss-47be47cd",
       "title": "The Winter Skin Mandate: Why High-Fashion Resilience Begins at the Base",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/the-winter-edit-6-quiet-luxury-fashion-and-beauty-investments-worth-buyi-b85771.html",
       "image_url": "https://pickstylego.com/assets/images/97908d.jpg",
       "published_at": "2026-12-17T16:00:00Z"
-    },
-    {
-      "id": "rss-8b3a9391",
-      "title": "The Blunt Metamorphosis: From Runway Satire to the Pinnacle of Red Carpet Power",
-      "excerpt": "Tracing Emily Blunt’s sartorial journey from her Golden Globe debut to the high-stakes glamour of the Disclosure Day circuit and the return of a fashion icon.",
-      "category": "culture",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-blunt-metamorphosis-from-runway-satire-to-the-pinnacle-of-red-carpet-f5c7f8.html",
-      "image_url": "https://pickstylego.com/assets/images/f5c7f8.jpg",
-      "published_at": "2026-12-17T15:50:30Z"
     }
   ]
 }

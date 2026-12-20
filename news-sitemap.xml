@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-the-festive-turn-red-carpet-glamour-embraces-holiday-opulence-d1ba88.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T19:52:38Z</news:publication_date>
+      <news:title>The Art of the Festive Turn: Red Carpet Glamour Embraces Holiday Opulence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-winter-skin-mandate-why-high-fashion-resilience-begins-at-the-base-684053.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T18:55:21Z</news:publication_date>
       <news:title>The Grand Ritual: Marina Abramović’s Balkan Birthday Spectacle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-investment-edit-26-j-crew-pieces-worth-securing-for-2027-cb0587.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:53:35Z</news:publication_date>
-      <news:title>The Investment Edit: 26 J.Crew Pieces Worth Securing for 2027</news:title>
     </news:news>
   </url>
 </urlset>
