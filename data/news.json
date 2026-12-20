@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T00:35:55Z",
+  "updated_at": "2026-12-20T07:45:10Z",
   "articles": [
+    {
+      "id": "rss-6e134d8a",
+      "title": "The Democracy of Glamour: Defining the RCFA 2026 Narrative",
+      "excerpt": "As the Red Carpet Fashion Awards 2026 open nominations to the public, we examine the shifting power dynamics between celebrity stylists and the global audience.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-democracy-of-glamour-defining-the-rcfa-2026-narrative-055cb9.html",
+      "image_url": "https://pickstylego.com/assets/images/055cb9.jpg",
+      "published_at": "2026-12-20T07:42:03Z"
+    },
     {
       "id": "rss-d67441dc",
       "title": "The Art of the Arrival: Dissecting This Week’s Most Compelling Red Carpet Looks",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/astrid-thieme-s-reine-des-roses-a-masterpiece-of-couture-permanence-92a500.html",
       "image_url": "https://pickstylego.com/assets/images/92a500.jpg",
       "published_at": "2026-12-17T15:29:05Z"
-    },
-    {
-      "id": "rss-f8ff7c93",
-      "title": "The Winds of Change: A Sartorial Retrospective of the 2026 Royal Calendar",
-      "excerpt": "From the Sussexes' return to the British Isles to the Princess of Wales’s rugged ascent, we analyze the style and substance defining the monarchy this year.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-winds-of-change-a-sartorial-retrospective-of-the-2026-royal-calendar-8bec26.html",
-      "image_url": "https://pickstylego.com/assets/images/8bec26.jpg",
-      "published_at": "2026-12-17T15:23:41Z"
     }
   ]
 }
