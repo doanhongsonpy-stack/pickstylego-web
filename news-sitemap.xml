@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-macgraw-effect-why-the-love-story-silhouette-remains-winter-s-ultima-277990.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:54:07Z</news:publication_date>
+      <news:title>The MacGraw Effect: Why the 'Love Story' Silhouette Remains Winter’s Ultimate Muse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-sartorial-shift-defining-the-best-dressed-men-of-the-year-9fc306.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:53:07Z</news:publication_date>
+      <news:title>The Sartorial Shift: Defining the Best Dressed Men of the Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/beyond-the-velvet-rope-mastering-the-art-of-unconventional-holiday-dress-f38f57.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:52:43Z</news:publication_date>
+      <news:title>Beyond the Velvet Rope: Mastering the Art of Unconventional Holiday Dressing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-paddock-paradox-max-verstappen-and-the-rise-of-high-performance-deni-57eb19.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T12:08:38Z</news:publication_date>
       <news:title>The Parisian Blueprint: Decoding the Essential Architecture of Winter Style</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-ankle-s-ascent-why-fine-hosiery-is-the-new-frontier-of-men-s-luxury-12fc3d.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T12:08:21Z</news:publication_date>
-      <news:title>The Ankle’s Ascent: Why Fine Hosiery Is the New Frontier of Men’s Luxury</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-art-of-audacity-why-gutsy-glamour-defined-this-week-s-red-carpet-9fd881.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T04:21:27Z</news:publication_date>
-      <news:title>The Art of Audacity: Why Gutsy Glamour Defined This Week’s Red Carpet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-post-boot-era-new-york-s-new-uniform-for-the-transitional-season-1120af.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T04:19:59Z</news:publication_date>
-      <news:title>The Post-Boot Era: New York’s New Uniform for the Transitional Season</news:title>
     </news:news>
   </url>
 </urlset>

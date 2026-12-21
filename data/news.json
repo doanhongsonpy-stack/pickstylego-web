@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21T14:33:05Z",
+  "updated_at": "2026-12-21T22:55:38Z",
   "articles": [
+    {
+      "id": "rss-dc17cea0",
+      "title": "The MacGraw Effect: Why the 'Love Story' Silhouette Remains Winter’s Ultimate Muse",
+      "excerpt": "Fifty-six years after redefining Ivy League style, Ali MacGraw’s knit-heavy aesthetic proves that true chicness is found in the enduring power of a singular silhouette.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-macgraw-effect-why-the-love-story-silhouette-remains-winter-s-ultima-277990.html",
+      "image_url": "https://pickstylego.com/assets/images/277990.jpg",
+      "published_at": "2026-12-21T22:54:07Z"
+    },
+    {
+      "id": "rss-c2b81cea",
+      "title": "The Sartorial Shift: Defining the Best Dressed Men of the Year",
+      "excerpt": "As the lines between traditional tailoring and avant-garde expression blur, we examine the men who redefined the red carpet and street style this year.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-sartorial-shift-defining-the-best-dressed-men-of-the-year-9fc306.html",
+      "image_url": "https://pickstylego.com/assets/images/9fc306.jpg",
+      "published_at": "2026-12-21T22:53:07Z"
+    },
+    {
+      "id": "rss-45ef3871",
+      "title": "Beyond the Velvet Rope: Mastering the Art of Unconventional Holiday Dressing",
+      "excerpt": "Claire Vance explores the shift from predictable festive tropes to avant-garde silhouettes and sharp tailoring that command attention during the winter social season.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/beyond-the-velvet-rope-mastering-the-art-of-unconventional-holiday-dress-f38f57.html",
+      "image_url": "https://pickstylego.com/assets/images/f38f57.jpg",
+      "published_at": "2026-12-21T22:52:43Z"
+    },
     {
       "id": "rss-1a7b156a",
       "title": "The Paddock Paradox: Max Verstappen and the Rise of High-Performance Denim",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-sculptural-dance-martha-graham-and-isamu-noguchi-s-century-of-influe-942145.html",
       "image_url": "https://pickstylego.com/assets/images/942145.jpg",
       "published_at": "2026-12-17T16:20:26Z"
-    },
-    {
-      "id": "rss-1f33d443",
-      "title": "Souvenir Chic: Juergen Teller Reimagines Couture Amidst Parisian Grit",
-      "excerpt": "Juergen Teller captures the sharp contrast between high-fashion artifice and the raw, unscripted pulse of the Parisian sidewalk in a new editorial series.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/souvenir-chic-juergen-teller-reimagines-couture-amidst-parisian-grit-828d44.html",
-      "image_url": "https://pickstylego.com/assets/images/828d44.jpg",
-      "published_at": "2026-12-17T16:19:39Z"
-    },
-    {
-      "id": "shopmy-bags-sneakers-2026",
-      "title": "The Designer Bag & Sneaker Equation: Styling Pre-Owned Dior, Structured Totes, and Adidas Sambas Now",
-      "excerpt": "How editors pair archival Lady Dior quilting, MISELA structured totes, Atorie slouchy shoulder bags, and low-profile Adidas Sambas.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-designer-bag-sneaker-equation-styling-pre-owned-dior-structured-tote-4f4cbf.html",
-      "image_url": "https://pickstylego.com/assets/images/9ff2a4.jpg",
-      "published_at": "2026-12-17T16:15:00Z"
-    },
-    {
-      "id": "shopmy-winter-beauty-2026",
-      "title": "The Winter Glow Routine: Clinical Peptides, LED Light Therapy, and Cult Gift Sets Editors Swear By",
-      "excerpt": "From NIOD copper peptides and CurrentBody Series 3 LED to Rhode Pocket Blush, Laneige lip minis, and Max Mara Le Parfum.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-winter-glow-routine-clinical-peptides-led-light-therapy-and-cult-gif-d9d7dd.html",
-      "image_url": "https://pickstylego.com/assets/images/287f39.jpg",
-      "published_at": "2026-12-17T16:12:00Z"
     }
   ]
 }
