@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-paddock-paradox-max-verstappen-and-the-rise-of-high-performance-deni-57eb19.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T14:30:39Z</news:publication_date>
+      <news:title>The Paddock Paradox: Max Verstappen and the Rise of High-Performance Denim</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-year-of-radical-expression-decoding-the-most-audacious-silhouettes-o-0fbcbd.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T14:30:03Z</news:publication_date>
+      <news:title>The Year of Radical Expression: Decoding the Most Audacious Silhouettes of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/heritage-and-high-fashion-the-definitive-2026-hbcu-honors-red-carpet-rev-46155c.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T14:29:38Z</news:publication_date>
+      <news:title>Heritage and High Fashion: The Definitive 2026 HBCU Honors Red Carpet Review</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-paddock-runway-how-f1-drivers-redefined-sartorial-velocity-in-2026-5ae63e.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T04:19:59Z</news:publication_date>
       <news:title>The Post-Boot Era: New York’s New Uniform for the Transitional Season</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-winter-flush-6-makeup-artist-approved-ways-to-wear-seasonal-blush-89e329.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T23:26:19Z</news:publication_date>
-      <news:title>The Winter Flush: 6 Makeup Artist-Approved Ways to Wear Seasonal Blush</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/lilli-kay-the-art-of-becoming-and-the-architecture-of-style-61fa0e.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T23:25:48Z</news:publication_date>
-      <news:title>Lilli Kay: The Art of Becoming and the Architecture of Style</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-princess-of-wales-and-the-art-of-royal-solidarity-329786.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T23:25:15Z</news:publication_date>
-      <news:title>The Princess of Wales and the Art of Royal Solidarity</news:title>
     </news:news>
   </url>
 </urlset>

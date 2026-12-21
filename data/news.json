@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21T04:29:54Z",
+  "updated_at": "2026-12-21T14:33:05Z",
   "articles": [
+    {
+      "id": "rss-1a7b156a",
+      "title": "The Paddock Paradox: Max Verstappen and the Rise of High-Performance Denim",
+      "excerpt": "As Formula 1 unveils its 2026 best-dressed elite, Claire Vance explores how Max Verstappen’s reliance on classic blue jeans signals a shift toward authentic utility.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-paddock-paradox-max-verstappen-and-the-rise-of-high-performance-deni-57eb19.html",
+      "image_url": "https://pickstylego.com/assets/images/57eb19.jpg",
+      "published_at": "2026-12-21T14:30:39Z"
+    },
+    {
+      "id": "rss-b6edfe3e",
+      "title": "The Year of Radical Expression: Decoding the Most Audacious Silhouettes of 2026",
+      "excerpt": "From architectural subversions to the resurgence of avant-garde street style, Claire Vance analyzes the pivotal moments that redefined the luxury fashion landscape this year.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-year-of-radical-expression-decoding-the-most-audacious-silhouettes-o-0fbcbd.html",
+      "image_url": "https://pickstylego.com/assets/images/0fbcbd.jpg",
+      "published_at": "2026-12-21T14:30:03Z"
+    },
+    {
+      "id": "rss-6939b5fd",
+      "title": "Heritage and High Fashion: The Definitive 2026 HBCU Honors Red Carpet Review",
+      "excerpt": "Claire Vance analyzes the architectural silhouettes and cultural reverence defining the 2026 HBCU Honors, where academic excellence met avant-garde tailoring.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/heritage-and-high-fashion-the-definitive-2026-hbcu-honors-red-carpet-rev-46155c.html",
+      "image_url": "https://pickstylego.com/assets/images/46155c.jpg",
+      "published_at": "2026-12-21T14:29:38Z"
+    },
     {
       "id": "rss-1149140e",
       "title": "The Paddock Runway: How F1 Drivers Redefined Sartorial Velocity in 2026",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-winter-glow-routine-clinical-peptides-led-light-therapy-and-cult-gif-d9d7dd.html",
       "image_url": "https://pickstylego.com/assets/images/287f39.jpg",
       "published_at": "2026-12-17T16:12:00Z"
-    },
-    {
-      "id": "shopmy-offduty-lounge-2026",
-      "title": "Elevated Off-Duty Dressing: Why Vuori Joggers, Lululemon Aligns, and Flannel Sets Define Cozy Luxury",
-      "excerpt": "How fashion insiders style performance joggers, high-rise leggings, chunky leather belts, and brushed flannel sets for travel and home.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/elevated-off-duty-dressing-why-vuori-joggers-lululemon-aligns-and-flanne-229ab1.html",
-      "image_url": "https://pickstylego.com/assets/images/d2d699.jpg",
-      "published_at": "2026-12-17T16:10:00Z"
-    },
-    {
-      "id": "rss-39cbd553",
-      "title": "The Last-Minute Luxury Edit: Securing Your Uggs Before the Holiday Deadline",
-      "excerpt": "As the festive season reaches its crescendo, we identify the essential Ugg silhouettes currently available for expedited delivery to complete your winter wardrobe.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-last-minute-luxury-edit-securing-your-uggs-before-the-holiday-deadli-9240fd.html",
-      "image_url": "https://pickstylego.com/assets/images/9240fd.jpg",
-      "published_at": "2026-12-17T16:07:26Z"
-    },
-    {
-      "id": "rss-dcf5c7e6",
-      "title": "The New Ornamentation: When Fine Fragrance Becomes Wearable Art",
-      "excerpt": "Fragrance is moving off the vanity and onto the body. Discover the rise of scent-infused jewelry that merges high-end perfumery with sculptural design.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-new-ornamentation-when-fine-fragrance-becomes-wearable-art-baf1f0.html",
-      "image_url": "https://pickstylego.com/assets/images/baf1f0.jpg",
-      "published_at": "2026-12-17T16:04:57Z"
     }
   ]
 }
