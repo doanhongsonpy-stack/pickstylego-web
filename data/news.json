@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21T22:55:38Z",
+  "updated_at": "2026-12-22T05:55:23Z",
   "articles": [
+    {
+      "id": "rss-82e6ccfe",
+      "title": "The Lexicon of 2026: How Ten Words Redefined the Beauty Landscape",
+      "excerpt": "From the shift toward radical transparency to the evolution of bio-synthetic luxury, we decode the vocabulary that shaped the year in beauty.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-lexicon-of-2026-how-ten-words-redefined-the-beauty-landscape-70a200.html",
+      "image_url": "https://pickstylego.com/assets/images/70a200.jpg",
+      "published_at": "2026-12-22T05:53:13Z"
+    },
+    {
+      "id": "rss-c95fbdf2",
+      "title": "The Architecture of Romance: Why Piccioli’s Poetics Defy the Balenciaga Machine",
+      "excerpt": "Camille Diorio explores the collision of Pierpaolo Piccioli’s ethereal couture sensibilities with the stark, subversive reality of modern-day Balenciaga.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-architecture-of-romance-why-piccioli-s-poetics-defy-the-balenciaga-m-c9169c.html",
+      "image_url": "https://pickstylego.com/assets/images/c9169c.jpg",
+      "published_at": "2026-12-22T05:52:41Z"
+    },
+    {
+      "id": "rss-8ef18c98",
+      "title": "Anya Taylor-Joy Reimagines Savile Row Seduction in Sheer Pinstripes",
+      "excerpt": "In a masterclass of subversive tailoring, Anya Taylor-Joy fuses the rigid geometry of a mobster suit with the ethereal lightness of high-fashion lingerie.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/anya-taylor-joy-reimagines-savile-row-seduction-in-sheer-pinstripes-554f6f.html",
+      "image_url": "https://pickstylego.com/assets/images/554f6f.jpg",
+      "published_at": "2026-12-22T05:50:24Z"
+    },
     {
       "id": "rss-dc17cea0",
       "title": "The MacGraw Effect: Why the 'Love Story' Silhouette Remains Winter’s Ultimate Muse",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-london-girl-aesthetic-monica-barbaro-s-masterclass-in-winter-outerwe-7919ae.html",
       "image_url": "https://pickstylego.com/assets/images/7919ae.jpg",
       "published_at": "2026-12-17T21:42:53Z"
-    },
-    {
-      "id": "rss-0ace6fd4",
-      "title": "The Grand Ritual: Marina Abramović’s Balkan Birthday Spectacle",
-      "excerpt": "Performance art’s most formidable icon marked her 80th year with a visceral, sensory-laden celebration that blurred the lines between gala and avant-garde installation.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-grand-ritual-marina-abramovi-s-balkan-birthday-spectacle-295ee7.html",
-      "image_url": "https://pickstylego.com/assets/images/295ee7.jpg",
-      "published_at": "2026-12-17T18:55:21Z"
-    },
-    {
-      "id": "rss-11ff4cad",
-      "title": "The Investment Edit: 26 J.Crew Pieces Worth Securing for 2027",
-      "excerpt": "Market Editor Ava Sterling curates the essential J.Crew sale finds that transcend seasonal trends, offering a masterclass in building a timeless wardrobe.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-investment-edit-26-j-crew-pieces-worth-securing-for-2027-cb0587.html",
-      "image_url": "https://pickstylego.com/assets/images/cb0587.jpg",
-      "published_at": "2026-12-17T18:53:35Z"
-    },
-    {
-      "id": "rss-ca30f394",
-      "title": "The Sculptural Dance: Martha Graham and Isamu Noguchi’s Century of Influence",
-      "excerpt": "A century after their artistic partnership began, the enduring synergy between Martha Graham and Isamu Noguchi continues to redefine the intersection of movement and form.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-sculptural-dance-martha-graham-and-isamu-noguchi-s-century-of-influe-942145.html",
-      "image_url": "https://pickstylego.com/assets/images/942145.jpg",
-      "published_at": "2026-12-17T16:20:26Z"
     }
   ]
 }
