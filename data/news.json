@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T05:55:23Z",
+  "updated_at": "2026-12-22T13:44:50Z",
   "articles": [
+    {
+      "id": "rss-2b7a89b1",
+      "title": "The New Verdant: Why High Fashion Is Abandoning Emerald for Acid Green",
+      "excerpt": "Move over, muted olives and safe jewel tones. The runway’s latest obsession is a polarizing, high-octane shade of green that demands attention and redefines luxury.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-new-verdant-why-high-fashion-is-abandoning-emerald-for-acid-green-3ca29a.html",
+      "image_url": "https://pickstylego.com/assets/images/3ca29a.jpg",
+      "published_at": "2026-12-22T13:42:18Z"
+    },
+    {
+      "id": "rss-b5a38cd7",
+      "title": "The 2026 Style Ledger: Eight Icons Who Defined the Year’s Visual Narrative",
+      "excerpt": "Camille Diorio curates the definitive list of the year’s most influential dressers, from Zendaya’s architectural grace to the avant-garde precision of Rosalía.",
+      "category": "style",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-2026-style-ledger-eight-icons-who-defined-the-year-s-visual-narrativ-e49b08.html",
+      "image_url": "https://pickstylego.com/assets/images/e49b08.jpg",
+      "published_at": "2026-12-22T13:41:46Z"
+    },
+    {
+      "id": "rss-d76fa29b",
+      "title": "The Hidden Cost of Craft: Reconciling Luxury with the Tannery Crisis",
+      "excerpt": "As reports surface of child labor and toxic exposure in global leather supply chains, the industry faces a reckoning over the true price of its most coveted materials.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-hidden-cost-of-craft-reconciling-luxury-with-the-tannery-crisis-808a07.html",
+      "image_url": "https://pickstylego.com/assets/images/808a07.jpg",
+      "published_at": "2026-12-22T13:39:55Z"
+    },
     {
       "id": "rss-82e6ccfe",
       "title": "The Lexicon of 2026: How Ten Words Redefined the Beauty Landscape",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-winter-flush-6-makeup-artist-approved-ways-to-wear-seasonal-blush-89e329.html",
       "image_url": "https://pickstylego.com/assets/images/89e329.jpg",
       "published_at": "2026-12-17T23:26:19Z"
-    },
-    {
-      "id": "rss-6ee425e5",
-      "title": "Lilli Kay: The Art of Becoming and the Architecture of Style",
-      "excerpt": "The 'Stick' actress reflects on the nuances of self-discovery and the quiet precision required to carve a path in the modern Hollywood landscape.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/lilli-kay-the-art-of-becoming-and-the-architecture-of-style-61fa0e.html",
-      "image_url": "https://pickstylego.com/assets/images/61fa0e.jpg",
-      "published_at": "2026-12-17T23:25:48Z"
-    },
-    {
-      "id": "rss-3e5e88ec",
-      "title": "The Princess of Wales and the Art of Royal Solidarity",
-      "excerpt": "Amidst the shifting tides of the monarchy, Catherine, Princess of Wales, is reportedly extending a quiet, sophisticated hand of support to the York sisters.",
-      "category": "runway",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-princess-of-wales-and-the-art-of-royal-solidarity-329786.html",
-      "image_url": "https://pickstylego.com/assets/images/329786.jpg",
-      "published_at": "2026-12-17T23:25:15Z"
-    },
-    {
-      "id": "rss-8ba98466",
-      "title": "The London Girl Aesthetic: Monica Barbaro’s Masterclass in Winter Outerwear",
-      "excerpt": "Monica Barbaro masters the quintessential London look, proving that the right winter coat is the only sartorial investment that truly matters this season.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-london-girl-aesthetic-monica-barbaro-s-masterclass-in-winter-outerwe-7919ae.html",
-      "image_url": "https://pickstylego.com/assets/images/7919ae.jpg",
-      "published_at": "2026-12-17T21:42:53Z"
     }
   ]
 }
