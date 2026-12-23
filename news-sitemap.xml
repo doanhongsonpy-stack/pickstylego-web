@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/beyond-the-lounge-why-the-front-row-is-trading-sweats-for-tailored-trans-d04c77.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:41:31Z</news:publication_date>
+      <news:title>Beyond the Lounge: Why the Front Row is Trading Sweats for Tailored Transit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/scent-of-synergy-taika-waititi-and-rita-ora-s-creative-evolution-at-lab-94ddc7.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:40:32Z</news:publication_date>
+      <news:title>Scent of Synergy: Taika Waititi and Rita Ora’s Creative Evolution at Lab Atelier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-influence-dissecting-the-viral-silhouettes-of-2026-7138a3.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:40:15Z</news:publication_date>
+      <news:title>The Architecture of Influence: Dissecting the Viral Silhouettes of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-french-reimagining-of-americana-a-2026-style-study-866e28.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T11:37:55Z</news:publication_date>
       <news:title>The Architecture of the Arc: Kendall Jenner’s Layered Cut Defines the Season</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-montreal-edit-a-curated-guide-to-canada-s-cultural-capital-eba756.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T11:37:23Z</news:publication_date>
-      <news:title>The Montreal Edit: A Curated Guide to Canada’s Cultural Capital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/beyond-the-beret-reimagining-emily-cooper-s-final-act-through-a-parisian-886212.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T11:37:07Z</news:publication_date>
-      <news:title>Beyond the Beret: Reimagining Emily Cooper’s Final Act Through a Parisian Lens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-intelligence-bianca-anghelina-on-the-new-executive-a-b5d16e.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T04:15:10Z</news:publication_date>
-      <news:title>The Architecture of Intelligence: Bianca Anghelina on the New Executive Aesthetic</news:title>
     </news:news>
   </url>
 </urlset>
