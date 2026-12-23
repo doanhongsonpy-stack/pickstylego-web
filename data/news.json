@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T17:06:49Z",
+  "updated_at": "2026-12-23T22:45:44Z",
   "articles": [
+    {
+      "id": "rss-15b7a72e",
+      "title": "The Reformation Edit: Investment Pieces Poised to Dominate 2027",
+      "excerpt": "Market Editor Ava Sterling curates the essential Reformation silhouettes destined to define the 2027 wardrobe, focusing on longevity and refined tailoring.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-reformation-edit-investment-pieces-poised-to-dominate-2027-3ab0eb.html",
+      "image_url": "https://pickstylego.com/assets/images/3ab0eb.jpg",
+      "published_at": "2026-12-23T22:42:24Z"
+    },
+    {
+      "id": "rss-fc247be9",
+      "title": "The Architecture of Influence: Bianca Censori and the Echo of 2019",
+      "excerpt": "Bianca Censori’s recent sartorial choices invite a sharp analysis of silhouette and legacy, drawing a direct line to Kim Kardashian’s iconic 2019 Met Gala aesthetic.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-architecture-of-influence-bianca-censori-and-the-echo-of-2019-5758f7.html",
+      "image_url": "https://pickstylego.com/assets/images/5758f7.jpg",
+      "published_at": "2026-12-23T22:39:26Z"
+    },
     {
       "id": "rss-bb6d407a",
       "title": "Bo Bragason’s Cinematic Beauty: The Zelda Aesthetic Comes to Life",
@@ -30,6 +50,26 @@
       "url": "https://pickstylego.com/articles/the-archival-alchemists-rihanna-and-a-ap-rocky-redefine-holiday-decadenc-e77ccc.html",
       "image_url": "https://pickstylego.com/assets/images/e77ccc.jpg",
       "published_at": "2026-12-23T17:04:31Z"
+    },
+    {
+      "id": "rss-7b56bfe8",
+      "title": "The Erasure of Expression: Kylie Jenner and the Bleached Brow at Met Gala 2026",
+      "excerpt": "At the 2026 Met Gala, Kylie Jenner traded traditional glamour for a stark, avant-garde aesthetic, signaling a definitive shift in high-fashion beauty standards.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-erasure-of-expression-kylie-jenner-and-the-bleached-brow-at-met-gala-a8e37a.html",
+      "image_url": "https://pickstylego.com/assets/images/a8e37a.jpg",
+      "published_at": "2026-12-23T15:39:58Z"
+    },
+    {
+      "id": "rss-e6283d63",
+      "title": "The Quiet Luxury of the Unmarked Atelier: Why Rihanna Chooses Mystery",
+      "excerpt": "In an era of digital saturation, Rihanna’s latest jewelry obsession proves that true prestige no longer requires a social media presence or a storefront.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-quiet-luxury-of-the-unmarked-atelier-why-rihanna-chooses-mystery-cd9f49.html",
+      "image_url": "https://pickstylego.com/assets/images/cd9f49.jpg",
+      "published_at": "2026-12-23T09:50:00Z"
     },
     {
       "id": "rss-a2b07423",
@@ -560,46 +600,6 @@
       "url": "https://pickstylego.com/articles/the-architecture-of-intelligence-bianca-anghelina-on-the-new-executive-a-b5d16e.html",
       "image_url": "https://pickstylego.com/assets/images/b5d16e.jpg",
       "published_at": "2026-12-19T04:15:10Z"
-    },
-    {
-      "id": "rss-5dee1c5c",
-      "title": "The New Era of Parisian Minimalism: Camille Rowe’s Understated Nuptials",
-      "excerpt": "In an era of maximalist bridal excess, model Camille Rowe and Theo Niarchos redefine luxury through the lens of quiet sophistication and French-American heritage.",
-      "category": "runway",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-new-era-of-parisian-minimalism-camille-rowe-s-understated-nuptials-31afcd.html",
-      "image_url": "https://pickstylego.com/assets/images/31afcd.jpg",
-      "published_at": "2026-12-19T04:14:40Z"
-    },
-    {
-      "id": "rss-e39e9745",
-      "title": "The Denim Silhouette Defining 2027: Why Black Heels Are the Only Pairing",
-      "excerpt": "As we pivot into the new year, the denim landscape shifts toward a singular, refined silhouette. Here is how to master the season's most essential pairing.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-denim-silhouette-defining-2027-why-black-heels-are-the-only-pairing-1de2eb.html",
-      "image_url": "https://pickstylego.com/assets/images/1de2eb.jpg",
-      "published_at": "2026-12-18T23:40:10Z"
-    },
-    {
-      "id": "rss-33a7843c",
-      "title": "The 2026 Beauty Forecast: What Readers Actually Invested In This Year",
-      "excerpt": "Forget the viral trends and fleeting social media sensations. Our analysis of 2026 purchasing data reveals a shift toward clinical efficacy and quiet, high-performance staples.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-2026-beauty-forecast-what-readers-actually-invested-in-this-year-8e26c6.html",
-      "image_url": "https://pickstylego.com/assets/images/8e26c6.jpg",
-      "published_at": "2026-12-18T23:27:26Z"
-    },
-    {
-      "id": "rss-3c3f5027",
-      "title": "The Art of the Illusion: Why We Fell for the Gucci x Supreme Hoax",
-      "excerpt": "When a digital fabrication blurred the lines between luxury and streetwear, it revealed our collective hunger for the impossible. We examine the viral hoax.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-art-of-the-illusion-why-we-fell-for-the-gucci-x-supreme-hoax-a7b2ec.html",
-      "image_url": "https://pickstylego.com/assets/images/a7b2ec.jpg",
-      "published_at": "2026-12-18T23:26:55Z"
     }
   ]
 }
