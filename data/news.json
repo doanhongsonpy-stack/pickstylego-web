@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T20:19:22Z",
+  "updated_at": "2026-12-23T02:04:30Z",
   "articles": [
+    {
+      "id": "rss-0f61e6a2",
+      "title": "The French Reimagining of Americana: A 2026 Style Study",
+      "excerpt": "In 2026, the global fashion landscape shifted as French houses reclaimed the American aesthetic, proving that the most authentic take on U.S. heritage often comes from Paris.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-french-reimagining-of-americana-a-2026-style-study-866e28.html",
+      "image_url": "https://pickstylego.com/assets/images/866e28.jpg",
+      "published_at": "2026-12-23T02:00:47Z"
+    },
+    {
+      "id": "rss-51dbd63c",
+      "title": "The New Foundation: Four Essential Shoe Styles to Anchor Your 2027 Wardrobe",
+      "excerpt": "As we look toward the horizon of 2027, the focus shifts from fleeting trends to enduring silhouettes. Ava Sterling curates the four essential footwear investments currently defining the Nordstrom edit.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-new-foundation-four-essential-shoe-styles-to-anchor-your-2027-wardro-278608.html",
+      "image_url": "https://pickstylego.com/assets/images/278608.jpg",
+      "published_at": "2026-12-23T02:00:16Z"
+    },
+    {
+      "id": "rss-d644bf7c",
+      "title": "Gilded Glamour: Analyzing the Architectural Excess of the 2022 Met Gala",
+      "excerpt": "Claire Vance dissects the sartorial spectacle of the 2022 Met Gala, where Gilded Age opulence met modern avant-garde tailoring on the museum steps.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/gilded-glamour-analyzing-the-architectural-excess-of-the-2022-met-gala-fef80b.html",
+      "image_url": "https://pickstylego.com/assets/images/fef80b.jpg",
+      "published_at": "2026-12-23T01:59:36Z"
+    },
     {
       "id": "evergreen-2026-12-22-winter-wool-coat-cashmere-layering",
       "title": "The Best Winter Wool Coat and Cashmere Layering Guide for Refined Warmth",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-minimalist-manifesto-rethinking-new-year-s-eve-through-khy-b13a6f.html",
       "image_url": "https://pickstylego.com/assets/images/b13a6f.jpg",
       "published_at": "2026-12-18T18:42:42Z"
-    },
-    {
-      "id": "rss-edd50682",
-      "title": "The Architecture of Softness: Ermanno Scervino’s Resort 2027 Evolution",
-      "excerpt": "Claire Vance explores how the Florentine master of tailoring bridges the gap between structured masculine silhouettes and the ethereal fluidity of Italian lace.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-architecture-of-softness-ermanno-scervino-s-resort-2027-evolution-2abdc4.html",
-      "image_url": "https://pickstylego.com/assets/images/2abdc4.jpg",
-      "published_at": "2026-12-18T18:37:37Z"
-    },
-    {
-      "id": "rss-c5e00d97",
-      "title": "The Art of the Carry: Curating Beauty Essentials for Reformation’s Iconic Bags",
-      "excerpt": "Nadia Kim bridges the gap between structural design and skincare science, matching the season’s most coveted Reformation silhouettes with high-performance beauty rituals.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-art-of-the-carry-curating-beauty-essentials-for-reformation-s-iconic-8747f9.html",
-      "image_url": "https://pickstylego.com/assets/images/8747f9.jpg",
-      "published_at": "2026-12-18T12:08:58Z"
-    },
-    {
-      "id": "rss-eb9566cc",
-      "title": "The Parisian Blueprint: Decoding the Essential Architecture of Winter Style",
-      "excerpt": "From the Rive Gauche to the Marais, we examine the six foundational pillars that define the effortless, high-contrast elegance of the modern French woman’s winter wardrobe.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-parisian-blueprint-decoding-the-essential-architecture-of-winter-sty-01de26.html",
-      "image_url": "https://pickstylego.com/assets/images/01de26.jpg",
-      "published_at": "2026-12-18T12:08:38Z"
     }
   ]
 }

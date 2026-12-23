@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-french-reimagining-of-americana-a-2026-style-study-866e28.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T02:00:47Z</news:publication_date>
+      <news:title>The French Reimagining of Americana: A 2026 Style Study</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-foundation-four-essential-shoe-styles-to-anchor-your-2027-wardro-278608.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T02:00:16Z</news:publication_date>
+      <news:title>The New Foundation: Four Essential Shoe Styles to Anchor Your 2027 Wardrobe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/gilded-glamour-analyzing-the-architectural-excess-of-the-2022-met-gala-fef80b.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T01:59:36Z</news:publication_date>
+      <news:title>Gilded Glamour: Analyzing the Architectural Excess of the 2022 Met Gala</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-best-winter-wool-coat-and-cashmere-layering-guide-for-refined-warmth-e59dac.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T04:15:10Z</news:publication_date>
       <news:title>The Architecture of Intelligence: Bianca Anghelina on the New Executive Aesthetic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-era-of-parisian-minimalism-camille-rowe-s-understated-nuptials-31afcd.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T04:14:40Z</news:publication_date>
-      <news:title>The New Era of Parisian Minimalism: Camille Rowe’s Understated Nuptials</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-denim-silhouette-defining-2027-why-black-heels-are-the-only-pairing-1de2eb.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T23:40:10Z</news:publication_date>
-      <news:title>The Denim Silhouette Defining 2027: Why Black Heels Are the Only Pairing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-2026-beauty-forecast-what-readers-actually-invested-in-this-year-8e26c6.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T23:27:26Z</news:publication_date>
-      <news:title>The 2026 Beauty Forecast: What Readers Actually Invested In This Year</news:title>
     </news:news>
   </url>
 </urlset>
