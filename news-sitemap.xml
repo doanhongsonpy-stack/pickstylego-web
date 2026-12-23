@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/bo-bragason-s-cinematic-beauty-the-zelda-aesthetic-comes-to-life-93e4d0.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:05:35Z</news:publication_date>
+      <news:title>Bo Bragason’s Cinematic Beauty: The Zelda Aesthetic Comes to Life</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-presence-meghan-s-definitive-style-evolution-in-2026-d72079.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:05:09Z</news:publication_date>
+      <news:title>The Architecture of Presence: Meghan’s Definitive Style Evolution in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-archival-alchemists-rihanna-and-a-ap-rocky-redefine-holiday-decadenc-e77ccc.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:04:31Z</news:publication_date>
+      <news:title>The Archival Alchemists: Rihanna and A$AP Rocky Redefine Holiday Decadence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/beyond-the-lounge-why-the-front-row-is-trading-sweats-for-tailored-trans-d04c77.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T16:04:23Z</news:publication_date>
       <news:title>The Gilded Standard: Mastering the Art of the Modern Sunless Bronze</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/royal-itinerary-the-sartorial-stakes-of-the-2027-australian-tour-210f73.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T16:04:04Z</news:publication_date>
-      <news:title>Royal Itinerary: The Sartorial Stakes of the 2027 Australian Tour</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-arch-of-elegance-how-elle-fanning-mastered-the-red-carpet-pedestal-45b730.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T16:03:47Z</news:publication_date>
-      <news:title>The Arch of Elegance: How Elle Fanning Mastered the Red Carpet Pedestal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-the-arc-kendall-jenner-s-layered-cut-defines-the-sea-f1eb82.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T11:37:55Z</news:publication_date>
-      <news:title>The Architecture of the Arc: Kendall Jenner’s Layered Cut Defines the Season</news:title>
     </news:news>
   </url>
 </urlset>
