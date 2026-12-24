@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/royal-traditions-the-enduring-elegance-of-christmas-at-sandringham-c30989.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:52:23Z</news:publication_date>
+      <news:title>Royal Traditions: The Enduring Elegance of Christmas at Sandringham</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-melancholy-of-december-finding-grace-in-the-final-runway-adbe90.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:51:53Z</news:publication_date>
+      <news:title>The Melancholy of December: Finding Grace in the Final Runway</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-canvas-complex-evaluating-2026-s-most-polarizing-art-fashion-collisi-2b9462.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T16:02:32Z</news:publication_date>
+      <news:title>The Canvas Complex: Evaluating 2026’s Most Polarizing Art-Fashion Collisions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-art-of-the-winter-scent-wardrobe-finding-the-best-luxury-winter-body-57fb2d.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T17:28:34Z</news:publication_date>
       <news:title>The Winter Edit: Nordstrom’s Definitive Guide to Seasonal Investment Pieces</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-utility-renaissance-why-baroque-brown-is-the-new-neutral-edd842.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T17:28:02Z</news:publication_date>
-      <news:title>The Utility Renaissance: Why Baroque Brown is the New Neutral</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-2026-edit-taffeta-s-grand-return-and-the-new-narrative-of-covers-fba6e3.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T17:06:51Z</news:publication_date>
-      <news:title>The 2026 Edit: Taffeta’s Grand Return and the New Narrative of Covers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-return-of-the-wool-swing-coat-a-study-in-cinematic-elegance-225abc.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T17:04:12Z</news:publication_date>
-      <news:title>The Return of the Wool Swing Coat: A Study in Cinematic Elegance</news:title>
     </news:news>
   </url>
 </urlset>
