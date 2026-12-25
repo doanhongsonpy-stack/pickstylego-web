@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-25T19:41:07Z",
+  "updated_at": "2026-12-25T23:49:40Z",
   "articles": [
+    {
+      "id": "rss-409fc34a",
+      "title": "The Architecture of the Lash: Nine Formulas That Define Precision",
+      "excerpt": "Nadia Kim curates the definitive edit of mascaras that prioritize structural integrity, offering unparalleled lift and length without the burden of clumping.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-architecture-of-the-lash-nine-formulas-that-define-precision-0fd704.html",
+      "image_url": "https://pickstylego.com/assets/images/0fd704.jpg",
+      "published_at": "2026-12-25T23:47:23Z"
+    },
+    {
+      "id": "rss-1eef9436",
+      "title": "The Plaid Revival: Why This Heritage Print Defines Winter Outerwear",
+      "excerpt": "After a recent cold-weather excursion, I’ve found that the plaid coat is the only investment piece worth prioritizing for the season ahead.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-plaid-revival-why-this-heritage-print-defines-winter-outerwear-4990df.html",
+      "image_url": "https://pickstylego.com/assets/images/4990df.jpg",
+      "published_at": "2026-12-25T23:46:16Z"
+    },
+    {
+      "id": "rss-4405ab26",
+      "title": "The Archive Paradox: Why On Bond Is Changing How We Curate Our Closets",
+      "excerpt": "Daniel “Dax” Galak of On Bond critiques the frantic race for vintage grails, proposing a more intentional approach to building a timeless, high-low wardrobe.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-archive-paradox-why-on-bond-is-changing-how-we-curate-our-closets-36cbb1.html",
+      "image_url": "https://pickstylego.com/assets/images/36cbb1.jpg",
+      "published_at": "2026-12-25T23:45:45Z"
+    },
     {
       "id": "rss-770ffc64",
       "title": "The Light of Humanity: Interpreting the Sovereign’s Stance on the Digital Age",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-price-of-principle-zara-larsson-and-the-new-era-of-celebrity-activis-094dad.html",
       "image_url": "https://pickstylego.com/assets/images/094dad.jpg",
       "published_at": "2026-12-19T20:58:38Z"
-    },
-    {
-      "id": "rss-0f5dcc6a",
-      "title": "Neon Noir: How Blade Runner 2099 Redefined Modern Cinematic Style",
-      "excerpt": "From Hunter Schafer’s press tour aesthetic to Helen Huang’s masterful costume design, Blade Runner 2099 has become the season's unexpected fashion touchstone.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/neon-noir-how-blade-runner-2099-redefined-modern-cinematic-style-a57717.html",
-      "image_url": "https://pickstylego.com/assets/images/a57717.jpg",
-      "published_at": "2026-12-19T17:29:12Z"
-    },
-    {
-      "id": "rss-62100293",
-      "title": "The Winter Edit: Nordstrom’s Definitive Guide to Seasonal Investment Pieces",
-      "excerpt": "Nordstrom fashion director Linda Cui Zhang identifies the essential boots, coats, and knitwear defining the season’s sophisticated winter wardrobe.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-winter-edit-nordstrom-s-definitive-guide-to-seasonal-investment-piec-e1989b.html",
-      "image_url": "https://pickstylego.com/assets/images/e1989b.jpg",
-      "published_at": "2026-12-19T17:28:34Z"
-    },
-    {
-      "id": "rss-cedaa4a7",
-      "title": "The Utility Renaissance: Why Baroque Brown is the New Neutral",
-      "excerpt": "Nike’s latest Air Max Plus iteration marries industrial-grade Cordura with a sophisticated tonal palette, proving that tactical design belongs in the modern wardrobe.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-utility-renaissance-why-baroque-brown-is-the-new-neutral-edd842.html",
-      "image_url": "https://pickstylego.com/assets/images/edd842.jpg",
-      "published_at": "2026-12-19T17:28:02Z"
     }
   ]
 }
