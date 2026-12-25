@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-light-of-humanity-interpreting-the-sovereign-s-stance-on-the-digital-0636a6.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T19:38:09Z</news:publication_date>
+      <news:title>The Light of Humanity: Interpreting the Sovereign’s Stance on the Digital Age</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-renaissance-of-form-black-fashion-moments-that-defined-the-2026-aest-7606f5.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T19:37:43Z</news:publication_date>
+      <news:title>The Renaissance of Form: Black Fashion Moments That Defined the 2026 Aesthetic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-alchemy-of-the-ordinary-inside-the-met-s-spring-2027-costume-institu-56e90d.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T19:52:38Z</news:publication_date>
       <news:title>The Art of the Festive Turn: Red Carpet Glamour Embraces Holiday Opulence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-winter-skin-mandate-why-high-fashion-resilience-begins-at-the-base-684053.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T14:09:59Z</news:publication_date>
-      <news:title>The Winter Skin Mandate: Why High-Fashion Resilience Begins at the Base</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-gilded-standard-why-face-oils-are-the-ultimate-luxury-for-mature-ski-e4c87a.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T14:09:29Z</news:publication_date>
-      <news:title>The Gilded Standard: Why Face Oils Are the Ultimate Luxury for Mature Skin</news:title>
     </news:news>
   </url>
 </urlset>

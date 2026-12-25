@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T13:17:32Z",
+  "updated_at": "2026-12-25T19:41:07Z",
   "articles": [
+    {
+      "id": "rss-770ffc64",
+      "title": "The Light of Humanity: Interpreting the Sovereign’s Stance on the Digital Age",
+      "excerpt": "In a season defined by rapid technological shifts, King Charles III offers a poignant reminder that the soul of craftsmanship remains an inherently human endeavor.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-light-of-humanity-interpreting-the-sovereign-s-stance-on-the-digital-0636a6.html",
+      "image_url": "https://pickstylego.com/assets/images/0636a6.jpg",
+      "published_at": "2026-12-25T19:38:09Z"
+    },
+    {
+      "id": "rss-834e45ad",
+      "title": "The Renaissance of Form: Black Fashion Moments That Defined the 2026 Aesthetic",
+      "excerpt": "Claire Vance analyzes the architectural precision and cultural gravity of the Black designers and icons who reshaped the global style landscape this year.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-renaissance-of-form-black-fashion-moments-that-defined-the-2026-aest-7606f5.html",
+      "image_url": "https://pickstylego.com/assets/images/7606f5.jpg",
+      "published_at": "2026-12-25T19:37:43Z"
+    },
     {
       "id": "rss-b0cf927b",
       "title": "The Alchemy of the Ordinary: Inside The Met’s Spring 2027 Costume Institute Show",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-utility-renaissance-why-baroque-brown-is-the-new-neutral-edd842.html",
       "image_url": "https://pickstylego.com/assets/images/edd842.jpg",
       "published_at": "2026-12-19T17:28:02Z"
-    },
-    {
-      "id": "rss-d9e38b13",
-      "title": "The 2026 Edit: Taffeta’s Grand Return and the New Narrative of Covers",
-      "excerpt": "From the structural resurgence of taffeta to House of Memoir’s pivot toward cultural storytelling, we analyze the defining shifts of the week.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-2026-edit-taffeta-s-grand-return-and-the-new-narrative-of-covers-fba6e3.html",
-      "image_url": "https://pickstylego.com/assets/images/fba6e3.jpg",
-      "published_at": "2026-12-19T17:06:51Z"
-    },
-    {
-      "id": "rss-b22d5036",
-      "title": "The Return of the Wool Swing Coat: A Study in Cinematic Elegance",
-      "excerpt": "Often dismissed as a festive relic, the structured swing coat is reclaiming its status as the season's most sophisticated investment piece.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-return-of-the-wool-swing-coat-a-study-in-cinematic-elegance-225abc.html",
-      "image_url": "https://pickstylego.com/assets/images/225abc.jpg",
-      "published_at": "2026-12-19T17:04:12Z"
     }
   ]
 }
