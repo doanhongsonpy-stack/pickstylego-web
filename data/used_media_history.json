@@ -1102,5 +1102,13 @@
     "source": "pixabay",
     "slug_hash": "2b9462",
     "used_at": "2026-12-24T19:53:22Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1573545289441-827c028f7a3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8c29waGlzdGljYXRlZCUyMGJsb25kZSUyMHNpc3RlcnMlMjBzdHJlZXQlMjBzdHlsZXxlbnwxfDB8fHwxNzk4MTU2NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "52282bc2a39892ef2522a0d4bcc019ca7df926246485d12c872598c35b0224f4",
+    "dhash": "6616161616062e6e",
+    "source": "unsplash",
+    "slug_hash": "52a726",
+    "used_at": "2026-12-24T23:57:40Z"
   }
 ]

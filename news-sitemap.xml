@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-hilton-blueprint-decoding-the-evolution-of-sisterhood-chic-52a726.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:57:40Z</news:publication_date>
+      <news:title>The Hilton Blueprint: Decoding the Evolution of Sisterhood Chic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/royal-traditions-the-enduring-elegance-of-christmas-at-sandringham-c30989.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T17:29:12Z</news:publication_date>
       <news:title>Neon Noir: How Blade Runner 2099 Redefined Modern Cinematic Style</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-winter-edit-nordstrom-s-definitive-guide-to-seasonal-investment-piec-e1989b.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T17:28:34Z</news:publication_date>
-      <news:title>The Winter Edit: Nordstrom’s Definitive Guide to Seasonal Investment Pieces</news:title>
     </news:news>
   </url>
 </urlset>

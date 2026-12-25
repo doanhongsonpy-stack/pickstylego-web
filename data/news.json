@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-24T19:54:50Z",
+  "updated_at": "2026-12-25T00:02:37Z",
   "articles": [
+    {
+      "id": "rss-d3a76e75",
+      "title": "The Hilton Blueprint: Decoding the Evolution of Sisterhood Chic",
+      "excerpt": "From the neon-soaked aesthetics of the early aughts to modern-day monochromatic mastery, Paris and Nicky Hilton redefine the art of the coordinated sister act.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-hilton-blueprint-decoding-the-evolution-of-sisterhood-chic-52a726.html",
+      "image_url": "https://pickstylego.com/assets/images/52a726.jpg",
+      "published_at": "2026-12-24T23:57:40Z"
+    },
     {
       "id": "rss-e2253992",
       "title": "Royal Traditions: The Enduring Elegance of Christmas at Sandringham",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/the-permanent-collection-9-nordstrom-staples-for-a-refined-2027-wardrobe-804a6f.html",
       "image_url": "https://pickstylego.com/assets/images/804a6f.jpg",
       "published_at": "2026-12-19T16:38:39Z"
-    },
-    {
-      "id": "rss-78844919",
-      "title": "The Nordic Noir: Glayden and the Aesthetics of Helsinki’s Sonic Abyss",
-      "excerpt": "From the frost-bitten metal scenes of Finland to the neon-drenched psyche of Amsterdam, Glayden is redefining the architecture of modern despair.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-nordic-noir-glayden-and-the-aesthetics-of-helsinki-s-sonic-abyss-27d43f.html",
-      "image_url": "https://pickstylego.com/assets/images/27d43f.jpg",
-      "published_at": "2026-12-19T16:11:47Z"
     }
   ]
 }
