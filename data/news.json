@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T00:02:37Z",
+  "updated_at": "2026-12-25T05:37:50Z",
   "articles": [
+    {
+      "id": "rss-17d4ba01",
+      "title": "The Art of Festive Grace: Princess Kate and the Return of Holiday Elegance",
+      "excerpt": "Princess Kate joins culinary icon Mary Berry for a masterclass in seasonal charm, proving that true luxury lies in the quiet, intentional craft of the holidays.",
+      "category": "runway",
+      "sub_category": "runway",
+      "url": "https://pickstylego.com/articles/the-art-of-festive-grace-princess-kate-and-the-return-of-holiday-eleganc-89255c.html",
+      "image_url": "https://pickstylego.com/assets/images/89255c.jpg",
+      "published_at": "2026-12-25T05:33:35Z"
+    },
+    {
+      "id": "rss-cffa3c64",
+      "title": "The Architecture of Echoes: Bianca Censori and the Silhouette of Influence",
+      "excerpt": "When Bianca Censori stepped out in a corset reminiscent of Kim Kardashian’s archival Met Gala aesthetic, it sparked a dialogue on the cyclical nature of muse-driven style.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-architecture-of-echoes-bianca-censori-and-the-silhouette-of-influenc-a2c100.html",
+      "image_url": "https://pickstylego.com/assets/images/a2c100.jpg",
+      "published_at": "2026-12-25T05:30:46Z"
+    },
     {
       "id": "rss-d3a76e75",
       "title": "The Hilton Blueprint: Decoding the Evolution of Sisterhood Chic",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-art-of-the-everyday-why-the-sweater-and-jeans-formula-endures-b34f66.html",
       "image_url": "https://pickstylego.com/assets/images/b34f66.jpg",
       "published_at": "2026-12-19T16:50:47Z"
-    },
-    {
-      "id": "rss-1175fb7f",
-      "title": "The Winter Escape: How I Rebuilt My Skin Barrier After 79 Days Without Sun",
-      "excerpt": "After nearly three months of avoiding natural light, I headed to the coast. Here is the precise edit of skincare essentials I relied on to protect and restore.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-winter-escape-how-i-rebuilt-my-skin-barrier-after-79-days-without-su-443b42.html",
-      "image_url": "https://pickstylego.com/assets/images/443b42.jpg",
-      "published_at": "2026-12-19T16:40:05Z"
-    },
-    {
-      "id": "rss-293eb7b1",
-      "title": "The Permanent Collection: 9 Nordstrom Staples for a Refined 2027 Wardrobe",
-      "excerpt": "Market Editor Ava Sterling curates the essential Nordstrom investment pieces that transcend seasonal trends to define a lasting, sophisticated aesthetic.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-permanent-collection-9-nordstrom-staples-for-a-refined-2027-wardrobe-804a6f.html",
-      "image_url": "https://pickstylego.com/assets/images/804a6f.jpg",
-      "published_at": "2026-12-19T16:38:39Z"
     }
   ]
 }
