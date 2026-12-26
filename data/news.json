@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T23:49:40Z",
+  "updated_at": "2026-12-26T05:02:42Z",
   "articles": [
+    {
+      "id": "rss-b92a924e",
+      "title": "The Swine of Luxury: Matières Fécales’ Subversive Holiday Tableau",
+      "excerpt": "Parisian provocateurs Matières Fécales redefine the holiday campaign, pairing the aesthetics of power-hungry elites with the raw presence of livestock.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-swine-of-luxury-mati-res-f-cales-subversive-holiday-tableau-3d3845.html",
+      "image_url": "https://pickstylego.com/assets/images/3d3845.jpg",
+      "published_at": "2026-12-26T04:59:23Z"
+    },
+    {
+      "id": "rss-2b59bf77",
+      "title": "The Front Row Renaissance: Defining the Year’s Most Iconic Celebrity Appearances",
+      "excerpt": "From Paris to Milan, the front row has reclaimed its status as the ultimate fashion stage. We analyze the 43 moments that defined the year’s cultural zeitgeist.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-front-row-renaissance-defining-the-year-s-most-iconic-celebrity-appe-58218c.html",
+      "image_url": "https://pickstylego.com/assets/images/58218c.jpg",
+      "published_at": "2026-12-26T04:57:43Z"
+    },
     {
       "id": "rss-409fc34a",
       "title": "The Architecture of the Lash: Nine Formulas That Define Precision",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-december-edit-defining-the-silhouette-of-winter-2026-e2fa93.html",
       "image_url": "https://pickstylego.com/assets/images/e2fa93.jpg",
       "published_at": "2026-12-19T20:59:48Z"
-    },
-    {
-      "id": "rss-14ecb5f5",
-      "title": "The Architect of Presence: How Law Roach Redefined Red-Carpet Narrative",
-      "excerpt": "Law Roach has dismantled the traditional red-carpet paradigm, transforming celebrity styling into a high-stakes masterclass of visual storytelling.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-architect-of-presence-how-law-roach-redefined-red-carpet-narrative-105a97.html",
-      "image_url": "https://pickstylego.com/assets/images/105a97.jpg",
-      "published_at": "2026-12-19T20:59:09Z"
-    },
-    {
-      "id": "rss-70281375",
-      "title": "The Price of Principle: Zara Larsson and the New Era of Celebrity Activism",
-      "excerpt": "As Zara Larsson faces scrutiny over her absence from major fashion events, we examine the shifting intersection of personal conviction and industry influence.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-price-of-principle-zara-larsson-and-the-new-era-of-celebrity-activis-094dad.html",
-      "image_url": "https://pickstylego.com/assets/images/094dad.jpg",
-      "published_at": "2026-12-19T20:58:38Z"
     }
   ]
 }

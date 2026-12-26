@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-swine-of-luxury-mati-res-f-cales-subversive-holiday-tableau-3d3845.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T04:59:23Z</news:publication_date>
+      <news:title>The Swine of Luxury: Matières Fécales’ Subversive Holiday Tableau</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-front-row-renaissance-defining-the-year-s-most-iconic-celebrity-appe-58218c.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T04:57:43Z</news:publication_date>
+      <news:title>The Front Row Renaissance: Defining the Year’s Most Iconic Celebrity Appearances</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-architecture-of-the-lash-nine-formulas-that-define-precision-0fd704.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T22:52:43Z</news:publication_date>
       <news:title>Beyond the Velvet Rope: Mastering the Art of Unconventional Holiday Dressing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-paddock-paradox-max-verstappen-and-the-rise-of-high-performance-deni-57eb19.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T14:30:39Z</news:publication_date>
-      <news:title>The Paddock Paradox: Max Verstappen and the Rise of High-Performance Denim</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-year-of-radical-expression-decoding-the-most-audacious-silhouettes-o-0fbcbd.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T14:30:03Z</news:publication_date>
-      <news:title>The Year of Radical Expression: Decoding the Most Audacious Silhouettes of 2026</news:title>
     </news:news>
   </url>
 </urlset>
