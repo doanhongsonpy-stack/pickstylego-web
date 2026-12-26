@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-26T18:50:12Z",
+  "updated_at": "2026-12-26T23:30:58Z",
   "articles": [
+    {
+      "id": "rss-678558f8",
+      "title": "The Geometry of Vanity: Decoding the Absurdity of Modern Looksmaxxing",
+      "excerpt": "From jawline obsession to the quantification of human features, we examine the digital era's most peculiar pursuit of aesthetic perfection.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/the-geometry-of-vanity-decoding-the-absurdity-of-modern-looksmaxxing-0e620d.html",
+      "image_url": "https://pickstylego.com/assets/images/0e620d.jpg",
+      "published_at": "2026-12-26T23:28:26Z"
+    },
+    {
+      "id": "rss-a180baf9",
+      "title": "West Coast Winter: 8 Essential Trends for the 2027 Los Angeles Season",
+      "excerpt": "As I trade Manhattan’s grey skyline for the golden light of the Pacific, my wardrobe undergoes a necessary evolution. Here are the eight trends defining my 2027 L.A. winter.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/west-coast-winter-8-essential-trends-for-the-2027-los-angeles-season-6c09b2.html",
+      "image_url": "https://pickstylego.com/assets/images/6c09b2.jpg",
+      "published_at": "2026-12-26T23:27:32Z"
+    },
     {
       "id": "rss-92411121",
       "title": "The Soft Power of Sartorial Ease: Prince William’s New Royal Narrative",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/beyond-the-velvet-rope-mastering-the-art-of-unconventional-holiday-dress-f38f57.html",
       "image_url": "https://pickstylego.com/assets/images/f38f57.jpg",
       "published_at": "2026-12-21T22:52:43Z"
-    },
-    {
-      "id": "rss-1a7b156a",
-      "title": "The Paddock Paradox: Max Verstappen and the Rise of High-Performance Denim",
-      "excerpt": "As Formula 1 unveils its 2026 best-dressed elite, Claire Vance explores how Max Verstappen’s reliance on classic blue jeans signals a shift toward authentic utility.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-paddock-paradox-max-verstappen-and-the-rise-of-high-performance-deni-57eb19.html",
-      "image_url": "https://pickstylego.com/assets/images/57eb19.jpg",
-      "published_at": "2026-12-21T14:30:39Z"
-    },
-    {
-      "id": "rss-b6edfe3e",
-      "title": "The Year of Radical Expression: Decoding the Most Audacious Silhouettes of 2026",
-      "excerpt": "From architectural subversions to the resurgence of avant-garde street style, Claire Vance analyzes the pivotal moments that redefined the luxury fashion landscape this year.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-year-of-radical-expression-decoding-the-most-audacious-silhouettes-o-0fbcbd.html",
-      "image_url": "https://pickstylego.com/assets/images/0fbcbd.jpg",
-      "published_at": "2026-12-21T14:30:03Z"
     }
   ]
 }

@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-geometry-of-vanity-decoding-the-absurdity-of-modern-looksmaxxing-0e620d.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T23:28:26Z</news:publication_date>
+      <news:title>The Geometry of Vanity: Decoding the Absurdity of Modern Looksmaxxing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/west-coast-winter-8-essential-trends-for-the-2027-los-angeles-season-6c09b2.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T23:27:32Z</news:publication_date>
+      <news:title>West Coast Winter: 8 Essential Trends for the 2027 Los Angeles Season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-soft-power-of-sartorial-ease-prince-william-s-new-royal-narrative-283ead.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T20:16:06Z</news:publication_date>
       <news:title>The Seyfried Silhouette: Why the Classic Crewneck Remains Winter’s Ultimate Anchor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architects-of-allure-how-2026-s-best-dressed-defined-a-new-era-d6b7c5.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T20:15:42Z</news:publication_date>
-      <news:title>The Architects of Allure: How 2026’s Best Dressed Defined a New Era</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-verdant-why-high-fashion-is-abandoning-emerald-for-acid-green-3ca29a.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T13:42:18Z</news:publication_date>
-      <news:title>The New Verdant: Why High Fashion Is Abandoning Emerald for Acid Green</news:title>
     </news:news>
   </url>
 </urlset>
