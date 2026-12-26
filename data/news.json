@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-26T05:02:42Z",
+  "updated_at": "2026-12-26T12:37:03Z",
   "articles": [
+    {
+      "id": "rss-c04bfc9e",
+      "title": "The Dior Edit: Why This Single Cult Essential Outshines a Thousand-Dollar Haul",
+      "excerpt": "Beauty Editor Nadia Kim sifts through a luxury archive to identify the one Dior masterpiece that transcends the vanity and defines the house’s modern aesthetic.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-dior-edit-why-this-single-cult-essential-outshines-a-thousand-dollar-fc82dc.html",
+      "image_url": "https://pickstylego.com/assets/images/fc82dc.jpg",
+      "published_at": "2026-12-26T12:35:57Z"
+    },
+    {
+      "id": "rss-e7ddc3ea",
+      "title": "The Enigma of the Met: Deciphering the Masked Muse of the 2026 Gala",
+      "excerpt": "As the 2026 Quiz of the Year revisits the season's most elusive red carpet moments, Claire Vance analyzes the sartorial mastery behind the gala's great mystery.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-enigma-of-the-met-deciphering-the-masked-muse-of-the-2026-gala-2c61a6.html",
+      "image_url": "https://pickstylego.com/assets/images/2c61a6.jpg",
+      "published_at": "2026-12-26T12:35:41Z"
+    },
+    {
+      "id": "rss-f63da904",
+      "title": "Silver Sophistication: Decoding the Sartorial Grandeur of Chicago’s Senior Scene",
+      "excerpt": "Claire Vance explores the impeccable tailoring and vibrant street style of Chicago’s best-dressed seniors during a high-energy holiday celebration.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/silver-sophistication-decoding-the-sartorial-grandeur-of-chicago-s-senio-95e3be.html",
+      "image_url": "https://pickstylego.com/assets/images/95e3be.jpg",
+      "published_at": "2026-12-26T12:35:23Z"
+    },
     {
       "id": "rss-b92a924e",
       "title": "The Swine of Luxury: Matières Fécales’ Subversive Holiday Tableau",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-gilded-standard-why-face-oils-are-the-ultimate-luxury-for-mature-ski-e4c87a.html",
       "image_url": "https://pickstylego.com/assets/images/e4c87a.jpg",
       "published_at": "2026-12-20T14:09:29Z"
-    },
-    {
-      "id": "rss-6e134d8a",
-      "title": "The Democracy of Glamour: Defining the RCFA 2026 Narrative",
-      "excerpt": "As the Red Carpet Fashion Awards 2026 open nominations to the public, we examine the shifting power dynamics between celebrity stylists and the global audience.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-democracy-of-glamour-defining-the-rcfa-2026-narrative-055cb9.html",
-      "image_url": "https://pickstylego.com/assets/images/055cb9.jpg",
-      "published_at": "2026-12-20T07:42:03Z"
-    },
-    {
-      "id": "rss-d67441dc",
-      "title": "The Art of the Arrival: Dissecting This Week’s Most Compelling Red Carpet Looks",
-      "excerpt": "Claire Vance analyzes the week's most significant sartorial triumphs, focusing on the intersection of architectural tailoring and modern red carpet poise.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-art-of-the-arrival-dissecting-this-week-s-most-compelling-red-carpet-f9fb25.html",
-      "image_url": "https://pickstylego.com/assets/images/f9fb25.jpg",
-      "published_at": "2026-12-20T00:32:46Z"
-    },
-    {
-      "id": "rss-60c1d6f7",
-      "title": "The December Edit: Defining the Silhouette of Winter 2026",
-      "excerpt": "As the year draws to a close, we analyze the red carpet and street style moments that defined December 2026, from high-octane glamour to subversive tailoring.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-december-edit-defining-the-silhouette-of-winter-2026-e2fa93.html",
-      "image_url": "https://pickstylego.com/assets/images/e2fa93.jpg",
-      "published_at": "2026-12-19T20:59:48Z"
     }
   ]
 }
