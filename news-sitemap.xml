@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-refinement-eliminating-domestic-visual-clutter-5af672.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:36:55Z</news:publication_date>
+      <news:title>The Art of Refinement: Eliminating Domestic Visual Clutter</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-twin-cities-new-aesthetic-where-architecture-meets-haute-hospitality-ef398a.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:36:25Z</news:publication_date>
+      <news:title>The Twin Cities’ New Aesthetic: Where Architecture Meets Haute Hospitality</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-royal-standard-why-harriet-sperling-is-redefining-modern-eleganc-297884.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:33:00Z</news:publication_date>
+      <news:title>The New Royal Standard: Why Harriet Sperling Is Redefining Modern Elegance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/holiday-opulence-how-the-a-list-redefined-seasonal-sartorial-elegance-895b48.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -22,6 +46,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T18:45:19Z</news:publication_date>
       <news:title>The Quiet Ascendance: Is Harriet Sperling Redefining Royal Style?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-global-ascent-how-indian-icons-redefined-the-2026-red-carpet-narrati-713972.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T13:01:32Z</news:publication_date>
+      <news:title>The Global Ascent: How Indian Icons Redefined the 2026 Red Carpet Narrative</news:title>
     </news:news>
   </url>
   <url>
@@ -366,38 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T17:05:35Z</news:publication_date>
       <news:title>Bo Bragason’s Cinematic Beauty: The Zelda Aesthetic Comes to Life</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-presence-meghan-s-definitive-style-evolution-in-2026-d72079.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:05:09Z</news:publication_date>
-      <news:title>The Architecture of Presence: Meghan’s Definitive Style Evolution in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-archival-alchemists-rihanna-and-a-ap-rocky-redefine-holiday-decadenc-e77ccc.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:04:31Z</news:publication_date>
-      <news:title>The Archival Alchemists: Rihanna and A$AP Rocky Redefine Holiday Decadence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-erasure-of-expression-kylie-jenner-and-the-bleached-brow-at-met-gala-a8e37a.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T15:39:58Z</news:publication_date>
-      <news:title>The Erasure of Expression: Kylie Jenner and the Bleached Brow at Met Gala 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-quiet-luxury-of-the-unmarked-atelier-why-rihanna-chooses-mystery-cd9f49.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T09:50:00Z</news:publication_date>
-      <news:title>The Quiet Luxury of the Unmarked Atelier: Why Rihanna Chooses Mystery</news:title>
     </news:news>
   </url>
 </urlset>
