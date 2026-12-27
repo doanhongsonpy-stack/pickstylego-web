@@ -9,10 +9,12 @@
       "high fashion archival evening dress editorial",
       "Dua Lipa Swaps Moon Boots for Archival Saint Laurent and Chanel Opulence"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-27T12:48:19Z",
-    "updated_at": "2026-12-27T12:48:19Z"
+    "updated_at": "2026-12-27T18:47:38Z",
+    "image_local": "/assets/images/8b596e.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@dbasa?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Dominik kielbasa</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-841a17b6",

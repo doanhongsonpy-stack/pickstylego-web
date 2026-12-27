@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/holiday-opulence-how-the-a-list-redefined-seasonal-sartorial-elegance-895b48.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:46:52Z</news:publication_date>
+      <news:title>Holiday Opulence: How the A-List Redefined Seasonal Sartorial Elegance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-subtle-art-of-the-statement-ring-decoding-mircea-monroe-s-latest-loo-f91bf4.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:46:05Z</news:publication_date>
+      <news:title>The Subtle Art of the Statement Ring: Decoding Mircea Monroe’s Latest Look</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-quiet-ascendance-is-harriet-sperling-redefining-royal-style-8dd041.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:45:19Z</news:publication_date>
+      <news:title>The Quiet Ascendance: Is Harriet Sperling Redefining Royal Style?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-polished-vanguard-how-men-s-grooming-stole-the-red-carpet-spotlight-19da3d.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -46,6 +70,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T23:27:32Z</news:publication_date>
       <news:title>West Coast Winter: 8 Essential Trends for the 2027 Los Angeles Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/dua-lipa-swaps-moon-boots-for-archival-saint-laurent-and-chanel-opulence-8b596e.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T19:31:31Z</news:publication_date>
+      <news:title>Dua Lipa Swaps Moon Boots for Archival Saint Laurent and Chanel Opulence</news:title>
     </news:news>
   </url>
   <url>
@@ -366,38 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T09:50:00Z</news:publication_date>
       <news:title>The Quiet Luxury of the Unmarked Atelier: Why Rihanna Chooses Mystery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/beyond-the-lounge-why-the-front-row-is-trading-sweats-for-tailored-trans-d04c77.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T08:41:31Z</news:publication_date>
-      <news:title>Beyond the Lounge: Why the Front Row is Trading Sweats for Tailored Transit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/scent-of-synergy-taika-waititi-and-rita-ora-s-creative-evolution-at-lab-94ddc7.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T08:40:32Z</news:publication_date>
-      <news:title>Scent of Synergy: Taika Waititi and Rita Ora’s Creative Evolution at Lab Atelier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-influence-dissecting-the-viral-silhouettes-of-2026-7138a3.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T08:40:15Z</news:publication_date>
-      <news:title>The Architecture of Influence: Dissecting the Viral Silhouettes of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-french-reimagining-of-americana-a-2026-style-study-866e28.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T02:00:47Z</news:publication_date>
-      <news:title>The French Reimagining of Americana: A 2026 Style Study</news:title>
     </news:news>
   </url>
 </urlset>
