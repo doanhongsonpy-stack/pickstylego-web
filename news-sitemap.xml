@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/sarah-pidgeon-and-the-architectural-mastery-of-ralph-lauren-s-spring-202-eb5b25.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T04:43:08Z</news:publication_date>
+      <news:title>Sarah Pidgeon and the Architectural Mastery of Ralph Lauren’s Spring 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-geometry-of-vanity-decoding-the-absurdity-of-modern-looksmaxxing-0e620d.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -54,6 +62,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T17:35:14Z</news:publication_date>
       <news:title>The Cobalt Shift: Schiaparelli’s Surrealist Winter at the Kardashian Table</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/kendall-jenner-and-the-architecture-of-modern-holiday-glamour-ed14ca.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T17:19:42Z</news:publication_date>
+      <news:title>Kendall Jenner and the Architecture of Modern Holiday Glamour</news:title>
     </news:news>
   </url>
   <url>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T20:17:24Z</news:publication_date>
       <news:title>The Best Winter Wool Coat and Cashmere Layering Guide for Refined Warmth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-holiday-canon-why-disney-s-latest-reunion-film-captures-the-cult-9b274b.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T20:16:30Z</news:publication_date>
-      <news:title>The New Holiday Canon: Why Disney’s Latest Reunion Film Captures the Cultural Zeitgeist</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-seyfried-silhouette-why-the-classic-crewneck-remains-winter-s-ultima-dfa03a.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T20:16:06Z</news:publication_date>
-      <news:title>The Seyfried Silhouette: Why the Classic Crewneck Remains Winter’s Ultimate Anchor</news:title>
     </news:news>
   </url>
 </urlset>

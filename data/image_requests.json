@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-841a17b6",
+    "slug": "the-wedge-renaissance-how-the-samba-lost-its-flat-and-found-its-height",
+    "hash6": "06c6eb",
+    "title": "The Wedge Renaissance: How the Samba Lost Its Flat and Found Its Height",
+    "category": "style",
+    "suggested_queries": [
+      "minimalist editorial fashion footwear close up",
+      "The Wedge Renaissance: How the Samba Lost Its Flat and Found Its Height"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T04:44:12Z",
+    "updated_at": "2026-12-27T04:44:12Z"
+  },
+  {
     "article_id": "rss-6ec981a7",
     "slug": "kendall-jenner-and-the-architecture-of-modern-holiday-glamour",
     "hash6": "ed14ca",
@@ -9,10 +24,12 @@
       "minimalist black silk evening gown",
       "Kendall Jenner and the Architecture of Modern Holiday Glamour"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T18:46:04Z",
-    "updated_at": "2026-12-26T18:46:04Z"
+    "updated_at": "2026-12-27T04:45:19Z",
+    "image_local": "/assets/images/ed14ca.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/woman-fashion-model-girl-women-5864279/\" target=\"_blank\" rel=\"noopener noreferrer\">Sunriseforever</a> via Pixabay"
   },
   {
     "article_id": "rss-55d1624d",

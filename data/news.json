@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-26T23:30:58Z",
+  "updated_at": "2026-12-27T04:46:46Z",
   "articles": [
+    {
+      "id": "rss-93a3b013",
+      "title": "Sarah Pidgeon and the Architectural Mastery of Ralph Lauren’s Spring 2027",
+      "excerpt": "Sarah Pidgeon’s latest appearance confirms that Ralph Lauren’s Spring 2027 collection is defining the season’s silhouette with understated, sculptural precision.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/sarah-pidgeon-and-the-architectural-mastery-of-ralph-lauren-s-spring-202-eb5b25.html",
+      "image_url": "https://pickstylego.com/assets/images/eb5b25.jpg",
+      "published_at": "2026-12-27T04:43:08Z"
+    },
     {
       "id": "rss-678558f8",
       "title": "The Geometry of Vanity: Decoding the Absurdity of Modern Looksmaxxing",
@@ -70,6 +80,16 @@
       "url": "https://pickstylego.com/articles/the-cobalt-shift-schiaparelli-s-surrealist-winter-at-the-kardashian-tabl-3a8c4f.html",
       "image_url": "https://pickstylego.com/assets/images/3a8c4f.jpg",
       "published_at": "2026-12-26T17:35:14Z"
+    },
+    {
+      "id": "rss-6ec981a7",
+      "title": "Kendall Jenner and the Architecture of Modern Holiday Glamour",
+      "excerpt": "Swapping the slopes for the spotlight, Kendall Jenner redefines the seasonal aesthetic, proving that the most potent holiday statement is one of restraint.",
+      "category": "runway",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/kendall-jenner-and-the-architecture-of-modern-holiday-glamour-ed14ca.html",
+      "image_url": "https://pickstylego.com/assets/images/ed14ca.jpg",
+      "published_at": "2026-12-26T17:19:42Z"
     },
     {
       "id": "rss-c04bfc9e",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-macgraw-effect-why-the-love-story-silhouette-remains-winter-s-ultima-277990.html",
       "image_url": "https://pickstylego.com/assets/images/277990.jpg",
       "published_at": "2026-12-21T22:54:07Z"
-    },
-    {
-      "id": "rss-c2b81cea",
-      "title": "The Sartorial Shift: Defining the Best Dressed Men of the Year",
-      "excerpt": "As the lines between traditional tailoring and avant-garde expression blur, we examine the men who redefined the red carpet and street style this year.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-sartorial-shift-defining-the-best-dressed-men-of-the-year-9fc306.html",
-      "image_url": "https://pickstylego.com/assets/images/9fc306.jpg",
-      "published_at": "2026-12-21T22:53:07Z"
-    },
-    {
-      "id": "rss-45ef3871",
-      "title": "Beyond the Velvet Rope: Mastering the Art of Unconventional Holiday Dressing",
-      "excerpt": "Claire Vance explores the shift from predictable festive tropes to avant-garde silhouettes and sharp tailoring that command attention during the winter social season.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/beyond-the-velvet-rope-mastering-the-art-of-unconventional-holiday-dress-f38f57.html",
-      "image_url": "https://pickstylego.com/assets/images/f38f57.jpg",
-      "published_at": "2026-12-21T22:52:43Z"
     }
   ]
 }
