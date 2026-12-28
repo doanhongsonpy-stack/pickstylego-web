@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-28T05:15:47Z",
+  "updated_at": "2026-12-28T15:57:39Z",
   "articles": [
+    {
+      "id": "rss-2c4c9dcc",
+      "title": "The New Architecture of Beauty: 2027’s Most Anticipated Cosmetic Shifts",
+      "excerpt": "As we look toward 2027, the conversation surrounding cosmetic enhancement is moving away from the artificial and toward a philosophy of structural longevity.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-new-architecture-of-beauty-2027-s-most-anticipated-cosmetic-shifts-ae7a27.html",
+      "image_url": "https://pickstylego.com/assets/images/ae7a27.jpg",
+      "published_at": "2026-12-28T15:52:53Z"
+    },
+    {
+      "id": "rss-dd7694f7",
+      "title": "The Price of Prestige: Gucci Addresses Transparency and Market Scrutiny",
+      "excerpt": "As Gucci navigates a formal antitrust complaint regarding its pricing narrative, the house defends its position on the true cost of luxury craftsmanship.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-price-of-prestige-gucci-addresses-transparency-and-market-scrutiny-70571c.html",
+      "image_url": "https://pickstylego.com/assets/images/70571c.jpg",
+      "published_at": "2026-12-28T15:51:37Z"
+    },
+    {
+      "id": "rss-b0d9459b",
+      "title": "The 2027 Fashion Forecast: Hermès Haute Couture and a Met Gala Reimagined",
+      "excerpt": "As the industry pivots toward a new era of craftsmanship and spectacle, we examine the pivotal moments set to define the 2027 fashion calendar.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-2027-fashion-forecast-herm-s-haute-couture-and-a-met-gala-reimagined-f1cb3e.html",
+      "image_url": "https://pickstylego.com/assets/images/f1cb3e.jpg",
+      "published_at": "2026-12-28T15:48:45Z"
+    },
+    {
+      "id": "rss-ee757a51",
+      "title": "The Crimson Shift: Why the Caitlin 1 Sea of Red is a Masterclass in Tonal Styling",
+      "excerpt": "Camille Diorio explores the intersection of court-side heritage and high-fashion minimalism in the latest iteration of the Caitlin 1 signature silhouette.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-crimson-shift-why-the-caitlin-1-sea-of-red-is-a-masterclass-in-tonal-e97f8e.html",
+      "image_url": "https://pickstylego.com/assets/images/e97f8e.jpg",
+      "published_at": "2026-12-28T14:36:01Z"
+    },
     {
       "id": "rss-bdd36b54",
       "title": "The $34 Billion Renaissance: Saudi Arabia’s New Era of Beauty and Couture",
@@ -560,46 +600,6 @@
       "url": "https://pickstylego.com/articles/the-erasure-of-expression-kylie-jenner-and-the-bleached-brow-at-met-gala-a8e37a.html",
       "image_url": "https://pickstylego.com/assets/images/a8e37a.jpg",
       "published_at": "2026-12-23T15:39:58Z"
-    },
-    {
-      "id": "rss-e6283d63",
-      "title": "The Quiet Luxury of the Unmarked Atelier: Why Rihanna Chooses Mystery",
-      "excerpt": "In an era of digital saturation, Rihanna’s latest jewelry obsession proves that true prestige no longer requires a social media presence or a storefront.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-quiet-luxury-of-the-unmarked-atelier-why-rihanna-chooses-mystery-cd9f49.html",
-      "image_url": "https://pickstylego.com/assets/images/cd9f49.jpg",
-      "published_at": "2026-12-23T09:50:00Z"
-    },
-    {
-      "id": "rss-a2b07423",
-      "title": "Beyond the Lounge: Why the Front Row is Trading Sweats for Tailored Transit",
-      "excerpt": "As the jet-set elite reclaim the terminal as a runway, we examine the shift from casual comfort to the structured elegance of the new travel uniform.",
-      "category": "runway",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/beyond-the-lounge-why-the-front-row-is-trading-sweats-for-tailored-trans-d04c77.html",
-      "image_url": "https://pickstylego.com/assets/images/d04c77.jpg",
-      "published_at": "2026-12-23T08:41:31Z"
-    },
-    {
-      "id": "rss-3a14c812",
-      "title": "Scent of Synergy: Taika Waititi and Rita Ora’s Creative Evolution at Lab Atelier",
-      "excerpt": "The power couple moves beyond traditional investment to shape the olfactory landscape of Lab Atelier Brands, merging wellness-focused fragrance with high-concept artistry.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/scent-of-synergy-taika-waititi-and-rita-ora-s-creative-evolution-at-lab-94ddc7.html",
-      "image_url": "https://pickstylego.com/assets/images/94ddc7.jpg",
-      "published_at": "2026-12-23T08:40:32Z"
-    },
-    {
-      "id": "rss-232ebc01",
-      "title": "The Architecture of Influence: Dissecting the Viral Silhouettes of 2026",
-      "excerpt": "From sculptural red carpet risks to the precision of high-street tailoring, Claire Vance analyzes the definitive celebrity fashion moments that dominated the global zeitgeist.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-architecture-of-influence-dissecting-the-viral-silhouettes-of-2026-7138a3.html",
-      "image_url": "https://pickstylego.com/assets/images/7138a3.jpg",
-      "published_at": "2026-12-23T08:40:15Z"
     }
   ]
 }
