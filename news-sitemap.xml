@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-34-billion-renaissance-saudi-arabia-s-new-era-of-beauty-and-couture-51fd31.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T05:09:35Z</news:publication_date>
+      <news:title>The $34 Billion Renaissance: Saudi Arabia’s New Era of Beauty and Couture</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-aspen-standard-mariah-carey-s-masterclass-in-high-altitude-winter-st-ebb892.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T05:08:52Z</news:publication_date>
+      <news:title>The Aspen Standard: Mariah Carey’s Masterclass in High-Altitude Winter Style</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-art-of-refinement-eliminating-domestic-visual-clutter-5af672.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -46,6 +62,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T18:45:19Z</news:publication_date>
       <news:title>The Quiet Ascendance: Is Harriet Sperling Redefining Royal Style?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-cool-why-jacob-elordi-defines-modern-masculine-style-552a37.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T15:55:42Z</news:publication_date>
+      <news:title>The Architecture of Cool: Why Jacob Elordi Defines Modern Masculine Style</news:title>
     </news:news>
   </url>
   <url>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T05:13:04Z</news:publication_date>
       <news:title>The 2027 Shift: Why We Are Trading Performance Tech for Neo-Artisanal Grace</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-reformation-edit-investment-pieces-poised-to-dominate-2027-3ab0eb.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T22:42:24Z</news:publication_date>
-      <news:title>The Reformation Edit: Investment Pieces Poised to Dominate 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-influence-bianca-censori-and-the-echo-of-2019-5758f7.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T22:39:26Z</news:publication_date>
-      <news:title>The Architecture of Influence: Bianca Censori and the Echo of 2019</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/bo-bragason-s-cinematic-beauty-the-zelda-aesthetic-comes-to-life-93e4d0.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:05:35Z</news:publication_date>
-      <news:title>Bo Bragason’s Cinematic Beauty: The Zelda Aesthetic Comes to Life</news:title>
     </news:news>
   </url>
 </urlset>

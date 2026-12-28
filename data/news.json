@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-27T23:39:16Z",
+  "updated_at": "2026-12-28T05:15:47Z",
   "articles": [
+    {
+      "id": "rss-bdd36b54",
+      "title": "The $34 Billion Renaissance: Saudi Arabia’s New Era of Beauty and Couture",
+      "excerpt": "As the Kingdom’s fashion and beauty sectors surge to record-breaking valuations, a strategic shift toward local manufacturing is redefining the global luxury landscape.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-34-billion-renaissance-saudi-arabia-s-new-era-of-beauty-and-couture-51fd31.html",
+      "image_url": "https://pickstylego.com/assets/images/51fd31.jpg",
+      "published_at": "2026-12-28T05:09:35Z"
+    },
+    {
+      "id": "rss-10e0fc02",
+      "title": "The Aspen Standard: Mariah Carey’s Masterclass in High-Altitude Winter Style",
+      "excerpt": "When the mercury drops, the stakes rise. Mariah Carey proves that even a casual dog walk in the Rockies demands a commitment to uncompromising luxury.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-aspen-standard-mariah-carey-s-masterclass-in-high-altitude-winter-st-ebb892.html",
+      "image_url": "https://pickstylego.com/assets/images/ebb892.jpg",
+      "published_at": "2026-12-28T05:08:52Z"
+    },
     {
       "id": "rss-082eb310",
       "title": "The Art of Refinement: Eliminating Domestic Visual Clutter",
@@ -60,6 +80,16 @@
       "url": "https://pickstylego.com/articles/the-quiet-ascendance-is-harriet-sperling-redefining-royal-style-8dd041.html",
       "image_url": "https://pickstylego.com/assets/images/8dd041.jpg",
       "published_at": "2026-12-27T18:45:19Z"
+    },
+    {
+      "id": "rss-a9b511b9",
+      "title": "The Architecture of Cool: Why Jacob Elordi Defines Modern Masculine Style",
+      "excerpt": "With a penchant for vintage silhouettes and an effortless approach to tailoring, Jacob Elordi has emerged as the definitive style icon of his generation.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-architecture-of-cool-why-jacob-elordi-defines-modern-masculine-style-552a37.html",
+      "image_url": "https://pickstylego.com/assets/images/552a37.jpg",
+      "published_at": "2026-12-27T15:55:42Z"
     },
     {
       "id": "rss-fd2d28c3",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-architecture-of-influence-dissecting-the-viral-silhouettes-of-2026-7138a3.html",
       "image_url": "https://pickstylego.com/assets/images/7138a3.jpg",
       "published_at": "2026-12-23T08:40:15Z"
-    },
-    {
-      "id": "rss-0f61e6a2",
-      "title": "The French Reimagining of Americana: A 2026 Style Study",
-      "excerpt": "In 2026, the global fashion landscape shifted as French houses reclaimed the American aesthetic, proving that the most authentic take on U.S. heritage often comes from Paris.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-french-reimagining-of-americana-a-2026-style-study-866e28.html",
-      "image_url": "https://pickstylego.com/assets/images/866e28.jpg",
-      "published_at": "2026-12-23T02:00:47Z"
-    },
-    {
-      "id": "rss-51dbd63c",
-      "title": "The New Foundation: Four Essential Shoe Styles to Anchor Your 2027 Wardrobe",
-      "excerpt": "As we look toward the horizon of 2027, the focus shifts from fleeting trends to enduring silhouettes. Ava Sterling curates the four essential footwear investments currently defining the Nordstrom edit.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-new-foundation-four-essential-shoe-styles-to-anchor-your-2027-wardro-278608.html",
-      "image_url": "https://pickstylego.com/assets/images/278608.jpg",
-      "published_at": "2026-12-23T02:00:16Z"
-    },
-    {
-      "id": "rss-d644bf7c",
-      "title": "Gilded Glamour: Analyzing the Architectural Excess of the 2022 Met Gala",
-      "excerpt": "Claire Vance dissects the sartorial spectacle of the 2022 Met Gala, where Gilded Age opulence met modern avant-garde tailoring on the museum steps.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/gilded-glamour-analyzing-the-architectural-excess-of-the-2022-met-gala-fef80b.html",
-      "image_url": "https://pickstylego.com/assets/images/fef80b.jpg",
-      "published_at": "2026-12-23T01:59:36Z"
     }
   ]
 }

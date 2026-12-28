@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-3fa72724",
+    "slug": "the-minimalist-s-ascent-why-nike-s-acg-zegama-in-photon-dust-is-essentia",
+    "hash6": "37780a",
+    "title": "The Minimalist’s Ascent: Why Nike’s ACG Zegama in Photon Dust is Essential",
+    "category": "style",
+    "suggested_queries": [
+      "minimalist neutral hiking sneaker editorial",
+      "The Minimalist’s Ascent: Why Nike’s ACG Zegama in Photon Dust is Essential"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T05:10:37Z",
+    "updated_at": "2026-12-28T05:10:37Z"
+  },
+  {
     "article_id": "rss-fd2d28c3",
     "slug": "the-global-ascent-how-indian-icons-redefined-the-2026-red-carpet-narrati",
     "hash6": "713972",
@@ -41,10 +56,12 @@
       "Jacob Elordi street style photography",
       "The Architecture of Cool: Why Jacob Elordi Defines Modern Masculine Style"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-27T23:34:17Z",
-    "updated_at": "2026-12-27T23:34:17Z"
+    "updated_at": "2026-12-28T05:15:20Z",
+    "image_local": "/assets/images/552a37.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/people-man-beauty-handsome-fashion-2577557/\" target=\"_blank\" rel=\"noopener noreferrer\">StockSnap</a> via Pixabay"
   },
   {
     "article_id": "rss-1d5b9aa7",
