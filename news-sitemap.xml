@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-archive-alchemists-why-vintage-is-the-ultimate-red-carpet-power-move-f1ee22.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T17:49:17Z</news:publication_date>
+      <news:title>The Archive Alchemists: Why Vintage is the Ultimate Red Carpet Power Move</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-2026-aesthetic-shift-analyzing-the-celebrity-silhouettes-that-define-3c07f9.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T17:48:34Z</news:publication_date>
+      <news:title>The 2026 Aesthetic Shift: Analyzing the Celebrity Silhouettes That Defined a Year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-new-social-geometry-why-we-are-returning-to-the-physical-mall-648621.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T19:52:23Z</news:publication_date>
       <news:title>Royal Traditions: The Enduring Elegance of Christmas at Sandringham</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-melancholy-of-december-finding-grace-in-the-final-runway-adbe90.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T19:51:53Z</news:publication_date>
-      <news:title>The Melancholy of December: Finding Grace in the Final Runway</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-canvas-complex-evaluating-2026-s-most-polarizing-art-fashion-collisi-2b9462.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T16:02:32Z</news:publication_date>
-      <news:title>The Canvas Complex: Evaluating 2026’s Most Polarizing Art-Fashion Collisions</news:title>
     </news:news>
   </url>
 </urlset>

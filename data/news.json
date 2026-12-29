@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T09:15:29Z",
+  "updated_at": "2026-12-29T17:51:38Z",
   "articles": [
+    {
+      "id": "rss-65af1f06",
+      "title": "The Archive Alchemists: Why Vintage is the Ultimate Red Carpet Power Move",
+      "excerpt": "From Amal Clooney’s curated elegance to Zendaya’s archival prowess, fashion’s elite are eschewing the new for the timeless allure of the storied past.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-archive-alchemists-why-vintage-is-the-ultimate-red-carpet-power-move-f1ee22.html",
+      "image_url": "https://pickstylego.com/assets/images/f1ee22.jpg",
+      "published_at": "2026-12-29T17:49:17Z"
+    },
+    {
+      "id": "rss-64ab3061",
+      "title": "The 2026 Aesthetic Shift: Analyzing the Celebrity Silhouettes That Defined a Year",
+      "excerpt": "Claire Vance dissects the architectural tailoring and subversive glamour that dominated the global stage, marking a definitive evolution in celebrity street style.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-2026-aesthetic-shift-analyzing-the-celebrity-silhouettes-that-define-3c07f9.html",
+      "image_url": "https://pickstylego.com/assets/images/3c07f9.jpg",
+      "published_at": "2026-12-29T17:48:34Z"
+    },
     {
       "id": "rss-ad74d0e5",
       "title": "The New Social Geometry: Why We Are Returning to the Physical Mall",
@@ -580,26 +600,6 @@
       "url": "https://pickstylego.com/articles/the-reformation-edit-investment-pieces-poised-to-dominate-2027-3ab0eb.html",
       "image_url": "https://pickstylego.com/assets/images/3ab0eb.jpg",
       "published_at": "2026-12-23T22:42:24Z"
-    },
-    {
-      "id": "rss-fc247be9",
-      "title": "The Architecture of Influence: Bianca Censori and the Echo of 2019",
-      "excerpt": "Bianca Censori’s recent sartorial choices invite a sharp analysis of silhouette and legacy, drawing a direct line to Kim Kardashian’s iconic 2019 Met Gala aesthetic.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-architecture-of-influence-bianca-censori-and-the-echo-of-2019-5758f7.html",
-      "image_url": "https://pickstylego.com/assets/images/5758f7.jpg",
-      "published_at": "2026-12-23T22:39:26Z"
-    },
-    {
-      "id": "rss-bb6d407a",
-      "title": "Bo Bragason’s Cinematic Beauty: The Zelda Aesthetic Comes to Life",
-      "excerpt": "As the highly anticipated adaptation of The Legend of Zelda prepares for its April 30 premiere, Bo Bragason defines a new era of ethereal, high-fantasy beauty.",
-      "category": "beauty",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/bo-bragason-s-cinematic-beauty-the-zelda-aesthetic-comes-to-life-93e4d0.html",
-      "image_url": "https://pickstylego.com/assets/images/93e4d0.jpg",
-      "published_at": "2026-12-23T17:05:35Z"
     }
   ]
 }
