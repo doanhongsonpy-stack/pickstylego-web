@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-high-low-paradox-why-this-nordstrom-bootie-is-the-season-s-stealth-f-ba3d54.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T23:13:36Z</news:publication_date>
+      <news:title>The High-Low Paradox: Why This Nordstrom Bootie Is The Season’s Stealth Find</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-art-of-the-echo-fashion-s-most-resonant-homages-of-2026-a38fe7.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T23:12:58Z</news:publication_date>
+      <news:title>The Art of the Echo: Fashion’s Most Resonant Homages of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-exposure-how-naked-ambition-redefined-2026-style-44ecbe.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T23:12:21Z</news:publication_date>
+      <news:title>The Architecture of Exposure: How Naked Ambition Redefined 2026 Style</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-archive-alchemists-why-vintage-is-the-ultimate-red-carpet-power-move-f1ee22.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T05:33:35Z</news:publication_date>
       <news:title>The Art of Festive Grace: Princess Kate and the Return of Holiday Elegance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-echoes-bianca-censori-and-the-silhouette-of-influenc-a2c100.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T05:30:46Z</news:publication_date>
-      <news:title>The Architecture of Echoes: Bianca Censori and the Silhouette of Influence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-hilton-blueprint-decoding-the-evolution-of-sisterhood-chic-52a726.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T23:57:40Z</news:publication_date>
-      <news:title>The Hilton Blueprint: Decoding the Evolution of Sisterhood Chic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/royal-traditions-the-enduring-elegance-of-christmas-at-sandringham-c30989.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T19:52:23Z</news:publication_date>
-      <news:title>Royal Traditions: The Enduring Elegance of Christmas at Sandringham</news:title>
     </news:news>
   </url>
 </urlset>

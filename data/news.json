@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-29T17:51:38Z",
+  "updated_at": "2026-12-29T23:16:27Z",
   "articles": [
+    {
+      "id": "rss-6b100ec8",
+      "title": "The High-Low Paradox: Why This Nordstrom Bootie Is The Season’s Stealth Find",
+      "excerpt": "Claire Vance examines the intersection of accessibility and aesthetic precision as a standout Nordstrom leather bootie hits a significant price reduction.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-high-low-paradox-why-this-nordstrom-bootie-is-the-season-s-stealth-f-ba3d54.html",
+      "image_url": "https://pickstylego.com/assets/images/ba3d54.jpg",
+      "published_at": "2026-12-29T23:13:36Z"
+    },
+    {
+      "id": "rss-5fe18924",
+      "title": "The Art of the Echo: Fashion’s Most Resonant Homages of 2026",
+      "excerpt": "Fashion is a dialogue with history. We examine the year’s most sophisticated sartorial tributes that honor archival genius while defining the modern aesthetic.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/the-art-of-the-echo-fashion-s-most-resonant-homages-of-2026-a38fe7.html",
+      "image_url": "https://pickstylego.com/assets/images/a38fe7.jpg",
+      "published_at": "2026-12-29T23:12:58Z"
+    },
+    {
+      "id": "rss-0a3c876e",
+      "title": "The Architecture of Exposure: How Naked Ambition Redefined 2026 Style",
+      "excerpt": "From Zendaya’s structural precision to Kim Kardashian’s mastery of the sheer, we examine how the 'naked dress' evolved from red-carpet shock to high-fashion art.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-architecture-of-exposure-how-naked-ambition-redefined-2026-style-44ecbe.html",
+      "image_url": "https://pickstylego.com/assets/images/44ecbe.jpg",
+      "published_at": "2026-12-29T23:12:21Z"
+    },
     {
       "id": "rss-65af1f06",
       "title": "The Archive Alchemists: Why Vintage is the Ultimate Red Carpet Power Move",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-sonic-sanctuary-reflecting-on-apple-music-hall-s-inaugural-year-374627.html",
       "image_url": "https://pickstylego.com/assets/images/374627.jpg",
       "published_at": "2026-12-24T05:16:06Z"
-    },
-    {
-      "id": "rss-6e79a48c",
-      "title": "The Aspen Standard: Why The Statement Fur Coat Remains Winter’s Ultimate Anchor",
-      "excerpt": "When Kendall Jenner and Dakota Johnson stepped out in Aspen, they reminded us that true style isn't about trends—it's about the power of a singular, commanding outer layer.",
-      "category": "style",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-aspen-standard-why-the-statement-fur-coat-remains-winter-s-ultimate-e51f4a.html",
-      "image_url": "https://pickstylego.com/assets/images/e51f4a.jpg",
-      "published_at": "2026-12-24T05:14:54Z"
-    },
-    {
-      "id": "rss-a8dbdecf",
-      "title": "The 2027 Shift: Why We Are Trading Performance Tech for Neo-Artisanal Grace",
-      "excerpt": "As the pendulum swings away from hyper-utilitarianism, Sophia Chen examines the new silhouettes and tactile luxuries defining the next era of the high-fashion wardrobe.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-2027-shift-why-we-are-trading-performance-tech-for-neo-artisanal-gra-d2a6ef.html",
-      "image_url": "https://pickstylego.com/assets/images/d2a6ef.jpg",
-      "published_at": "2026-12-24T05:13:04Z"
-    },
-    {
-      "id": "rss-15b7a72e",
-      "title": "The Reformation Edit: Investment Pieces Poised to Dominate 2027",
-      "excerpt": "Market Editor Ava Sterling curates the essential Reformation silhouettes destined to define the 2027 wardrobe, focusing on longevity and refined tailoring.",
-      "category": "shopping",
-      "sub_category": "shopping",
-      "url": "https://pickstylego.com/articles/the-reformation-edit-investment-pieces-poised-to-dominate-2027-3ab0eb.html",
-      "image_url": "https://pickstylego.com/assets/images/3ab0eb.jpg",
-      "published_at": "2026-12-23T22:42:24Z"
     }
   ]
 }
