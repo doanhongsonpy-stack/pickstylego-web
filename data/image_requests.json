@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-5abf3553",
+    "slug": "the-parisian-silhouette-why-fashion-insiders-are-pairing-gray-trousers-w",
+    "hash6": "856b61",
+    "title": "The Parisian Silhouette: Why Fashion Insiders Are Pairing Gray Trousers With Slim Flats",
+    "category": "fashion",
+    "suggested_queries": [
+      "minimalist street style gray trousers pointed flats",
+      "The Parisian Silhouette: Why Fashion Insiders Are Pairing Gray Trousers With Slim Flats"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T09:13:41Z",
+    "updated_at": "2026-12-29T09:13:41Z"
+  },
+  {
     "article_id": "rss-fdf07fb5",
     "slug": "the-vanguard-of-style-defining-the-black-fashion-moments-of-2026",
     "hash6": "02e368",
@@ -9,10 +24,12 @@
       "editorial fashion model street style",
       "The Vanguard of Style: Defining the Black Fashion Moments of 2026"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T00:30:36Z",
-    "updated_at": "2026-12-29T00:30:36Z"
+    "updated_at": "2026-12-29T09:14:50Z",
+    "image_local": "/assets/images/02e368.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@1hundredimages?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ben Iwara</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ee757a51",

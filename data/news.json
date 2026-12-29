@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:35:06Z",
+  "updated_at": "2026-12-29T09:15:29Z",
   "articles": [
     {
       "id": "rss-ad74d0e5",
@@ -20,6 +20,16 @@
       "url": "https://pickstylego.com/articles/the-new-vanguard-redefining-masculine-elegance-on-the-2026-red-carpet-55c03f.html",
       "image_url": "https://pickstylego.com/assets/images/55c03f.jpg",
       "published_at": "2026-12-29T00:32:03Z"
+    },
+    {
+      "id": "rss-fdf07fb5",
+      "title": "The Vanguard of Style: Defining the Black Fashion Moments of 2026",
+      "excerpt": "From the architectural precision of Zendaya’s red-carpet mastery to the evolving aesthetic of Blue Ivy, 2026 marks a pivotal year for Black style icons.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-vanguard-of-style-defining-the-black-fashion-moments-of-2026-02e368.html",
+      "image_url": "https://pickstylego.com/assets/images/02e368.jpg",
+      "published_at": "2026-12-28T18:04:44Z"
     },
     {
       "id": "rss-2c4c9dcc",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/bo-bragason-s-cinematic-beauty-the-zelda-aesthetic-comes-to-life-93e4d0.html",
       "image_url": "https://pickstylego.com/assets/images/93e4d0.jpg",
       "published_at": "2026-12-23T17:05:35Z"
-    },
-    {
-      "id": "rss-fb79f8f4",
-      "title": "The Architecture of Presence: Meghan’s Definitive Style Evolution in 2026",
-      "excerpt": "From the sculptural precision of monochrome tailoring to the high-drama of the gala circuit, Julian Mercer explores the Duchess’s most compelling year in fashion.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-architecture-of-presence-meghan-s-definitive-style-evolution-in-2026-d72079.html",
-      "image_url": "https://pickstylego.com/assets/images/d72079.jpg",
-      "published_at": "2026-12-23T17:05:09Z"
     }
   ]
 }
