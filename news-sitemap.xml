@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-new-social-geometry-why-we-are-returning-to-the-physical-mall-648621.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T00:32:33Z</news:publication_date>
+      <news:title>The New Social Geometry: Why We Are Returning to the Physical Mall</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-vanguard-redefining-masculine-elegance-on-the-2026-red-carpet-55c03f.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T00:32:03Z</news:publication_date>
+      <news:title>The New Vanguard: Redefining Masculine Elegance on the 2026 Red Carpet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-new-architecture-of-beauty-2027-s-most-anticipated-cosmetic-shifts-ae7a27.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T13:27:20Z</news:publication_date>
       <news:title>The Art of the Winter Scent Wardrobe: Finding the Best Luxury Winter Body Cream and Mist Set</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-high-shine-renaissance-reimagining-the-glitter-manicure-for-the-mode-ea35be.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:26:53Z</news:publication_date>
-      <news:title>The High-Shine Renaissance: Reimagining the Glitter Manicure for the Modern Minimalist</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-vanity-mirror-paradox-reclaiming-the-lost-ritual-of-getting-ready-to-c96d2f.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:26:24Z</news:publication_date>
-      <news:title>The Vanity Mirror Paradox: Reclaiming the Lost Ritual of Getting Ready Together</news:title>
     </news:news>
   </url>
 </urlset>
