@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-29T23:16:27Z",
+  "updated_at": "2026-12-30T05:27:34Z",
   "articles": [
+    {
+      "id": "rss-d2d0d7e1",
+      "title": "The Scent of Strategy: South Beach Perfumes Redefines Loyalty",
+      "excerpt": "South Beach Perfumes introduces a new rewards initiative, shifting the focus toward long-term fragrance curation and tangible consumer incentives.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-scent-of-strategy-south-beach-perfumes-redefines-loyalty-0e6d27.html",
+      "image_url": "https://pickstylego.com/assets/images/0e6d27.jpg",
+      "published_at": "2026-12-30T05:23:54Z"
+    },
+    {
+      "id": "rss-f7e27638",
+      "title": "Silicon Valley Meets Seoul: The Unlikely Intersection of Tech and K-Pop",
+      "excerpt": "When Mark Zuckerberg crossed paths with BLACKPINK, the result was a masterclass in contrasting aesthetics. We analyze the intersection of tech-bro utility and global pop-star polish.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/silicon-valley-meets-seoul-the-unlikely-intersection-of-tech-and-k-pop-a05964.html",
+      "image_url": "https://pickstylego.com/assets/images/a05964.jpg",
+      "published_at": "2026-12-30T05:21:17Z"
+    },
+    {
+      "id": "rss-fcd4d489",
+      "title": "The Architecture of Scent: Henry Jacques Unveils a Milanese Sanctuary",
+      "excerpt": "As the storied fragrance house expands its global footprint, its new Milan boutique marks a pivotal chapter in the brand's quiet, artisanal evolution.",
+      "category": "beauty",
+      "sub_category": "beauty",
+      "url": "https://pickstylego.com/articles/the-architecture-of-scent-henry-jacques-unveils-a-milanese-sanctuary-02d5d7.html",
+      "image_url": "https://pickstylego.com/assets/images/02d5d7.jpg",
+      "published_at": "2026-12-30T05:00:00Z"
+    },
     {
       "id": "rss-6b100ec8",
       "title": "The High-Low Paradox: Why This Nordstrom Bootie Is The Season’s Stealth Find",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-high-shine-renaissance-reimagining-the-glitter-manicure-for-the-mode-ea35be.html",
       "image_url": "https://pickstylego.com/assets/images/ea35be.jpg",
       "published_at": "2026-12-24T13:26:53Z"
-    },
-    {
-      "id": "rss-18a87b99",
-      "title": "The Vanity Mirror Paradox: Reclaiming the Lost Ritual of Getting Ready Together",
-      "excerpt": "While digital culture celebrates the solo performance of the 'Get Ready With Me' video, we have traded the intimacy of the shared dressing room for a lonely ring light.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-vanity-mirror-paradox-reclaiming-the-lost-ritual-of-getting-ready-to-c96d2f.html",
-      "image_url": "https://pickstylego.com/assets/images/c96d2f.jpg",
-      "published_at": "2026-12-24T13:26:24Z"
-    },
-    {
-      "id": "rss-8324c9e9",
-      "title": "The Power of Two: Analyzing the 13 Most Definitive Style Couples of 2026",
-      "excerpt": "Claire Vance dissects the evolution of duo-dressing, where architectural tailoring and synchronized silhouettes define the new era of high-fashion partnership.",
-      "category": "fashion",
-      "sub_category": "fashion",
-      "url": "https://pickstylego.com/articles/the-power-of-two-analyzing-the-13-most-definitive-style-couples-of-2026-b8b16a.html",
-      "image_url": "https://pickstylego.com/assets/images/b8b16a.jpg",
-      "published_at": "2026-12-24T13:25:57Z"
-    },
-    {
-      "id": "rss-ff0e1b75",
-      "title": "The Sonic Sanctuary: Reflecting on Apple Music Hall’s Inaugural Year",
-      "excerpt": "As Apple Music Hall marks its first anniversary, we revisit the intimate, high-octane performances that defined a new era for London’s live music landscape.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-sonic-sanctuary-reflecting-on-apple-music-hall-s-inaugural-year-374627.html",
-      "image_url": "https://pickstylego.com/assets/images/374627.jpg",
-      "published_at": "2026-12-24T05:16:06Z"
     }
   ]
 }
