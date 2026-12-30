@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T05:27:34Z",
+  "updated_at": "2026-12-30T13:51:48Z",
   "articles": [
+    {
+      "id": "rss-cf49d8b6",
+      "title": "The 2026 Archive: Defining the Year’s Most Pivotal Designer Shifts",
+      "excerpt": "From the architectural precision of high-profile runway debuts to the viral silhouettes that redefined the street style landscape, we reflect on the year’s defining moments.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-2026-archive-defining-the-year-s-most-pivotal-designer-shifts-0b3756.html",
+      "image_url": "https://pickstylego.com/assets/images/0b3756.jpg",
+      "published_at": "2026-12-30T13:49:02Z"
+    },
+    {
+      "id": "rss-8ad40e29",
+      "title": "Sonic Sovereignty: How the New Guard of Pop Girls Reclaimed the 2026 Cinema",
+      "excerpt": "From Charli XCX’s gothic compositions to Ethel Cain’s haunting vocal landscapes, a new generation of pop icons is redefining the relationship between sound and screen.",
+      "category": "culture",
+      "sub_category": "culture",
+      "url": "https://pickstylego.com/articles/sonic-sovereignty-how-the-new-guard-of-pop-girls-reclaimed-the-2026-cine-ca3abb.html",
+      "image_url": "https://pickstylego.com/assets/images/ca3abb.jpg",
+      "published_at": "2026-12-30T13:48:46Z"
+    },
     {
       "id": "rss-d2d0d7e1",
       "title": "The Scent of Strategy: South Beach Perfumes Redefines Loyalty",
@@ -80,6 +100,16 @@
       "url": "https://pickstylego.com/articles/the-2026-aesthetic-shift-analyzing-the-celebrity-silhouettes-that-define-3c07f9.html",
       "image_url": "https://pickstylego.com/assets/images/3c07f9.jpg",
       "published_at": "2026-12-29T17:48:34Z"
+    },
+    {
+      "id": "rss-cae20a27",
+      "title": "The Wizarding Wardrobe: A Retrospective of Harry Potter Red Carpet Style",
+      "excerpt": "From childhood whimsy to high-fashion maturity, we track the sartorial evolution of the Harry Potter cast across a decade of iconic global premieres.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-wizarding-wardrobe-a-retrospective-of-harry-potter-red-carpet-style-a7a77f.html",
+      "image_url": "https://pickstylego.com/assets/images/a7a77f.jpg",
+      "published_at": "2026-12-29T12:11:00Z"
     },
     {
       "id": "rss-ad74d0e5",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-melancholy-of-december-finding-grace-in-the-final-runway-adbe90.html",
       "image_url": "https://pickstylego.com/assets/images/adbe90.jpg",
       "published_at": "2026-12-24T19:51:53Z"
-    },
-    {
-      "id": "rss-e6a3afa0",
-      "title": "The Canvas Complex: Evaluating 2026’s Most Polarizing Art-Fashion Collisions",
-      "excerpt": "Luxury fashion’s obsession with the gallery space reached a fever pitch in 2026. Camille Diorio dissects the year’s most ambitious, strange, and successful creative mergers.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-canvas-complex-evaluating-2026-s-most-polarizing-art-fashion-collisi-2b9462.html",
-      "image_url": "https://pickstylego.com/assets/images/2b9462.jpg",
-      "published_at": "2026-12-24T16:02:32Z"
-    },
-    {
-      "id": "evergreen-2026-12-24-luxury-winter-body-care-mist-layering",
-      "title": "The Art of the Winter Scent Wardrobe: Finding the Best Luxury Winter Body Cream and Mist Set",
-      "excerpt": "Master the architecture of cold-weather hydration with high-performance lipid-rich creams and sophisticated fragrance layering for a lasting, luminous finish.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-art-of-the-winter-scent-wardrobe-finding-the-best-luxury-winter-body-57fb2d.html",
-      "image_url": "https://pickstylego.com/assets/images/57fb2d.jpg",
-      "published_at": "2026-12-24T13:27:20Z"
-    },
-    {
-      "id": "rss-546622d7",
-      "title": "The High-Shine Renaissance: Reimagining the Glitter Manicure for the Modern Minimalist",
-      "excerpt": "From architectural chrome to ethereal micro-shimmer, we curate seventeen expert-approved ways to wear light-reflecting textures this season.",
-      "category": "beauty",
-      "sub_category": "beauty",
-      "url": "https://pickstylego.com/articles/the-high-shine-renaissance-reimagining-the-glitter-manicure-for-the-mode-ea35be.html",
-      "image_url": "https://pickstylego.com/assets/images/ea35be.jpg",
-      "published_at": "2026-12-24T13:26:53Z"
     }
   ]
 }
