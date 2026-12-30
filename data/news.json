@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-30T13:51:48Z",
+  "updated_at": "2026-12-30T20:42:08Z",
   "articles": [
+    {
+      "id": "rss-fe3f0938",
+      "title": "The Sovereign of Style: Why Queen Máxima Reigns Supreme in 2026",
+      "excerpt": "With a masterclass in bold tailoring and unapologetic color, Queen Máxima of the Netherlands has officially secured the title of 2026’s best-dressed royal.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-sovereign-of-style-why-queen-m-xima-reigns-supreme-in-2026-ab953f.html",
+      "image_url": "https://pickstylego.com/assets/images/ab953f.jpg",
+      "published_at": "2026-12-30T20:37:16Z"
+    },
     {
       "id": "rss-cf49d8b6",
       "title": "The 2026 Archive: Defining the Year’s Most Pivotal Designer Shifts",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/royal-traditions-the-enduring-elegance-of-christmas-at-sandringham-c30989.html",
       "image_url": "https://pickstylego.com/assets/images/c30989.jpg",
       "published_at": "2026-12-24T19:52:23Z"
-    },
-    {
-      "id": "rss-23118ff8",
-      "title": "The Melancholy of December: Finding Grace in the Final Runway",
-      "excerpt": "As the fashion calendar draws to a close, we examine the intersection of seasonal tradition and the quiet, emotional weight of the final curtain call.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-melancholy-of-december-finding-grace-in-the-final-runway-adbe90.html",
-      "image_url": "https://pickstylego.com/assets/images/adbe90.jpg",
-      "published_at": "2026-12-24T19:51:53Z"
     }
   ]
 }

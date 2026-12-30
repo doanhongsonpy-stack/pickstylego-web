@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-sovereign-of-style-why-queen-m-xima-reigns-supreme-in-2026-ab953f.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T20:37:16Z</news:publication_date>
+      <news:title>The Sovereign of Style: Why Queen Máxima Reigns Supreme in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-2026-archive-defining-the-year-s-most-pivotal-designer-shifts-0b3756.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T23:45:45Z</news:publication_date>
       <news:title>The Archive Paradox: Why On Bond Is Changing How We Curate Our Closets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-light-of-humanity-interpreting-the-sovereign-s-stance-on-the-digital-0636a6.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T19:38:09Z</news:publication_date>
-      <news:title>The Light of Humanity: Interpreting the Sovereign’s Stance on the Digital Age</news:title>
     </news:news>
   </url>
 </urlset>
