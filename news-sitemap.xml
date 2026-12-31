@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-year-in-review-defining-the-10-most-memorable-moments-in-fashion-02b668.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:46:44Z</news:publication_date>
+      <news:title>The Year in Review: Defining the 10 Most Memorable Moments in Fashion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-gen-z-minimalist-penelope-disick-redefines-youthful-sophisticati-460496.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:46:09Z</news:publication_date>
+      <news:title>The New Gen-Z Minimalist: Penelope Disick Redefines Youthful Sophistication</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-vanguard-defining-the-best-dressed-men-of-2026-73d8e7.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:45:35Z</news:publication_date>
+      <news:title>The New Vanguard: Defining the Best-Dressed Men of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-people-s-verdict-analyzing-the-readers-choice-best-dressed-of-2026-9e26e0.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T17:35:14Z</news:publication_date>
       <news:title>The Cobalt Shift: Schiaparelli’s Surrealist Winter at the Kardashian Table</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/kendall-jenner-and-the-architecture-of-modern-holiday-glamour-ed14ca.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:19:42Z</news:publication_date>
-      <news:title>Kendall Jenner and the Architecture of Modern Holiday Glamour</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-dior-edit-why-this-single-cult-essential-outshines-a-thousand-dollar-fc82dc.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T12:35:57Z</news:publication_date>
-      <news:title>The Dior Edit: Why This Single Cult Essential Outshines a Thousand-Dollar Haul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-enigma-of-the-met-deciphering-the-masked-muse-of-the-2026-gala-2c61a6.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T12:35:41Z</news:publication_date>
-      <news:title>The Enigma of the Met: Deciphering the Masked Muse of the 2026 Gala</news:title>
     </news:news>
   </url>
 </urlset>
