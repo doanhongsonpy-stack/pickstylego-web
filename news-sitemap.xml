@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-people-s-verdict-analyzing-the-readers-choice-best-dressed-of-2026-9e26e0.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:59:01Z</news:publication_date>
+      <news:title>The People’s Verdict: Analyzing the Readers’ Choice Best Dressed of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/pitch-perfect-the-nwsl-2026-alternative-awards-redefine-athletic-chic-f3e90a.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:58:46Z</news:publication_date>
+      <news:title>Pitch Perfect: The NWSL 2026 Alternative Awards Redefine Athletic Chic</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-2026-style-vanguard-analyzing-the-year-s-most-definitive-sartorial-w-307f3e.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:58:30Z</news:publication_date>
+      <news:title>The 2026 Style Vanguard: Analyzing the Year’s Most Definitive Sartorial Wins</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-analog-resistance-why-new-york-s-cultural-vanguard-is-turning-to-gun-96eeec.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -22,6 +46,14 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T20:37:16Z</news:publication_date>
       <news:title>The Sovereign of Style: Why Queen Máxima Reigns Supreme in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-2026-met-gala-a-masterclass-in-structural-elegance-and-red-carpet-po-34dd3c.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T14:24:00Z</news:publication_date>
+      <news:title>The 2026 Met Gala: A Masterclass in Structural Elegance and Red Carpet Poise</news:title>
     </news:news>
   </url>
   <url>
@@ -366,38 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T12:35:41Z</news:publication_date>
       <news:title>The Enigma of the Met: Deciphering the Masked Muse of the 2026 Gala</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/silver-sophistication-decoding-the-sartorial-grandeur-of-chicago-s-senio-95e3be.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T12:35:23Z</news:publication_date>
-      <news:title>Silver Sophistication: Decoding the Sartorial Grandeur of Chicago’s Senior Scene</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-swine-of-luxury-mati-res-f-cales-subversive-holiday-tableau-3d3845.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T04:59:23Z</news:publication_date>
-      <news:title>The Swine of Luxury: Matières Fécales’ Subversive Holiday Tableau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-front-row-renaissance-defining-the-year-s-most-iconic-celebrity-appe-58218c.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T04:57:43Z</news:publication_date>
-      <news:title>The Front Row Renaissance: Defining the Year’s Most Iconic Celebrity Appearances</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-the-lash-nine-formulas-that-define-precision-0fd704.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T23:47:23Z</news:publication_date>
-      <news:title>The Architecture of the Lash: Nine Formulas That Define Precision</news:title>
     </news:news>
   </url>
 </urlset>

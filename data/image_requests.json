@@ -26,10 +26,12 @@
       "high fashion architectural gown stairs",
       "The 2026 Met Gala: A Masterclass in Structural Elegance and Red Carpet Poise"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-31T02:16:49Z",
-    "updated_at": "2026-12-31T02:16:49Z"
+    "updated_at": "2026-12-31T11:59:31Z",
+    "image_local": "/assets/images/34dd3c.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@soujest?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sou Jest</a> on <a href=\"https://unsplash.com/?utm_source=pickstylego&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-3cd508ea",
