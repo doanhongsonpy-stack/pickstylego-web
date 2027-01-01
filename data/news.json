@@ -1,6 +1,36 @@
 {
-  "updated_at": "2027-01-01T09:27:30Z",
+  "updated_at": "2027-01-01T18:03:00Z",
   "articles": [
+    {
+      "id": "rss-336b8b4e",
+      "title": "The Refined Sparkle: Reimagining Glitter for the Modern Minimalist",
+      "excerpt": "From architectural French tips to ethereal all-over shimmers, we explore how to wear festive brilliance with a sophisticated, tonal approach that lasts well beyond midnight.",
+      "category": "style",
+      "sub_category": "style",
+      "url": "https://pickstylego.com/articles/the-refined-sparkle-reimagining-glitter-for-the-modern-minimalist-1e6a73.html",
+      "image_url": "https://pickstylego.com/assets/images/1e6a73.jpg",
+      "published_at": "2027-01-01T18:00:13Z"
+    },
+    {
+      "id": "rss-388aa003",
+      "title": "Transparency Fatigue: Why 2026 Became the Year the Naked Dress Lost Its Edge",
+      "excerpt": "Claire Vance explores the saturation of sheer silhouettes and the controversial design that pushed digital censors and fashion critics to their absolute breaking point.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/transparency-fatigue-why-2026-became-the-year-the-naked-dress-lost-its-e-7d38b0.html",
+      "image_url": "https://pickstylego.com/assets/images/7d38b0.jpg",
+      "published_at": "2027-01-01T17:59:25Z"
+    },
+    {
+      "id": "rss-3e35e1e5",
+      "title": "Palm Beach Opulence: Analyzing the New Year’s Eve Aesthetic at Mar-a-Lago",
+      "excerpt": "Claire Vance examines the intersection of high-octane glamour and structured tailoring as Bettina Trump and Lara Trump redefine the celebratory silhouette in Florida.",
+      "category": "fashion",
+      "sub_category": "fashion",
+      "url": "https://pickstylego.com/articles/palm-beach-opulence-analyzing-the-new-year-s-eve-aesthetic-at-mar-a-lago-b01a7a.html",
+      "image_url": "https://pickstylego.com/assets/images/b01a7a.jpg",
+      "published_at": "2027-01-01T17:58:36Z"
+    },
     {
       "id": "rss-00451616",
       "title": "The Heir Apparent of Heritage: Prince George and the New Royal Leisure",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/the-dior-edit-why-this-single-cult-essential-outshines-a-thousand-dollar-fc82dc.html",
       "image_url": "https://pickstylego.com/assets/images/fc82dc.jpg",
       "published_at": "2026-12-26T12:35:57Z"
-    },
-    {
-      "id": "rss-e7ddc3ea",
-      "title": "The Enigma of the Met: Deciphering the Masked Muse of the 2026 Gala",
-      "excerpt": "As the 2026 Quiz of the Year revisits the season's most elusive red carpet moments, Claire Vance analyzes the sartorial mastery behind the gala's great mystery.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-enigma-of-the-met-deciphering-the-masked-muse-of-the-2026-gala-2c61a6.html",
-      "image_url": "https://pickstylego.com/assets/images/2c61a6.jpg",
-      "published_at": "2026-12-26T12:35:41Z"
-    },
-    {
-      "id": "rss-f63da904",
-      "title": "Silver Sophistication: Decoding the Sartorial Grandeur of Chicago’s Senior Scene",
-      "excerpt": "Claire Vance explores the impeccable tailoring and vibrant street style of Chicago’s best-dressed seniors during a high-energy holiday celebration.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/silver-sophistication-decoding-the-sartorial-grandeur-of-chicago-s-senio-95e3be.html",
-      "image_url": "https://pickstylego.com/assets/images/95e3be.jpg",
-      "published_at": "2026-12-26T12:35:23Z"
-    },
-    {
-      "id": "rss-b92a924e",
-      "title": "The Swine of Luxury: Matières Fécales’ Subversive Holiday Tableau",
-      "excerpt": "Parisian provocateurs Matières Fécales redefine the holiday campaign, pairing the aesthetics of power-hungry elites with the raw presence of livestock.",
-      "category": "culture",
-      "sub_category": "culture",
-      "url": "https://pickstylego.com/articles/the-swine-of-luxury-mati-res-f-cales-subversive-holiday-tableau-3d3845.html",
-      "image_url": "https://pickstylego.com/assets/images/3d3845.jpg",
-      "published_at": "2026-12-26T04:59:23Z"
     }
   ]
 }
