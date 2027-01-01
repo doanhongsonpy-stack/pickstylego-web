@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-art-of-the-transition-spring-s-most-coveted-silhouettes-winter-ready-1cd3f9.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:16:31Z</news:publication_date>
+      <news:title>The Art of the Transition: Spring’s Most Coveted Silhouettes, Winter-Ready</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-malkovich-effect-a-masterclass-in-sartorial-nonconformity-997667.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:15:23Z</news:publication_date>
+      <news:title>The Malkovich Effect: A Masterclass in Sartorial Nonconformity</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-year-in-review-defining-the-10-most-memorable-moments-in-fashion-02b668.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -382,22 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T18:40:20Z</news:publication_date>
       <news:title>The New British Guard: Defining the Modern Style Icon in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-weight-of-the-crown-succession-and-the-aesthetics-of-anxiety-6e07af.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:10:31Z</news:publication_date>
-      <news:title>The Weight of the Crown: Succession and the Aesthetics of Anxiety</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-cobalt-shift-schiaparelli-s-surrealist-winter-at-the-kardashian-tabl-3a8c4f.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:35:14Z</news:publication_date>
-      <news:title>The Cobalt Shift: Schiaparelli’s Surrealist Winter at the Kardashian Table</news:title>
     </news:news>
   </url>
 </urlset>
