@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-heir-apparent-of-heritage-prince-george-and-the-new-royal-leisure-4b7ebb.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:25:51Z</news:publication_date>
+      <news:title>The Heir Apparent of Heritage: Prince George and the New Royal Leisure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-footwear-standard-curating-the-season-s-most-coveted-nordstrom-a-bf2ef7.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:25:36Z</news:publication_date>
+      <news:title>The New Footwear Standard: Curating the Season’s Most Coveted Nordstrom Arrivals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-2027-skin-protocol-five-dermatologist-approved-resolutions-for-radia-0849ce.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:25:21Z</news:publication_date>
+      <news:title>The 2027 Skin Protocol: Five Dermatologist-Approved Resolutions for Radiance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-art-of-the-transition-spring-s-most-coveted-silhouettes-winter-ready-1cd3f9.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T19:31:31Z</news:publication_date>
       <news:title>Dua Lipa Swaps Moon Boots for Archival Saint Laurent and Chanel Opulence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-soft-power-of-sartorial-ease-prince-william-s-new-royal-narrative-283ead.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:46:58Z</news:publication_date>
-      <news:title>The Soft Power of Sartorial Ease: Prince William’s New Royal Narrative</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-amazon-edit-curating-luxury-within-the-digital-marketplace-9017a0.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:41:54Z</news:publication_date>
-      <news:title>The Amazon Edit: Curating Luxury Within the Digital Marketplace</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-new-british-guard-defining-the-modern-style-icon-in-2026-6efd83.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:40:20Z</news:publication_date>
-      <news:title>The New British Guard: Defining the Modern Style Icon in 2026</news:title>
     </news:news>
   </url>
 </urlset>
