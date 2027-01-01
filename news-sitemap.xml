@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-architecture-of-stardom-hunter-schafer-s-2027-style-evolution-893634.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:30:07Z</news:publication_date>
+      <news:title>The Architecture of Stardom: Hunter Schafer’s 2027 Style Evolution</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-unseen-archive-bill-cunningham-s-early-new-york-street-portraits-af06dd.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:29:09Z</news:publication_date>
+      <news:title>The Unseen Archive: Bill Cunningham’s Early New York Street Portraits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-new-parisian-uniform-tactile-furs-and-corporate-precision-in-2027-87ac90.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T21:00:00Z</news:publication_date>
+      <news:title>The New Parisian Uniform: Tactile Furs and Corporate Precision in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-refined-sparkle-reimagining-glitter-for-the-modern-minimalist-1e6a73.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T12:49:12Z</news:publication_date>
       <news:title>The Polished Vanguard: How Men’s Grooming Stole the Red Carpet Spotlight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-cdmx-edit-a-masterclass-in-high-altitude-glamour-and-curated-travel-c3669b.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T12:48:43Z</news:publication_date>
-      <news:title>The CDMX Edit: A Masterclass in High-Altitude Glamour and Curated Travel Style</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architectural-shift-why-pointed-toe-heels-are-the-definitive-partner-14dba0.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T12:47:54Z</news:publication_date>
-      <news:title>The Architectural Shift: Why Pointed-Toe Heels are the Definitive Partner for Leather</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/sarah-pidgeon-and-the-architectural-mastery-of-ralph-lauren-s-spring-202-eb5b25.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T04:43:08Z</news:publication_date>
-      <news:title>Sarah Pidgeon and the Architectural Mastery of Ralph Lauren’s Spring 2027</news:title>
     </news:news>
   </url>
 </urlset>
