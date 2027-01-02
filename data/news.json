@@ -1,6 +1,16 @@
 {
-  "updated_at": "2027-01-01T23:33:41Z",
+  "updated_at": "2027-01-02T05:15:19Z",
   "articles": [
+    {
+      "id": "rss-4506f034",
+      "title": "The Taylor Swift Wedding Guest Paradox: A Study in Sartorial Dissonance",
+      "excerpt": "Taylor Swift’s recent appearance at a high-profile New Year’s Eve wedding has ignited a debate on the evolving boundaries of formal guest attire.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-taylor-swift-wedding-guest-paradox-a-study-in-sartorial-dissonance-39b665.html",
+      "image_url": "https://pickstylego.com/assets/images/39b665.jpg",
+      "published_at": "2027-01-02T05:11:10Z"
+    },
     {
       "id": "rss-de9bc8b4",
       "title": "The Architecture of Stardom: Hunter Schafer’s 2027 Style Evolution",
@@ -590,16 +600,6 @@
       "url": "https://pickstylego.com/articles/the-new-british-guard-defining-the-modern-style-icon-in-2026-6efd83.html",
       "image_url": "https://pickstylego.com/assets/images/6efd83.jpg",
       "published_at": "2026-12-26T18:40:20Z"
-    },
-    {
-      "id": "rss-05154c7d",
-      "title": "The Weight of the Crown: Succession and the Aesthetics of Anxiety",
-      "excerpt": "As the monarchy faces a transition of eras, King Charles III’s reported unease regarding the future of the institution mirrors a broader shift in modern legacy.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-weight-of-the-crown-succession-and-the-aesthetics-of-anxiety-6e07af.html",
-      "image_url": "https://pickstylego.com/assets/images/6e07af.jpg",
-      "published_at": "2026-12-26T18:10:31Z"
     }
   ]
 }

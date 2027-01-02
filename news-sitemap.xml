@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-taylor-swift-wedding-guest-paradox-a-study-in-sartorial-dissonance-39b665.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T05:11:10Z</news:publication_date>
+      <news:title>The Taylor Swift Wedding Guest Paradox: A Study in Sartorial Dissonance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-architecture-of-stardom-hunter-schafer-s-2027-style-evolution-893634.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -390,14 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T13:01:32Z</news:publication_date>
       <news:title>The Global Ascent: How Indian Icons Redefined the 2026 Red Carpet Narrative</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-polished-vanguard-how-men-s-grooming-stole-the-red-carpet-spotlight-19da3d.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T12:49:12Z</news:publication_date>
-      <news:title>The Polished Vanguard: How Men’s Grooming Stole the Red Carpet Spotlight</news:title>
     </news:news>
   </url>
 </urlset>
