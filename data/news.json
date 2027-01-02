@@ -1,6 +1,36 @@
 {
-  "updated_at": "2027-01-02T05:15:19Z",
+  "updated_at": "2027-01-02T13:15:32Z",
   "articles": [
+    {
+      "id": "rss-b02f916a",
+      "title": "The Denim Edit: Curating the Most Comfortable Luxury Jeans for Every Occasion",
+      "excerpt": "Ava Sterling explores the intersection of tactile comfort and high-fashion tailoring, selecting the season’s most effortless denim investments from Agolde to Levi’s.",
+      "category": "shopping",
+      "sub_category": "shopping",
+      "url": "https://pickstylego.com/articles/the-denim-edit-curating-the-most-comfortable-luxury-jeans-for-every-occa-b682e4.html",
+      "image_url": "https://pickstylego.com/assets/images/b682e4.jpg",
+      "published_at": "2027-01-02T13:13:33Z"
+    },
+    {
+      "id": "rss-6856b0a5",
+      "title": "The Schafer Effect: How Hunter Schafer Redefined the Modern Smoky Eye",
+      "excerpt": "From ethereal runway debuts to avant-garde red carpet moments, we examine the precise artistry behind Hunter Schafer’s reign as the ultimate eyeshadow visionary.",
+      "category": "beauty",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-schafer-effect-how-hunter-schafer-redefined-the-modern-smoky-eye-964bcf.html",
+      "image_url": "https://pickstylego.com/assets/images/964bcf.jpg",
+      "published_at": "2027-01-02T13:13:14Z"
+    },
+    {
+      "id": "rss-d496061f",
+      "title": "The Aniston Architecture: Decoding a Masterclass in Modern Minimalist Glamour",
+      "excerpt": "Claire Vance analyzes how Jennifer Aniston’s January 2027 red carpet circuit redefined the power of the column silhouette through precision tailoring and tonal restraint.",
+      "category": "fashion",
+      "sub_category": "celebrity",
+      "url": "https://pickstylego.com/articles/the-aniston-architecture-decoding-a-masterclass-in-modern-minimalist-gla-57f514.html",
+      "image_url": "https://pickstylego.com/assets/images/57f514.jpg",
+      "published_at": "2027-01-02T13:12:37Z"
+    },
     {
       "id": "rss-4506f034",
       "title": "The Taylor Swift Wedding Guest Paradox: A Study in Sartorial Dissonance",
@@ -570,36 +600,6 @@
       "url": "https://pickstylego.com/articles/dua-lipa-swaps-moon-boots-for-archival-saint-laurent-and-chanel-opulence-8b596e.html",
       "image_url": "https://pickstylego.com/assets/images/8b596e.jpg",
       "published_at": "2026-12-26T19:31:31Z"
-    },
-    {
-      "id": "rss-92411121",
-      "title": "The Soft Power of Sartorial Ease: Prince William’s New Royal Narrative",
-      "excerpt": "Beyond the formal tailoring of the monarchy, Prince William is curating a modern aesthetic of approachability that resonates far beyond palace gates.",
-      "category": "runway",
-      "sub_category": "runway",
-      "url": "https://pickstylego.com/articles/the-soft-power-of-sartorial-ease-prince-william-s-new-royal-narrative-283ead.html",
-      "image_url": "https://pickstylego.com/assets/images/283ead.jpg",
-      "published_at": "2026-12-26T18:46:58Z"
-    },
-    {
-      "id": "rss-6c44520c",
-      "title": "The Amazon Edit: Curating Luxury Within the Digital Marketplace",
-      "excerpt": "Camille Diorio explores the shift in high-end consumption, identifying the specific Amazon finds that are redefining the modern, minimalist wardrobe.",
-      "category": "style",
-      "sub_category": "style",
-      "url": "https://pickstylego.com/articles/the-amazon-edit-curating-luxury-within-the-digital-marketplace-9017a0.html",
-      "image_url": "https://pickstylego.com/assets/images/9017a0.jpg",
-      "published_at": "2026-12-26T18:41:54Z"
-    },
-    {
-      "id": "rss-dd9c7e1f",
-      "title": "The New British Guard: Defining the Modern Style Icon in 2026",
-      "excerpt": "As The Telegraph unveils its definitive 2026 best-dressed list, we examine how thirty British figures are redefining the intersection of heritage and modernity.",
-      "category": "fashion",
-      "sub_category": "celebrity",
-      "url": "https://pickstylego.com/articles/the-new-british-guard-defining-the-modern-style-icon-in-2026-6efd83.html",
-      "image_url": "https://pickstylego.com/assets/images/6efd83.jpg",
-      "published_at": "2026-12-26T18:40:20Z"
     }
   ]
 }

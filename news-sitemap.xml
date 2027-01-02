@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pickstylego.com/articles/the-denim-edit-curating-the-most-comfortable-luxury-jeans-for-every-occa-b682e4.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:13:33Z</news:publication_date>
+      <news:title>The Denim Edit: Curating the Most Comfortable Luxury Jeans for Every Occasion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-schafer-effect-how-hunter-schafer-redefined-the-modern-smoky-eye-964bcf.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:13:14Z</news:publication_date>
+      <news:title>The Schafer Effect: How Hunter Schafer Redefined the Modern Smoky Eye</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pickstylego.com/articles/the-aniston-architecture-decoding-a-masterclass-in-modern-minimalist-gla-57f514.html</loc>
+    <news:news>
+      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:12:37Z</news:publication_date>
+      <news:title>The Aniston Architecture: Decoding a Masterclass in Modern Minimalist Glamour</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pickstylego.com/articles/the-taylor-swift-wedding-guest-paradox-a-study-in-sartorial-dissonance-39b665.html</loc>
     <news:news>
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
@@ -374,30 +398,6 @@
       <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T18:46:05Z</news:publication_date>
       <news:title>The Subtle Art of the Statement Ring: Decoding Mircea Monroe’s Latest Look</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-quiet-ascendance-is-harriet-sperling-redefining-royal-style-8dd041.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:45:19Z</news:publication_date>
-      <news:title>The Quiet Ascendance: Is Harriet Sperling Redefining Royal Style?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-architecture-of-cool-why-jacob-elordi-defines-modern-masculine-style-552a37.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T15:55:42Z</news:publication_date>
-      <news:title>The Architecture of Cool: Why Jacob Elordi Defines Modern Masculine Style</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pickstylego.com/articles/the-global-ascent-how-indian-icons-redefined-the-2026-red-carpet-narrati-713972.html</loc>
-    <news:news>
-      <news:publication><news:name>PICKSTYLEGO</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T13:01:32Z</news:publication_date>
-      <news:title>The Global Ascent: How Indian Icons Redefined the 2026 Red Carpet Narrative</news:title>
     </news:news>
   </url>
 </urlset>
